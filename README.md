@@ -17,7 +17,7 @@ re-running the training.
 
 ## Licence
 
-MIT, see . The two datasets are not covered by it and are not redistributed here.
+MIT, see `LICENSE`. The two datasets are not covered by it and are not redistributed here.
 
 ## Contents
 
