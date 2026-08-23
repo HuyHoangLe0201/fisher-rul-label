@@ -8,11 +8,13 @@
   "creators": [
     {
       "name": "Le, Huy Hoang",
-      "affiliation": "R&D Department, PowerMore Ltd., Da Nang, Vietnam"
+      "affiliation": "R&D Department, PowerMore Ltd., Da Nang, Vietnam",
+      "orcid": "0009-0009-2138-5468"
     },
     {
       "name": "Nguyen, Kim-Anh",
-      "affiliation": "Faculty of Electrical Engineering, The University of Danang - University of Science and Technology, Da Nang, Vietnam"
+      "affiliation": "Faculty of Electrical Engineering, The University of Danang - University of Science and Technology, Da Nang, Vietnam",
+      "orcid": "0000-0003-3408-847X"
     }
   ],
   "keywords": [

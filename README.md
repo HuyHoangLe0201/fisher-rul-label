@@ -6,6 +6,11 @@ Code and results for
 > Life Prediction: Closing the Gap Between Degradation Physics and Learning Targets*,
 > Mechanical Systems and Signal Processing (under review, MSSP26-2154).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22069298.svg)](https://doi.org/10.5281/zenodo.22069298)
+
+Archived at <https://doi.org/10.5281/zenodo.22069298>. That is the concept DOI: it always
+resolves to the current version, which is what the paper cites.
+
 Every table and figure in the paper is produced by a script in this repository, and the
 result files those tables are read from are included, so each number can be checked without
 re-running the training.
