@@ -1,0 +1,116 @@
+{
+  "experiment": "E8",
+  "reviewer_comment": "R2-6",
+  "n_units_fitted": 10,
+  "n_families": 5,
+  "bearings": {
+    "paper_family": "power",
+    "AIC_wins": 5,
+    "AIC_n": 6,
+    "mean_AIC_rank": 1.3333333333333333,
+    "holdout_wins": 5,
+    "beta_paper_range": [
+      1.5,
+      6.0
+    ],
+    "beta_NLS_range": [
+      1.5931461605467525,
+      85.91324567132283
+    ],
+    "beta_ratio_NLS_over_paper": [
+      1.0620974403645016,
+      16.14428674429032
+    ]
+  },
+  "batteries": {
+    "paper_family": "stretched",
+    "AIC_wins": 0,
+    "AIC_n": 4,
+    "mean_AIC_rank": 2.0,
+    "dAIC_range": [
+      5.273712757076396,
+      17.767932216768486
+    ],
+    "holdout_wins": 3
+  },
+  "g_star_error_decomposition": {
+    "param_error_L2_range": [
+      0.0159033350292285,
+      0.3857633995117798
+    ],
+    "family_error_L2_range": [
+      0.0,
+      0.0805051307875587
+    ]
+  },
+  "nn": {
+    "runs": 54,
+    "arch": "lstm",
+    "seeds": [
+      7,
+      13,
+      42
+    ],
+    "units": [
+      "B0005",
+      "B0018",
+      "Bearing1_2",
+      "Bearing2_2",
+      "Bearing3_1"
+    ],
+    "cells_beating_constant_tau": 0,
+    "cells_total": 18,
+    "bearing": {
+      "A_linear": {
+        "rmse_label": 0.4529120211532576,
+        "rmse_tau": 0.163078820069577,
+        "imp_label_pct": 0.0,
+        "imp_tau_pct": 0.0
+      },
+      "B_paper": {
+        "rmse_label": 0.2082597272171086,
+        "rmse_tau": 0.2890483261265042,
+        "imp_label_pct": 54.21224008597346,
+        "imp_tau_pct": -77.7849843848461
+      },
+      "C_bestfit": {
+        "rmse_label": 0.21189226907066758,
+        "rmse_tau": 0.12754601191452017,
+        "imp_label_pct": 54.636393830469906,
+        "imp_tau_pct": 22.10641719090047
+      },
+      "D_refit_paperfam": {
+        "rmse_label": 0.3704950955817379,
+        "rmse_tau": 0.1106373599767015,
+        "imp_label_pct": 36.91234452502803,
+        "imp_tau_pct": 33.23733186739553
+      }
+    },
+    "battery": {
+      "A_linear": {
+        "rmse_label": 0.35398956746716637,
+        "rmse_tau": 0.24645695111919058,
+        "imp_label_pct": 0.0,
+        "imp_tau_pct": 0.0
+      },
+      "B_paper": {
+        "rmse_label": 0.1283750480461422,
+        "rmse_tau": 0.45890507937460434,
+        "imp_label_pct": 63.83887579931245,
+        "imp_tau_pct": -86.17858736743517
+      },
+      "C_bestfit": {
+        "rmse_label": 0.1529011331235919,
+        "rmse_tau": 0.3766343958322431,
+        "imp_label_pct": 56.57212208157091,
+        "imp_tau_pct": -53.040823092027836
+      },
+      "D_refit_paperfam": {
+        "rmse_label": 0.1513064625998406,
+        "rmse_tau": 0.3786750984937086,
+        "imp_label_pct": 56.99946423928226,
+        "imp_tau_pct": -53.88058298202074
+      }
+    }
+  }
+}

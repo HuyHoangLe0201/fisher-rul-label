@@ -1,0 +1,18 @@
+==============================================================================
+E5  bearings shard 0: ['Bearing2_2', 'Bearing3_2']
+==============================================================================
+  Bearing2_2  beta=1.500  n=797
+  Bearing3_2  beta=5.322  n=1637
+    Bearing2_2   B_anchor_lam10     seed=42    rmse_label=0.0956  rmse_tau=0.2580  rmse_tau_blend=0.1647  (29s)
+    Bearing2_2   B_anchor_lam10     seed=7     rmse_label=0.1056  rmse_tau=0.2421  rmse_tau_blend=0.1519  (16s)
+    Bearing2_2   B_anchor_lam10     seed=13    rmse_label=0.1082  rmse_tau=0.2375  rmse_tau_blend=0.1478  (15s)
+    Bearing3_2   B_anchor_lam10     seed=42    rmse_label=0.1829  rmse_tau=0.6357  rmse_tau_blend=0.1541  (38s)
+    Bearing3_2   B_anchor_lam10     seed=7     rmse_label=0.1385  rmse_tau=0.8012  rmse_tau_blend=0.4057  (37s)
+    Bearing3_2   B_anchor_lam10     seed=13    rmse_label=0.1549  rmse_tau=0.6886  rmse_tau_blend=0.2006  (44s)
+    Bearing2_2   D_anchor_lam1      seed=42    rmse_label=0.0887  rmse_tau=0.1593  rmse_tau_blend=0.1593  (22s)
+    Bearing2_2   D_anchor_lam1      seed=7     rmse_label=0.0875  rmse_tau=0.1614  rmse_tau_blend=0.1614  (19s)
+    Bearing2_2   D_anchor_lam1      seed=13    rmse_label=0.0792  rmse_tau=0.1720  rmse_tau_blend=0.1720  (17s)
+    Bearing3_2   D_anchor_lam1      seed=42    rmse_label=0.1483  rmse_tau=0.3593  rmse_tau_blend=0.3593  (36s)
+    Bearing3_2   D_anchor_lam1      seed=7     rmse_label=0.1484  rmse_tau=0.3600  rmse_tau_blend=0.3600  (41s)
+    Bearing3_2   D_anchor_lam1      seed=13    rmse_label=0.1473  rmse_tau=0.3533  rmse_tau_blend=0.3533  (35s)
+  wrote D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\e5_runs_bearings_gap23.csv  (12 runs, 349s)

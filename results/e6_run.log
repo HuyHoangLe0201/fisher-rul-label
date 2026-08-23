@@ -1,0 +1,242 @@
+==============================================================================
+E6.0  setup
+==============================================================================
+  bearings: ['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+  oracle (full-record, per-condition median, clamped) beta = {'1': 6.0, '2': 1.5, '3': 5.32}
+    Bearing1_1   cond=1  n= 2803  beta_used=6.00
+    Bearing1_2   cond=1  n=  871  beta_used=6.00
+    Bearing2_1   cond=2  n=  911  beta_used=1.50
+    Bearing2_2   cond=2  n=  797  beta_used=1.50
+    Bearing3_1   cond=3  n=  515  beta_used=5.32
+    Bearing3_2   cond=3  n= 1637  beta_used=5.32
+  arch=lstm epochs=60 seeds=[42, 7, 13] split=0.7 workers=3 threads/worker=2
+==============================================================================
+E6.1  analytic geometry: where does PW-linear differ from linear?
+==============================================================================
+  windows: full tau in [0,1] | train tau <= 0.70 | test tau > 0.70
+  (breakpoint tau_b = 1 - Rmax; the two labels are pointwise IDENTICAL for tau >= tau_b)
+
+  --- variant 'paper'  (manuscript definition) ---
+   Rmax  tau_b | frac_full  frac_tr  frac_te |  L1_full  L2_full |    L1_tr    L2_tr |    L1_te    L2_te |  maxabs
+    0.9   0.10 |     0.100    0.143    0.000 |   0.0050   0.0183 |   0.0050   0.0183 |   0.0000   0.0000 |   0.100
+    0.8   0.20 |     0.200    0.286    0.000 |   0.0200   0.0516 |   0.0200   0.0516 |   0.0000   0.0000 |   0.200
+    0.7   0.30 |     0.300    0.429    0.000 |   0.0450   0.0949 |   0.0450   0.0949 |   0.0000   0.0000 |   0.300
+    0.6   0.40 |     0.400    0.571    0.000 |   0.0800   0.1461 |   0.0800   0.1461 |   0.0000   0.0000 |   0.400
+    0.5   0.50 |     0.500    0.714    0.000 |   0.1250   0.2041 |   0.1250   0.2041 |   0.0000   0.0000 |   0.500
+    0.4   0.60 |     0.600    0.857    0.000 |   0.1800   0.2683 |   0.1800   0.2683 |   0.0000   0.0000 |   0.600
+    0.3   0.70 |     0.700    1.000    0.000 |   0.2450   0.3381 |   0.2450   0.3381 |   0.0000   0.0000 |   0.700
+    0.2   0.80 |     0.800    1.000    0.333 |   0.3200   0.4131 |   0.3150   0.4127 |   0.0049   0.0181 |   0.800
+
+  --- variant 'code'  (notebook v12) ---
+   Rmax  tau_b | frac_full  frac_tr  frac_te |  L1_full  L2_full |    L1_tr    L2_tr |    L1_te    L2_te |  maxabs
+    0.9   0.10 |     0.099    0.141    0.000 |   0.0050   0.0181 |   0.0050   0.0181 |   0.0000   0.0000 |   0.099
+    0.8   0.20 |     0.199    0.284    0.000 |   0.0199   0.0515 |   0.0199   0.0515 |   0.0000   0.0000 |   0.199
+    0.7   0.30 |     0.299    0.427    0.000 |   0.0449   0.0948 |   0.0449   0.0948 |   0.0000   0.0000 |   0.299
+    0.6   0.40 |     0.399    0.570    0.000 |   0.0800   0.1460 |   0.0800   0.1460 |   0.0000   0.0000 |   0.399
+    0.5   0.50 |     0.499    0.713    0.000 |   0.1250   0.2041 |   0.1250   0.2041 |   0.0000   0.0000 |   0.499
+    0.4   0.60 |     0.599    0.856    0.000 |   0.1801   0.2684 |   0.1801   0.2684 |   0.0000   0.0000 |   0.600
+    0.3   0.70 |     0.699    0.999    0.000 |   0.2451   0.3383 |   0.2448   0.3379 |   0.0000   0.0000 |   0.700
+    0.2   0.80 |     0.799    0.999    0.333 |   0.3202   0.4134 |   0.2448   0.3379 |   0.0747   0.2370 |   0.800
+
+  closed forms (verified numerically above):
+    both variants differ from linear on a set of measure (1 - Rmax);
+    L1_full = (1-Rmax)^2 / 2,  L2_full = sqrt((1-Rmax)^3 / 3)  for BOTH
+      Rmax=0.8: closed form L1=0.0200 L2=0.0516
+      Rmax=0.5: closed form L1=0.1250 L2=0.2041
+      Rmax=0.2: closed form L1=0.3200 L2=0.4131
+    => the two variants are EQUIDISTANT from the linear label in L1/L2,
+       yet g(0) = Rmax ('paper') vs g(0) = 1 ('code').  Any difference
+       between them is therefore a pure boundary-condition effect.
+    test window is touched only when 1 - Rmax > 0.70, i.e. Rmax < 0.30.
+==============================================================================
+E6.2  Fisher-information content of the clipped region
+==============================================================================
+  For y* = 1 - tau^beta with constant noise: I(tau) ∝ tau^(2beta-2), so
+  the share of total Fisher information on the clipped set tau < 1-Rmax
+  is (1-Rmax)^(2beta-1), and the share of int sqrt(I) is (1-Rmax)^beta.
+
+  condition 1  (beta = 6.00, CVI = 2.18)
+     Rmax  clipped set      I share  sqrt(I) share
+      0.9         0.10    1.000e-11      1.000e-06
+      0.8         0.20    2.048e-08      6.400e-05
+      0.7         0.30    1.771e-06      7.290e-04
+      0.6         0.40    4.194e-05      4.096e-03
+      0.5         0.50    4.883e-04      1.562e-02
+      0.4         0.60    3.628e-03      4.666e-02
+      0.3         0.70    1.977e-02      1.176e-01
+      0.2         0.80    8.590e-02      2.621e-01
+
+  condition 2  (beta = 1.50, CVI = 0.58)
+     Rmax  clipped set      I share  sqrt(I) share
+      0.9         0.10    1.000e-02      3.162e-02
+      0.8         0.20    4.000e-02      8.944e-02
+      0.7         0.30    9.000e-02      1.643e-01
+      0.6         0.40    1.600e-01      2.530e-01
+      0.5         0.50    2.500e-01      3.536e-01
+      0.4         0.60    3.600e-01      4.648e-01
+      0.3         0.70    4.900e-01      5.857e-01
+      0.2         0.80    6.400e-01      7.155e-01
+
+  condition 3  (beta = 5.32, CVI = 2.02)
+     Rmax  clipped set      I share  sqrt(I) share
+      0.9         0.10    2.274e-10      4.769e-06
+      0.8         0.20    1.818e-07      1.907e-04
+      0.7         0.30    9.074e-06      1.650e-03
+      0.6         0.40    1.454e-04      7.627e-03
+      0.5         0.50    1.251e-03      2.501e-02
+      0.4         0.60    7.256e-03      6.598e-02
+      0.3         0.70    3.208e-02      1.499e-01
+      0.2         0.80    1.163e-01      3.050e-01
+
+  resolution profile: the Fisher-optimal label has |g*'| = sqrt(I)/int sqrt(I)
+  = beta tau^(beta-1) for the power law; linear and PW-linear both have
+  |g'| = 1 wherever they are not flat.  Resolution ratio |g*'|/|g_pw'|:
+     beta    tau=0.5    tau=0.7   tau=0.85    tau=1.0
+     6.00      0.188      1.008      2.662      6.000
+     1.50      1.061      1.255      1.383      1.500
+     5.32      0.266      1.139      2.636      5.322
+  Rmax moves the flat region but NEVER changes the slope on the
+  non-flat part: it is identically 1.  The PW-linear family has no
+  degree of freedom that can produce the factor-beta resolution gain
+  the Fisher label supplies at end of life.
+==============================================================================
+E6.3  theory prediction on the evaluation window (Theorem-2 functional)
+==============================================================================
+  J[g] = int I/|g'| dtau is minimised by g* (Cauchy-Schwarz), and the
+  RMSE in tau space scales like sqrt(J).  Restricted to the EVALUATION
+  window tau in [0.70, 1.00]:
+
+  [check] analytic g* = 1-tau^beta vs harness fisher_label: max|diff| = 7.48e-06
+  condition 1 (beta=6.00):  J_linear=3.207  J_fisher=0.8816  -> predicted RMSE reduction 47.6%
+      Rmax=0.9: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.8: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.7: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.6: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.5: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.4: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.3: J_pw=3.207        predicted gain vs linear = +0.00%
+      Rmax=0.2: J_pw=inf          predicted gain vs linear = -inf (label not invertible on the window)
+
+  [check] analytic g* = 1-tau^beta vs harness fisher_label: max|diff| = 6.56e-06
+  condition 2 (beta=1.50):  J_linear=0.5726  J_fisher=0.4135  -> predicted RMSE reduction 15.0%
+      Rmax=0.9: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.8: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.7: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.6: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.5: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.4: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.3: J_pw=0.5726       predicted gain vs linear = +0.00%
+      Rmax=0.2: J_pw=inf          predicted gain vs linear = -inf (label not invertible on the window)
+
+  [check] analytic g* = 1-tau^beta vs harness fisher_label: max|diff| = 5.74e-06
+  condition 3 (beta=5.32):  J_linear=2.842  J_fisher=0.8493  -> predicted RMSE reduction 45.3%
+      Rmax=0.9: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.8: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.7: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.6: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.5: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.4: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.3: J_pw=2.842        predicted gain vs linear = +0.00%
+      Rmax=0.2: J_pw=inf          predicted gain vs linear = -inf (label not invertible on the window)
+
+  => the SAME functional that predicts the Fisher label's large gain
+     predicts EXACTLY 0.00% for PW-linear at every Rmax >= 0.3, because
+     |g'| = 1 on the whole evaluation window, i.e. PW-linear and linear
+     have identical risk density there.  For Rmax < 0.3 the flat segment
+     enters the window and J diverges (the label stops being invertible).
+==============================================================================
+E6.4  how many TRAINING samples actually see a different target?
+==============================================================================
+  bearing       n_tr  n_te       tau_tr range    R0.9    R0.8    R0.7    R0.6    R0.5    R0.4    R0.3    R0.2
+  Bearing1_1    1948   835 [0.007,0.702]   0.134   0.278   0.421   0.565   0.709   0.853   0.997   1.000
+  Bearing1_2     595   256 [0.023,0.706]   0.113   0.259   0.407   0.551   0.697   0.844   0.990   1.000
+  Bearing2_1     623   268 [0.022,0.705]   0.114   0.260   0.408   0.552   0.698   0.844   0.990   1.000
+  Bearing2_2     543   234 [0.025,0.706]   0.110   0.258   0.403   0.551   0.696   0.843   0.991   1.000
+  Bearing3_1     346   149 [0.039,0.710]   0.092   0.240   0.390   0.538   0.685   0.835   0.983   1.000
+  Bearing3_2    1131   486 [0.012,0.703]   0.127   0.272   0.416   0.561   0.706   0.851   0.996   1.000
+  (columns = fraction of TRAINING samples whose target differs from the
+   linear label; the fraction of TEST samples is 0 for every Rmax >= 0.3)
+  at the manuscript's Rmax=0.8, 26.1% of training targets are modified on average, and 0.0% of test targets.
+==============================================================================
+E6.5  the sweep
+==============================================================================
+  dispatch budget 47 min; groups are run in priority order and skipped if the measured throughput says they no longer fit.
+  cost is estimated work-weighted (sum of training-set sizes), so groups on bearing subsets are costed correctly.
+
+  -- P0 references (linear, fisher): 2 config(s) x 6 bearing(s) x 3 seeds = 36 runs
+     done in 19.0 min (total elapsed 20.1 min)
+
+  -- P1 manuscript Rmax=0.8 ('paper'): 1 config(s) x 6 bearing(s) x 3 seeds = 18 runs (est 9.5 min)
+     done in 10.1 min (total elapsed 30.2 min)
+
+  !! SKIP P2 small Rmax (geometry says these MUST differ) — needs ~19.4 min, only 16.8 min of dispatch budget left
+
+  !! SKIP P3 mid Rmax — needs ~19.4 min, only 16.8 min of dispatch budget left
+
+  -- P4 'code' variant, 3-bearing subset (isolates the g(0)=1 boundary effect): 2 config(s) x 3 bearing(s) x 3 seeds = 18 runs (est 5.5 min)
+     done in 6.1 min (total elapsed 36.3 min)
+
+  -- P5 paper Rmax=0.5 (curve fill-in): 1 config(s) x 6 bearing(s) x 3 seeds = 18 runs (est 9.9 min)
+     done in 6.6 min (total elapsed 42.9 min)
+
+  !! SKIP P6 paper Rmax=0.7 (curve fill-in) — needs ~9.1 min, only 4.1 min of dispatch budget left
+
+  !! SKIP P7 paper Rmax=0.9 (curve fill-in) — needs ~9.1 min, only 4.1 min of dispatch budget left
+
+  90 runs completed, 122.8 min of training compute, wall 42.9 min
+==============================================================================
+E6.6  results: PW-linear vs linear (paired over bearing x seed)
+==============================================================================
+  arm                  n | rmse_label    gain%     sd       p |  rmse_tau    gain%     sd       p | win/n
+  (gain% = mean over paired bearing x seed runs of the % RMSE reduction vs the linear label; p = paired t-test)
+  fisher              18 |     0.2063   +57.05  19.18   0.000 |    0.2419   -51.85  65.42   0.005 | 4/18
+  linear              18 |     0.5075    +0.00   0.00       - |    0.1598    +0.00   0.00       - | 0/18
+  pw_code_R0.2         9 |     0.3682   -34.84 123.81   0.484 |    0.4585  -182.01  15.41   0.000 | 0/9
+  pw_code_R0.8         9 |     0.4509    +0.57   0.72   0.032 |    0.1667    -2.23   1.28   0.001 | 0/9
+  pw_paper_R0.5       18 |     0.5189    -3.55   4.81   0.000 |    0.1502    +5.65   7.21   0.006 | 14/18
+  pw_paper_R0.8       18 |     0.5102    +0.12   2.57   0.197 |    0.1567    +1.98   5.60   0.173 | 11/18
+
+  per-bearing detail at the manuscript setting (pwlinear 'paper', Rmax=0.8):
+  bearing      metric        linear    pwlin    gain%   fisher  fisher gain%
+  Bearing1_1   rmse_label    0.6104   0.6269    -2.70   0.1509        +75.28
+  Bearing1_1   rmse_tau      0.1606   0.1413   +11.99   0.0888        +44.73
+  Bearing1_2   rmse_label    0.5965   0.5984    -0.32   0.1859        +68.83
+  Bearing1_2   rmse_tau      0.1582   0.1569    +0.78   0.3423       -116.43
+  Bearing2_1   rmse_label    0.4378   0.4376    +0.04   0.3209        +26.70
+  Bearing2_1   rmse_tau      0.1550   0.1549    +0.02   0.1684         -8.67
+  Bearing2_2   rmse_label    0.1749   0.1669    +4.57   0.0784        +55.18
+  Bearing2_2   rmse_tau      0.1653   0.1727    -4.45   0.1739         -5.17
+  Bearing3_1   rmse_label    0.5873   0.5897    -0.41   0.3605        +38.62
+  Bearing3_1   rmse_tau      0.1657   0.1639    +1.07   0.3509       -111.76
+  Bearing3_2   rmse_label    0.6384   0.6417    -0.51   0.1414        +77.85
+  Bearing3_2   rmse_tau      0.1539   0.1502    +2.40   0.3271       -112.52
+==============================================================================
+E6.7  crossover: at which Rmax does PW-linear start to differ?
+==============================================================================
+   Rmax  |gain| rmse_label  |gain| rmse_tau  predicted (J)  measurably different?
+    0.8              +0.12            +1.98 0.00 (identical)                  False
+    0.5              -3.55            +5.65 0.00 (identical)                   True
+
+  first Rmax (scanning downwards) at which the change is measurable: 0.5
+  manuscript setting, rmse_label: gain = +0.12% (95% CI -1.11 .. +1.34%, n=18); claim '<= 0.3%' is consistent in magnitude; sign is positive
+  manuscript setting, rmse_tau: gain = +1.98% (95% CI -0.69 .. +4.64%, n=18); claim '<= 0.3%' is NOT consistent; sign is positive
+  Fisher reference arm: rmse_label 0.2063 (+57.05%), rmse_tau 0.2419 (-51.85%)
+  best PW-linear over the whole sweep: Rmax=0.5 with rmse_tau gain +5.65% — comparable to the Fisher label's -51.85%
+==============================================================================
+E6.8  mechanism isolation: 'paper' (g(0)=Rmax) vs 'code' (g(0)=1)
+==============================================================================
+  Both variants are flat on the SAME set tau < 1-Rmax and are at the SAME
+  L1/L2 distance from the linear label; they differ only in the level of
+  the flat segment, i.e. in whether g(0) = 1.  Any difference between them
+  is therefore a pure boundary-condition effect.
+
+  Rmax=0.8   (restricted to the 3 bearings run in both arms: ['Bearing1_2', 'Bearing2_2', 'Bearing3_1'])
+     rmse_label : linear 0.4529 | paper g(0)=0.80 0.4517 (+0.27%) | code g(0)=1.00 0.4509 (+0.44%) | boundary effect +0.0008 (-0.17% worse)
+     rmse_tau   : linear 0.1631 | paper g(0)=0.80 0.1645 (-0.89%) | code g(0)=1.00 0.1667 (-2.22%) | boundary effect -0.0022 (+1.31% worse)
+==============================================================================
+E6.9  figure
+==============================================================================
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e6_pwlinear.pdf
+==============================================================================
+E6.10  summary
+==============================================================================

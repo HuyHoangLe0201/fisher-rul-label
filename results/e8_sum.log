@@ -1,0 +1,13 @@
+==============================================================================
+E8.6  paired B_paper -> C_bestfit, seed by seed
+==============================================================================
+  B0005       B_paper - C_bestfit         d_rmse_label +0.0600 (sd 0.0126)  d_rmse_tau +0.1489 (sd 0.0121)  seeds unanimous: label True, tau True
+  B0005       B_paper - D_refit_paperfam  d_rmse_label +0.0675 (sd 0.0133)  d_rmse_tau +0.1500 (sd 0.0119)  seeds unanimous: label True, tau True
+  B0018       B_paper - C_bestfit         d_rmse_label -0.1091 (sd 0.0199)  d_rmse_tau +0.0156 (sd 0.0181)  seeds unanimous: label True, tau True
+  B0018       B_paper - D_refit_paperfam  d_rmse_label -0.1133 (sd 0.0115)  d_rmse_tau +0.0104 (sd 0.0109)  seeds unanimous: label True, tau False
+  Bearing1_2  B_paper - C_bestfit         d_rmse_label -0.0086 (sd 0.0006)  d_rmse_tau +0.2540 (sd 0.0022)  seeds unanimous: label True, tau True
+  Bearing2_2  B_paper - C_bestfit         d_rmse_label +0.0077 (sd 0.0027)  d_rmse_tau -0.0028 (sd 0.0028)  seeds unanimous: label True, tau True
+  Bearing3_1  B_paper - C_bestfit         d_rmse_label -0.0101 (sd 0.0005)  d_rmse_tau +0.2333 (sd 0.0009)  seeds unanimous: label True, tau True
+  Bearing3_1  B_paper - D_refit_paperfam  d_rmse_label -0.0100 (sd 0.0005)  d_rmse_tau +0.2403 (sd 0.0021)  seeds unanimous: label True, tau True
+
+  wrote results/e8_summary.json

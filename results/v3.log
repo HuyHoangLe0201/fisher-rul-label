@@ -1,0 +1,62 @@
+[pod_shim] 21 arrays loaded from pod_data.npz; fisher_lab loaders patched
+==============================================================================
+V3 challenge protocol  archs=['lstm'] seeds=[42, 7, 13] epochs=40 device=cpu
+==============================================================================
+  failure ratio (Learning_set) = 5.957
+    Bearing1_1   beta=  26.81  cond=1
+    Bearing1_2   beta=  34.11  cond=1
+    Bearing2_1   beta=  26.81  cond=2
+    Bearing2_2   beta=   1.70  cond=2
+    Bearing3_1   beta=  41.14  cond=3
+    Bearing3_2   beta= 104.97  cond=3
+  fleet prior per condition: 1:30.46, 2:14.25, 3:73.05
+
+  11 test bearings:
+    Bearing1_3   n= 2375 cond=1 beta_prior= 30.46 CVI=  5.37
+    Bearing1_4   n= 1428 cond=1 beta_prior= 30.46 CVI=  5.37
+    Bearing1_5   n= 2463 cond=1 beta_prior= 30.46 CVI=  5.37
+    Bearing1_6   n= 2448 cond=1 beta_prior= 30.46 CVI=  5.37
+    Bearing1_7   n= 2259 cond=1 beta_prior= 30.46 CVI=  5.37
+    Bearing2_3   n= 1955 cond=2 beta_prior= 14.25 CVI=  3.60
+    Bearing2_4   n=  751 cond=2 beta_prior= 14.25 CVI=  3.60
+    Bearing2_5   n= 2311 cond=2 beta_prior= 14.25 CVI=  3.60
+    Bearing2_6   n=  701 cond=2 beta_prior= 14.25 CVI=  3.60
+    Bearing2_7   n=  230 cond=2 beta_prior= 14.25 CVI=  3.60
+    Bearing3_3   n=  434 cond=3 beta_prior= 73.05 CVI=  8.24
+  g=0.0   lstm  s42    train=  87.1s  mean rmse_tau=0.2569  beats no-skill 5/11
+  g=0.0   lstm  s7     train=  80.6s  mean rmse_tau=0.2602  beats no-skill 6/11
+  g=0.0   lstm  s13    train=  80.4s  mean rmse_tau=0.2602  beats no-skill 4/11
+  g=0.25  lstm  s42    train=  87.8s  mean rmse_tau=0.2625  beats no-skill 5/11
+  g=0.25  lstm  s7     train=  89.4s  mean rmse_tau=0.2633  beats no-skill 6/11
+  g=0.25  lstm  s13    train=  86.8s  mean rmse_tau=0.2614  beats no-skill 5/11
+  g=0.5   lstm  s42    train=  89.6s  mean rmse_tau=0.2592  beats no-skill 8/11
+  g=0.5   lstm  s7     train=  88.0s  mean rmse_tau=0.2583  beats no-skill 8/11
+  g=0.5   lstm  s13    train=  90.8s  mean rmse_tau=0.2596  beats no-skill 7/11
+  g=0.75  lstm  s42    train=  91.2s  mean rmse_tau=0.2598  beats no-skill 6/11
+  g=0.75  lstm  s7     train=  89.4s  mean rmse_tau=0.2611  beats no-skill 7/11
+  g=0.75  lstm  s13    train=  72.9s  mean rmse_tau=0.2609  beats no-skill 6/11
+  g=1.0   lstm  s42    train=  73.1s  mean rmse_tau=0.4108  beats no-skill 0/11
+  g=1.0   lstm  s7     train=  95.3s  mean rmse_tau=0.4130  beats no-skill 0/11
+  g=1.0   lstm  s13    train=  91.0s  mean rmse_tau=0.4114  beats no-skill 0/11
+
+total 1303s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v3_runs.csv
+==============================================================================
+V3: 11 held-out bearings, challenge protocol, fleet prior
+==============================================================================
+  unit         cond    CVI  g=0.0    g=0.25   g=0.5    g=0.75   g=1.0        g*  g=.75 v lin
+  Bearing1_3      1   5.37  0.1431   0.1528   0.1567   0.1732   0.4506     0.00       -21.0%
+  Bearing1_4      1   5.37  0.1930   0.1956   0.1995   0.1993   0.4466     0.00        -3.2%
+  Bearing1_5      1   5.37  0.3038   0.2994   0.2855   0.2884   0.4460     0.50        +5.1%
+  Bearing1_6      1   5.37  0.1947   0.1928   0.1796   0.1781   0.4448     0.75        +8.5%
+  Bearing1_7      1   5.37  0.3327   0.3310   0.3284   0.3029   0.4427     0.75        +8.9%
+  Bearing2_3      2   3.60  0.3245   0.3886   0.4215   0.4369   0.4809     0.00       -34.7%
+  Bearing2_4      2   3.60  0.2780   0.2741   0.2635   0.2797   0.3351     0.50        -0.6%
+  Bearing2_5      2   3.60  0.2966   0.2970   0.2839   0.2788   0.3543     0.75        +6.0%
+  Bearing2_6      2   3.60  0.3344   0.3327   0.3214   0.2988   0.3322     0.75       +10.7%
+  Bearing2_7      2   3.60  0.2686   0.2632   0.2636   0.2652   0.3000     0.25        +1.3%
+  Bearing3_3      3   8.24  0.1802   0.1591   0.1462   0.1651   0.4956     0.50        +8.4%
+
+  gamma=0.75 vs linear : mean -1.0%  positive 7/11
+  gamma=1    vs linear : mean -75.3%  positive 1/11
+  Wilcoxon g0.75 vs 0 : p=0.5195   g0.75 vs g1: p=0.0010
+  frac beating no-skill: {0.0: 0.45, 0.25: 0.48, 0.5: 0.7, 0.75: 0.58, 1.0: 0.0}

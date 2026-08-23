@@ -1,0 +1,45 @@
+==============================================================================
+V9 reverse challenge  train=Full_Test_Set(11) test=Learning_set(6)  beta clamp=(2.0, 5.0)  archs=['lstm'] seeds=[42, 7, 13] epochs=40
+==============================================================================
+  ratio (from 11 training bearings) = 5.322
+  training betas: 1_3=2.57, 1_4=3.24, 1_5=5.00, 1_6=5.00, 1_7=5.00, 2_3=2.00, 2_4=5.00, 2_5=5.00, 2_6=5.00, 2_7=5.00, 3_3=5.00
+  condition priors: 1:5.00, 2:5.00, 3:5.00
+    test Bearing1_1   n= 2803 cond=1 beta_prior=5.00
+    test Bearing1_2   n=  871 cond=1 beta_prior=5.00
+    test Bearing2_1   n=  911 cond=2 beta_prior=5.00
+    test Bearing2_2   n=  797 cond=2 beta_prior=5.00
+    test Bearing3_1   n=  515 cond=3 beta_prior=5.00
+    test Bearing3_2   n= 1637 cond=3 beta_prior=5.00
+  g=0.0   lstm  s42    train= 205.9s  mean rmse_tau=0.2601  beats no-skill 5/6
+  g=0.0   lstm  s7     train= 203.8s  mean rmse_tau=0.2621  beats no-skill 5/6
+  g=0.0   lstm  s13    train= 211.4s  mean rmse_tau=0.2589  beats no-skill 5/6
+  g=0.25  lstm  s42    train= 215.5s  mean rmse_tau=0.2681  beats no-skill 4/6
+  g=0.25  lstm  s7     train= 232.5s  mean rmse_tau=0.2707  beats no-skill 4/6
+  g=0.25  lstm  s13    train= 226.1s  mean rmse_tau=0.2678  beats no-skill 4/6
+  g=0.5   lstm  s42    train= 185.3s  mean rmse_tau=0.2822  beats no-skill 3/6
+  g=0.5   lstm  s7     train= 185.6s  mean rmse_tau=0.2860  beats no-skill 3/6
+  g=0.5   lstm  s13    train= 185.9s  mean rmse_tau=0.2808  beats no-skill 3/6
+  g=0.75  lstm  s42    train= 186.3s  mean rmse_tau=0.3079  beats no-skill 2/6
+  g=0.75  lstm  s7     train= 195.2s  mean rmse_tau=0.3103  beats no-skill 2/6
+  g=0.75  lstm  s13    train= 187.0s  mean rmse_tau=0.3105  beats no-skill 2/6
+  g=1.0   lstm  s42    train= 185.9s  mean rmse_tau=0.3375  beats no-skill 0/6
+  g=1.0   lstm  s7     train= 185.7s  mean rmse_tau=0.3397  beats no-skill 0/6
+  g=1.0   lstm  s13    train= 184.8s  mean rmse_tau=0.3390  beats no-skill 0/6
+
+total 2982s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v9_runs.csv
+==============================================================================
+V9: 6 held-out Learning_set bearings, trained on 11 units
+==============================================================================
+  unit            CVI  g=0.0    g=0.25   g=0.5    g=0.75   g=1.0        g*  g=.75 v lin  skill@g*
+  Bearing1_1     1.94  0.1604   0.1735   0.2000   0.2451   0.2986     0.00       -52.8%    +0.441
+  Bearing1_2     1.94  0.2630   0.2853   0.3049   0.3292   0.3550     0.00       -25.2%    +0.069
+  Bearing2_1     1.94  0.3193   0.3412   0.3597   0.3845   0.3961     0.00       -20.4%    -0.130
+  Bearing2_2     1.94  0.2752   0.2827   0.3051   0.3414   0.3671     0.00       -24.0%    +0.023
+  Bearing3_1     1.94  0.2662   0.2619   0.2652   0.2832   0.3100     0.25        -6.4%    +0.058
+  Bearing3_2     1.94  0.2783   0.2688   0.2632   0.2740   0.3056     0.50        +1.5%    +0.078
+
+  gamma=0.75 vs linear : mean -21.2%  positive 1/6  p=0.062
+  gamma=1    vs linear : mean -34.1%  positive 0/6  p=0.031
+  frac beating no-skill by gamma: {0.0: 0.83, 0.25: 0.67, 0.5: 0.5, 0.75: 0.33, 1.0: 0.0}
+
+  COMPARE V3 (6 training units): gamma=0.75 mean -1.0%, p=0.90; beats no-skill 0.73 at g=0.75

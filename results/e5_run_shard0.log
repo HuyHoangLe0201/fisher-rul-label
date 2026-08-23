@@ -1,0 +1,25 @@
+==============================================================================
+E5  bearings shard 0: ['Bearing1_1', 'Bearing3_1']
+==============================================================================
+  Bearing1_1  beta=6.000  n=2803
+  Bearing3_1  beta=5.322  n=515
+    Bearing1_1   A                  seed=42    rmse_label=0.6108  rmse_tau=0.1600  rmse_tau_blend=0.1600  (167s)
+    Bearing1_1   A                  seed=7     rmse_label=0.6072  rmse_tau=0.1636  rmse_tau_blend=0.1636  (219s)
+    Bearing1_1   A                  seed=13    rmse_label=0.6132  rmse_tau=0.1582  rmse_tau_blend=0.1582  (183s)
+    Bearing3_1   A                  seed=42    rmse_label=0.5915  rmse_tau=0.1609  rmse_tau_blend=0.1609  (102s)
+    Bearing3_1   A                  seed=7     rmse_label=0.5740  rmse_tau=0.1805  rmse_tau_blend=0.1805  (89s)
+    Bearing3_1   A                  seed=13    rmse_label=0.5964  rmse_tau=0.1557  rmse_tau_blend=0.1557  (142s)
+    Bearing1_1   C                  seed=42    rmse_label=0.1604  rmse_tau=0.0843  rmse_tau_blend=0.0843  (226s)
+    Bearing1_1   C                  seed=7     rmse_label=0.1182  rmse_tau=0.1070  rmse_tau_blend=0.1070  (119s)
+    Bearing1_1   C                  seed=13    rmse_label=0.1742  rmse_tau=0.0750  rmse_tau_blend=0.0750  (193s)
+    Bearing3_1   C                  seed=42    rmse_label=0.3605  rmse_tau=0.3515  rmse_tau_blend=0.3515  (49s)
+    Bearing3_1   C                  seed=7     rmse_label=0.3604  rmse_tau=0.3503  rmse_tau_blend=0.3503  (48s)
+    Bearing3_1   C                  seed=13    rmse_label=0.3605  rmse_tau=0.3510  rmse_tau_blend=0.3510  (49s)
+    Bearing1_1   B_anchor_lam1      seed=42    rmse_label=0.3675  rmse_tau=0.3957  rmse_tau_blend=0.1231  (316s)
+    Bearing1_1   B_anchor_lam1      seed=7     rmse_label=0.3729  rmse_tau=0.3881  rmse_tau_blend=0.1163  (247s)
+    Bearing1_1   B_anchor_lam1      seed=13    rmse_label=0.3517  rmse_tau=0.4156  rmse_tau_blend=0.1408  (272s)
+    Bearing3_1   B_anchor_lam1      seed=42    rmse_label=0.3795  rmse_tau=0.4278  rmse_tau_blend=0.1631  (52s)
+    Bearing3_1   B_anchor_lam1      seed=7     rmse_label=0.3597  rmse_tau=0.4704  rmse_tau_blend=0.2030  (59s)
+    Bearing3_1   B_anchor_lam1      seed=13    rmse_label=0.3640  rmse_tau=0.4705  rmse_tau_blend=0.2045  (38s)
+  !! budget 2520s exhausted before B_anchor_lam0.1
+  wrote D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\e5_runs_bearings_shard0.csv  (18 runs, 2571s)  STOPPED AT B_anchor_lam0.1

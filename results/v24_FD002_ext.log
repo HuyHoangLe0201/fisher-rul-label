@@ -1,0 +1,33 @@
+==============================================================================
+V16 R_max sweep on C-MAPSS FD002  seeds=[42, 7, 13] epochs=30
+==============================================================================
+  260 train / 259 test engines, 24 channels, no-skill 53.78 cycles
+  46219 training windows
+
+resuming: 15 rows
+
+  Rmax=      200 s42    RMSE=  26.70 cyc  score=  10693.7  (1181.3s)
+  Rmax=      200 s7     RMSE=  26.89 cyc  score=  10874.2  (1133.9s)
+  Rmax=      200 s13    RMSE=  26.99 cyc  score=  11505.0  (1092.9s)
+  Rmax=      250 s42    RMSE=  27.44 cyc  score=  12524.3  (1030.4s)
+  Rmax=      250 s7     RMSE=  27.69 cyc  score=  13553.9  (686.2s)
+  Rmax=      250 s13    RMSE=  27.71 cyc  score=  13660.1  (703.3s)
+
+total 5828s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v16_FD002_runs.csv
+==============================================================================
+V16 FD002: RMSE in cycles vs the label horizon R_max
+==============================================================================
+         rmse     sd      score  n
+rmax                              
+90.0   37.866  0.041  48406.386  3
+110.0  31.242  0.083  20173.555  3
+125.0  28.276  0.104  13451.765  3
+145.0  26.617  0.067  10305.757  3
+175.0  26.434  0.088  10373.516  3
+200.0  26.859  0.147  11024.331  3
+250.0  27.614  0.153  13246.132  3
+
+  empirical optimum R_max = 175 cycles  (RMSE 26.43)
+  field convention          = 125-130 cycles
+  framework prediction      = 114-152 cycles (q = 0.02-0.10 of sqrt(I) mass)
+  uncapped (R_max -> inf)   = 27.61 cycles, i.e. +4.3% worse than the optimum

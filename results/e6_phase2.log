@@ -1,0 +1,102 @@
+==============================================================================
+E6-phase2  setup
+==============================================================================
+  phase-1 runs: 90
+    fisher           n= 18  bearings=['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+    linear           n= 18  bearings=['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+    pw_code_R0.2     n=  9  bearings=['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pw_code_R0.8     n=  9  bearings=['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pw_paper_R0.5    n= 18  bearings=['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+    pw_paper_R0.8    n= 18  bearings=['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+  configs still missing on the 3-bearing subset ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']:
+    pwlinear Rmax=0.2 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pwlinear Rmax=0.3 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pwlinear Rmax=0.4 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pwlinear Rmax=0.6 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pwlinear Rmax=0.7 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+    pwlinear Rmax=0.9 'paper' -> ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+  dispatch budget 11 min, workers=3, epochs=60, seeds=[42, 7, 13]
+==============================================================================
+E6-phase2  sweep
+==============================================================================
+  -- pwlinear Rmax=0.2 'paper': 9 runs
+     done in 1.0 min (elapsed 1.6 min)
+  -- pwlinear Rmax=0.3 'paper': 9 runs (est 1.0 min)
+     done in 0.9 min (elapsed 2.5 min)
+  -- pwlinear Rmax=0.4 'paper': 9 runs (est 0.9 min)
+     done in 0.8 min (elapsed 3.3 min)
+  -- pwlinear Rmax=0.6 'paper': 9 runs (est 0.9 min)
+     done in 0.8 min (elapsed 4.1 min)
+  -- pwlinear Rmax=0.7 'paper': 9 runs (est 0.9 min)
+     done in 0.7 min (elapsed 4.8 min)
+  -- pwlinear Rmax=0.9 'paper': 9 runs (est 0.8 min)
+     done in 0.7 min (elapsed 5.6 min)
+
+  merged: 144 runs (90 phase-1 + 54 phase-2)
+==============================================================================
+E6-phase2  merged results (each arm paired against linear on ITS OWN units)
+==============================================================================
+  arm              nb   n |  lin_ref rmse_label    gain%   ci95      p |  lin_ref  rmse_tau    gain%   ci95      p | win/n
+  fisher            6  18 |   0.5075     0.2063   +57.05   9.12  0.000 |   0.1598    0.2419   -51.85  31.10  0.005 | 4/18
+  linear            6  18 |   0.5075     0.5075    +0.00   0.00      - |   0.1598    0.1598    +0.00   0.00      - | 0/18
+  pw_code_R0.2      3   9 |   0.4529     0.3682   -34.84  85.80  0.484 |   0.1631    0.4585  -182.01  10.68  0.000 | 0/9
+  pw_code_R0.8      3   9 |   0.4529     0.4509    +0.57   0.50  0.032 |   0.1631    0.1667    -2.23   0.88  0.001 | 0/9
+  pw_paper_R0.2     3   9 |   0.4529     0.5445   -28.20  12.91  0.000 |   0.1631    0.1855   -14.06  20.39  0.228 | 2/9
+  pw_paper_R0.3     3   9 |   0.4529     0.4517    +0.17   1.64  0.683 |   0.1631    0.2429   -49.62  16.57  0.000 | 0/9
+  pw_paper_R0.4     3   9 |   0.4529     0.3825   +20.61   8.21  0.000 |   0.1631    0.2445   -50.33   5.13  0.000 | 0/9
+  pw_paper_R0.5     6  18 |   0.5075     0.5189    -3.55   2.29  0.000 |   0.1598    0.1502    +5.65   3.43  0.006 | 14/18
+  pw_paper_R0.6     3   9 |   0.4529     0.4651    -3.50   1.65  0.000 |   0.1631    0.1508    +7.55   1.88  0.000 | 9/9
+  pw_paper_R0.7     3   9 |   0.4529     0.4525    +0.93   1.87  0.863 |   0.1631    0.1641    -0.61   2.25  0.624 | 3/9
+  pw_paper_R0.8     6  18 |   0.5075     0.5102    +0.12   1.22  0.197 |   0.1598    0.1567    +1.98   2.66  0.173 | 11/18
+  pw_paper_R0.9     3   9 |   0.4529     0.4538    -0.21   0.24  0.091 |   0.1631    0.1620    +0.62   0.60  0.065 | 7/9
+==============================================================================
+E6-phase2  crossover in Rmax  (variant 'paper')
+==============================================================================
+   Rmax  nb  gain rmse_label  gain rmse_tau  ci95(tau)   theory (J)  differs?
+    0.9   3            -0.21          +0.62       0.60         0.00     False
+    0.8   6            +0.12          +1.98       2.66         0.00     False
+    0.7   3            +0.93          -0.61       2.25         0.00     False
+    0.6   3            -3.50          +7.55       1.88         0.00      True
+    0.5   6            -3.55          +5.65       3.43         0.00      True
+    0.4   3           +20.61         -50.33       5.13         0.00      True
+    0.3   3            +0.17         -49.62      16.57         0.00      True
+    0.2   3           -28.20         -14.06      20.39         -inf     False
+
+  crossover (first Rmax scanning downwards whose effect exceeds its own 95% CI and 1%): 0.6
+  Fisher reference: rmse_tau 0.2419 (-51.85%), rmse_label 0.2063 (+57.05%)
+  best PW-linear anywhere in the sweep: Rmax=0.6, rmse_tau gain +7.55% = 754901520181.4% of the Fisher label's gain
+==============================================================================
+E6-phase2  SAME-UNITS crossover, all arms restricted to ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']
+==============================================================================
+  (identical unit set for every arm, so these rows are directly comparable)
+  arm                n | rmse_label    gain%   ci95 |  rmse_tau    gain%   ci95 | win/n
+  fisher             9 |     0.2083   +54.16   8.71 |    0.2890   -78.33  36.45 | 1/9
+  linear             9 |     0.4529    +0.00   0.00 |    0.1631    +0.00   0.00 | 0/9
+  pw_code_R0.2       9 |     0.3682   -34.84  85.80 |    0.4585  -182.01  10.68 | 0/9
+  pw_code_R0.8       9 |     0.4509    +0.57   0.50 |    0.1667    -2.23   0.88 | 0/9
+  pw_paper_R0.2      9 |     0.5445   -28.20  12.91 |    0.1855   -14.06  20.39 | 2/9
+  pw_paper_R0.3      9 |     0.4517    +0.17   1.64 |    0.2429   -49.62  16.57 | 0/9
+  pw_paper_R0.4      9 |     0.3825   +20.61   8.21 |    0.2445   -50.33   5.13 | 0/9
+  pw_paper_R0.5      9 |     0.4706    -6.04   3.89 |    0.1467    +9.63   5.11 | 8/9
+  pw_paper_R0.6      9 |     0.4651    -3.50   1.65 |    0.1508    +7.55   1.88 | 9/9
+  pw_paper_R0.7      9 |     0.4525    +0.93   1.87 |    0.1641    -0.61   2.25 | 3/9
+  pw_paper_R0.8      9 |     0.4517    +1.29   2.03 |    0.1645    -0.89   2.28 | 4/9
+  pw_paper_R0.9      9 |     0.4538    -0.21   0.24 |    0.1620    +0.62   0.60 | 7/9
+==============================================================================
+E6-phase2  boundary-condition isolation: 'paper' g(0)=Rmax vs 'code' g(0)=1
+==============================================================================
+
+  Rmax=0.8  (3 shared bearings: ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']) — both variants are flat on tau<0.2 and at identical L1/L2 distance from linear; only g(0) differs
+     rmse_label : linear 0.4529 | paper 0.4517 (+0.27%) | code 0.4509 (+0.44%) | boundary effect +0.0008
+     rmse_tau   : linear 0.1631 | paper 0.1645 (-0.89%) | code 0.1667 (-2.22%) | boundary effect -0.0022
+
+  Rmax=0.2  (3 shared bearings: ['Bearing1_2', 'Bearing2_2', 'Bearing3_1']) — both variants are flat on tau<0.8 and at identical L1/L2 distance from linear; only g(0) differs
+     rmse_label : linear 0.4529 | paper 0.5445 (-20.22%) | code 0.3682 (+18.71%) | boundary effect +0.1763
+     rmse_tau   : linear 0.1631 | paper 0.1855 (-13.73%) | code 0.4585 (-181.14%) | boundary effect -0.2730
+==============================================================================
+E6-phase2  figure
+==============================================================================
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e6_pwlinear.pdf
+==============================================================================
+E6-phase2  done
+==============================================================================

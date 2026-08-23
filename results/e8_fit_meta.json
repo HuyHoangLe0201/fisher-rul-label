@@ -1,0 +1,495 @@
+{
+  "Bearing1_1": {
+    "domain": "bearing",
+    "cond": "1",
+    "n": 2803,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 6.0
+    },
+    "best_family": "power",
+    "best_kw": {
+      "beta": 64.78115477493049
+    },
+    "refit_same_family_kw": {
+      "beta": 64.78115477493049
+    },
+    "best_holdout_family": "power",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 9.876584595553974,
+    "ranks": {
+      "power": 1,
+      "logistic": 2,
+      "stretched": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 13377.17915420686,
+      "power": 0.0,
+      "exp": 13379.991823328004,
+      "stretched": 3474.5935893450405,
+      "logistic": 386.7010451475471
+    },
+    "r2": {
+      "linear": -41.26766949302315,
+      "power": 0.6426864836982107,
+      "exp": -41.27992586468439,
+      "stretched": -0.2333609642144785,
+      "logistic": 0.5901219099081119
+    },
+    "holdout": {
+      "linear": 0.746872014946376,
+      "power": 0.3551041749592353,
+      "exp": 0.7469312723519633,
+      "stretched": 0.3551428291379745,
+      "logistic": 0.3817154697351131
+    }
+  },
+  "Bearing1_2": {
+    "domain": "bearing",
+    "cond": "1",
+    "n": 871,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 6.0
+    },
+    "best_family": "power",
+    "best_kw": {
+      "beta": 38.713930396184345
+    },
+    "refit_same_family_kw": {
+      "beta": 38.713930396184345
+    },
+    "best_holdout_family": "power",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 25.524227395261,
+    "ranks": {
+      "power": 1,
+      "logistic": 2,
+      "stretched": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 3514.117068531006,
+      "power": 0.0,
+      "exp": 3516.373587235771,
+      "stretched": 444.6620742908153,
+      "logistic": 96.81835897603833
+    },
+    "r2": {
+      "linear": -28.696044448286052,
+      "power": 0.4757884389505983,
+      "exp": -28.704791535196662,
+      "stretched": 0.1285851430249465,
+      "logistic": 0.4154999674145623
+    },
+    "holdout": {
+      "linear": 0.7303817152767355,
+      "power": 0.38568581723572615,
+      "exp": 0.7304412329013323,
+      "stretched": 0.38571832778246573,
+      "logistic": 0.4140876065365967
+    }
+  },
+  "Bearing2_1": {
+    "domain": "bearing",
+    "cond": "2",
+    "n": 911,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 1.5
+    },
+    "best_family": "power",
+    "best_kw": {
+      "beta": 11.523056450950985
+    },
+    "refit_same_family_kw": {
+      "beta": 11.523056450950985
+    },
+    "best_holdout_family": "logistic",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 0.2824772738476879,
+    "ranks": {
+      "power": 1,
+      "stretched": 2,
+      "logistic": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 999.1892969963635,
+      "power": 0.0,
+      "exp": 1001.5118450584,
+      "stretched": 2.057705610849098,
+      "logistic": 53.50170552026111
+    },
+    "r2": {
+      "linear": -8.277354512795982,
+      "power": -2.091251750389139,
+      "exp": -8.280639828409326,
+      "stretched": -2.0914475662182523,
+      "logistic": -2.2710442045297308
+    },
+    "holdout": {
+      "linear": 0.5691908775983787,
+      "power": 0.4590491938821561,
+      "exp": 0.5692482796302234,
+      "stretched": 0.4590729405473847,
+      "logistic": 0.45824108294637783
+    }
+  },
+  "Bearing2_2": {
+    "domain": "bearing",
+    "cond": "2",
+    "n": 797,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 1.5
+    },
+    "best_family": "power",
+    "best_kw": {
+      "beta": 1.5931461605467525
+    },
+    "refit_same_family_kw": {
+      "beta": 1.5931461605467525
+    },
+    "best_holdout_family": "power",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 0.6684506619939685,
+    "ranks": {
+      "power": 1,
+      "logistic": 2,
+      "stretched": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 357.11363057411836,
+      "power": 0.0,
+      "exp": 359.58410268585476,
+      "stretched": 2.108592882214907,
+      "logistic": 1.5417447003587768
+    },
+    "r2": {
+      "linear": 0.0704243397575548,
+      "power": 0.40762108867898394,
+      "exp": 0.06987544574142823,
+      "stretched": 0.40754037034026036,
+      "logistic": 0.40796159401003296
+    },
+    "holdout": {
+      "linear": 0.3220133507924588,
+      "power": 0.28733183715676586,
+      "exp": 0.32206519627439173,
+      "stretched": 0.2873503966503308,
+      "logistic": 0.2899807791957118
+    }
+  },
+  "Bearing3_1": {
+    "domain": "bearing",
+    "cond": "3",
+    "n": 515,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 5.3215881898100825
+    },
+    "best_family": "logistic",
+    "best_kw": {
+      "k": 244.97911938789616,
+      "t0": 0.9575475238533735
+    },
+    "refit_same_family_kw": {
+      "beta": 18.932151747820555
+    },
+    "best_holdout_family": "power",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 0.0035828826015115124,
+    "ranks": {
+      "logistic": 1,
+      "stretched": 2,
+      "power": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 2037.8336539584943,
+      "power": 367.6126213119319,
+      "exp": 2039.9915126993778,
+      "stretched": 359.58576154778984,
+      "logistic": 0.0
+    },
+    "r2": {
+      "linear": -6.068408124905437,
+      "power": 0.7251131817222027,
+      "exp": -6.070575078369871,
+      "stretched": 0.7304133628238105,
+      "logistic": 0.8658893731667542
+    },
+    "holdout": {
+      "linear": 0.7011389510658216,
+      "power": 0.34424575196475776,
+      "exp": 0.701199984006656,
+      "stretched": 0.34427699519332783,
+      "logistic": 0.3724873835827066
+    }
+  },
+  "Bearing3_2": {
+    "domain": "bearing",
+    "cond": "3",
+    "n": 1637,
+    "paper_family": "power",
+    "paper_kw": {
+      "beta": 5.3215881898100825
+    },
+    "best_family": "power",
+    "best_kw": {
+      "beta": 85.91324567132283
+    },
+    "refit_same_family_kw": {
+      "beta": 85.91324567132283
+    },
+    "best_holdout_family": "power",
+    "win": 20,
+    "extra": "bearing",
+    "beta_loglog": 10.639593497018653,
+    "ranks": {
+      "power": 1,
+      "logistic": 2,
+      "stretched": 3,
+      "linear": 4,
+      "exp": 5
+    },
+    "dAIC": {
+      "linear": 7628.190587543981,
+      "power": 0.0,
+      "exp": 7630.644296230332,
+      "stretched": 2457.818929799583,
+      "logistic": 10.70179507649118
+    },
+    "r2": {
+      "linear": -46.178619497798024,
+      "power": 0.5538681718709266,
+      "exp": -46.191697271829135,
+      "stretched": -0.9998137153690938,
+      "logistic": 0.5514903562252234
+    },
+    "holdout": {
+      "linear": 0.7710771428542381,
+      "power": 0.3917207222596901,
+      "exp": 0.7711355139635516,
+      "stretched": 0.3917557682228464,
+      "logistic": 0.42289376792967853
+    }
+  },
+  "B0005": {
+    "domain": "battery",
+    "cond": "-",
+    "n": 168,
+    "paper_family": "stretched",
+    "paper_kw": {
+      "ab": 3.0,
+      "b": 0.7
+    },
+    "best_family": "logistic",
+    "best_kw": {
+      "k": 11.134519076442972,
+      "t0": 0.36289509733407144
+    },
+    "refit_same_family_kw": {
+      "ab": 12.300544329247618,
+      "b": 2.857315299612589
+    },
+    "best_holdout_family": "stretched",
+    "win": 30,
+    "extra": "battery",
+    "beta_loglog": null,
+    "ranks": {
+      "logistic": 1,
+      "stretched": 2,
+      "exp": 3,
+      "power": 4,
+      "linear": 5
+    },
+    "dAIC": {
+      "linear": 517.77115653825,
+      "power": 434.02993873790456,
+      "exp": 373.90520569551256,
+      "stretched": 17.767932216768486,
+      "logistic": 0.0
+    },
+    "r2": {
+      "linear": 0.7053598341405898,
+      "power": 0.8231343431763924,
+      "exp": 0.8763438008133165,
+      "stretched": 0.9853310114540862,
+      "logistic": 0.9868032030957256
+    },
+    "holdout": {
+      "linear": 0.17372150883761683,
+      "power": 0.1225153730527342,
+      "exp": 0.08904515069443171,
+      "stretched": 0.0036534618564007548,
+      "logistic": 0.008841600552688521
+    }
+  },
+  "B0006": {
+    "domain": "battery",
+    "cond": "-",
+    "n": 168,
+    "paper_family": "stretched",
+    "paper_kw": {
+      "ab": 2.5,
+      "b": 0.72
+    },
+    "best_family": "logistic",
+    "best_kw": {
+      "k": 11.604200727400455,
+      "t0": 0.1613233232685747
+    },
+    "refit_same_family_kw": {
+      "ab": 12.723832398084369,
+      "b": 1.702513083088804
+    },
+    "best_holdout_family": "stretched",
+    "win": 30,
+    "extra": "battery",
+    "beta_loglog": null,
+    "ranks": {
+      "logistic": 1,
+      "stretched": 2,
+      "exp": 3,
+      "power": 4,
+      "linear": 5
+    },
+    "dAIC": {
+      "linear": 589.9134778489206,
+      "power": 313.96034222459105,
+      "exp": 125.4543104682781,
+      "stretched": 14.60686739865605,
+      "logistic": 0.0
+    },
+    "r2": {
+      "linear": -0.41006707885759175,
+      "power": 0.7304080267580038,
+      "exp": 0.9122185771924359,
+      "stretched": 0.9551582815161302,
+      "logistic": 0.9588923891583273
+    },
+    "holdout": {
+      "linear": 0.17372150883761683,
+      "power": 0.059013754170070695,
+      "exp": 0.013309806278857016,
+      "stretched": 0.00031059586613320307,
+      "logistic": 0.0008096572456876747
+    }
+  },
+  "B0007": {
+    "domain": "battery",
+    "cond": "-",
+    "n": 168,
+    "paper_family": "stretched",
+    "paper_kw": {
+      "ab": 2.8,
+      "b": 0.68
+    },
+    "best_family": "logistic",
+    "best_kw": {
+      "k": 8.893518254332482,
+      "t0": 0.3821986187109398
+    },
+    "refit_same_family_kw": {
+      "ab": 7.127909984470269,
+      "b": 2.45236168503759
+    },
+    "best_holdout_family": "stretched",
+    "win": 30,
+    "extra": "battery",
+    "beta_loglog": null,
+    "ranks": {
+      "logistic": 1,
+      "stretched": 2,
+      "exp": 3,
+      "power": 4,
+      "linear": 5
+    },
+    "dAIC": {
+      "linear": 515.6316318461057,
+      "power": 448.4618597303288,
+      "exp": 392.5801752840995,
+      "stretched": 9.016006553869829,
+      "logistic": 0.0
+    },
+    "r2": {
+      "linear": 0.8050018406994158,
+      "power": 0.8708124421794676,
+      "exp": 0.9073678558072623,
+      "stretched": 0.9906664876931477,
+      "logistic": 0.9911541830047433
+    },
+    "holdout": {
+      "linear": 0.16902272540769891,
+      "power": 0.13246521815111145,
+      "exp": 0.10573351876084557,
+      "stretched": 0.01852686554859802,
+      "logistic": 0.02109549278242445
+    }
+  },
+  "B0018": {
+    "domain": "battery",
+    "cond": "-",
+    "n": 132,
+    "paper_family": "stretched",
+    "paper_kw": {
+      "ab": 3.5,
+      "b": 0.65
+    },
+    "best_family": "logistic",
+    "best_kw": {
+      "k": 6.021164709765733,
+      "t0": 0.18618544813311771
+    },
+    "refit_same_family_kw": {
+      "ab": 4.769424263089077,
+      "b": 1.4471662701423924
+    },
+    "best_holdout_family": "logistic",
+    "win": 30,
+    "extra": "battery",
+    "beta_loglog": null,
+    "ranks": {
+      "logistic": 1,
+      "stretched": 2,
+      "exp": 3,
+      "power": 4,
+      "linear": 5
+    },
+    "dAIC": {
+      "linear": 303.29219910363383,
+      "power": 130.49434671667836,
+      "exp": 41.81407966671679,
+      "stretched": 5.273712757076396,
+      "logistic": 0.0
+    },
+    "r2": {
+      "linear": 0.42762525619864733,
+      "power": 0.8477433218131534,
+      "exp": 0.9222306368331019,
+      "stretched": 0.9419226880604992,
+      "logistic": 0.944197274178584
+    },
+    "holdout": {
+      "linear": 0.17298120906297193,
+      "power": 0.09013889843454177,
+      "exp": 0.04976297494470396,
+      "stretched": 0.0255810073158231,
+      "logistic": 0.02396039320985823
+    }
+  }
+}

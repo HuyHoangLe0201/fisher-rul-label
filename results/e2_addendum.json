@@ -1,0 +1,53 @@
+{
+  "label_space_retention": {
+    "Bearing1_1|ORACLE": 100.0,
+    "Bearing1_1|EARLY10": 25.603254260285556,
+    "Bearing1_1|EARLY20": 25.603254260285556,
+    "Bearing1_1|LOO": 100.0,
+    "Bearing1_1|EARLY20x1.3": 39.41032423214235,
+    "Bearing1_2|ORACLE": 100.0,
+    "Bearing1_2|EARLY10": 100.0,
+    "Bearing1_2|EARLY20": 100.0,
+    "Bearing1_2|LOO": 100.0,
+    "Bearing1_2|EARLY20x1.3": 100.0,
+    "Bearing2_1|ORACLE": 100.0,
+    "Bearing2_1|EARLY10": 100.0,
+    "Bearing2_1|EARLY20": 247.69310235527007,
+    "Bearing2_1|LOO": 100.0,
+    "Bearing2_1|EARLY20x1.3": 164.57912361390518,
+    "Bearing2_2|ORACLE": 100.0,
+    "Bearing2_2|EARLY10": 100.0,
+    "Bearing2_2|EARLY20": 100.0,
+    "Bearing2_2|LOO": 100.0,
+    "Bearing2_2|EARLY20x1.3": 94.43068927658116,
+    "Bearing3_1|ORACLE": 100.0,
+    "Bearing3_1|EARLY10": 53.53676301099669,
+    "Bearing3_1|EARLY20": 53.53676301099669,
+    "Bearing3_1|LOO": 98.43704794511207,
+    "Bearing3_1|EARLY20x1.3": 84.64585833302161,
+    "Bearing3_2|ORACLE": 100.0,
+    "Bearing3_2|EARLY10": 24.79529700674326,
+    "Bearing3_2|EARLY20": 24.79529700674326,
+    "Bearing3_2|LOO": 24.79529700674326,
+    "Bearing3_2|EARLY20x1.3": 38.052081102552584
+  },
+  "tau_space_group_mean_linear": 0.15978259853967605,
+  "tau_space_group_mean_fisher": {
+    "ORACLE": 0.24189656784435032,
+    "EARLY10": 0.20359222482913578,
+    "EARLY20": 0.20189467185280105,
+    "LOO": 0.21312056218152406,
+    "EARLY20x1.3": 0.22999206424079446
+  },
+  "label_space_group_mean_linear": 0.5075497350431049,
+  "label_space_group_mean_fisher": {
+    "ORACLE": 0.20633106596980075,
+    "EARLY10": 0.34316282702225154,
+    "EARLY20": 0.314393876063415,
+    "LOO": 0.2692153707731842,
+    "EARLY20x1.3": 0.29816522764315145
+  },
+  "n_degenerate_early_fits": 9,
+  "n_early_fits": 12,
+  "caveat": "tau-space retention ratios are undefined: the oracle gain is negative on 5/6 bearings. build_dataset still uses the true total life to build tau under every protocol."
+}

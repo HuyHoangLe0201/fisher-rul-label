@@ -1,0 +1,49 @@
+V24 PRE-REGISTRATION — FD002 horizon extension
+written before the runs, 2026-08-04
+
+QUESTION
+--------
+On FD002 the closed-form horizon condition eps^2 * Rmax = E[(R-Rmax)_+] predicts an
+optimum at 142-147 cycles.  The measured sweep has its minimum at Rmax = 175, which is
+also the LAST point swept.  The paper currently reports this as a failure of the
+condition.  But a minimum at the boundary of a sweep is not an identified minimum: the
+true optimum may lie beyond 175, or the curve may simply be flat over [145, 175] and
+rise again beyond it.
+
+DESIGN
+------
+Extend the FD002 sweep to Rmax = 200 and 250, everything else identical to the runs
+that produced the existing FD002 column: same script (v16_rmax.py), same architecture
+(LSTM), same window (30), same epochs (30), same seeds (42, 7, 13), same features.
+Existing FD002 measurements, for reference:
+    Rmax   90    110    125    145    175
+    RMSE  37.87  31.24  28.28  26.62  26.43
+    seed sd 0.041 0.083 0.104  0.067  0.088
+
+PREDICTIONS, stated before seeing the result
+--------------------------------------------
+H1 (condition approximately right, currently mis-scored):
+    RMSE at 200 and 250 is HIGHER than 26.43, so the true optimum lies in [145, 175]
+    and the condition's 142-147 is within about 30 cycles rather than "failing".
+    The paper's account of FD002 would then change from "the condition fails" to
+    "the sweep was truncated at its minimum; the condition is low but not wrong".
+
+H2 (condition genuinely fails on FD002):
+    RMSE keeps falling at 200 and/or 250.  The optimum is far above the prediction and
+    the failure stands as currently reported.  No change to the paper except adding the
+    two points and stating the failure is confirmed, not an artefact of truncation.
+
+H3 (flat basin):
+    RMSE at 200/250 within +-2 sd (~0.18) of 26.43.  Then FD002 has no sharply
+    identified optimum at all, and neither the condition nor the sweep can be said to
+    locate one.  This must be reported as such rather than resolved either way.
+
+DECISION RULE
+-------------
+Fix in advance: "higher" means the 3-seed mean exceeds 26.43 by more than 2 pooled seed
+standard deviations (>= 26.61).  "Keeps falling" means below 26.25 by the same margin.
+Anything between 26.25 and 26.61 is H3.
+
+WHATEVER THE OUTCOME, the two new points are added to Table 5 and reported.  We are not
+running this to find a better number; we are running it because a minimum at the edge of
+a sweep is not evidence about where the minimum is.

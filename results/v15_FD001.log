@@ -1,0 +1,49 @@
+==============================================================================
+V15 C-MAPSS FD001  seeds=[42, 7, 13] epochs=30 win=30
+==============================================================================
+  fitted power law beta=2.716  R2=+0.8879  CVI=1.225
+  manuscript Table 2 for turbofan: exponential, CVI 0.17-0.44 (Regime 1)
+  n_train_engines=100  n_test=100  n_channels=17
+  no-skill RMSE = 41.57 cycles
+
+  g0.0    s42    RMSE=  22.57 cyc  score=    1678.7  skill=+0.457 (216.5s)
+  g0.0    s7     RMSE=  22.70 cyc  score=    2068.8  skill=+0.454 (181.1s)
+  g0.0    s13    RMSE=  22.98 cyc  score=    1716.5  skill=+0.447 (180.7s)
+  g0.25   s42    RMSE=  22.92 cyc  score=    1675.4  skill=+0.449 (174.2s)
+  g0.25   s7     RMSE=  23.08 cyc  score=    1822.2  skill=+0.445 (173.3s)
+  g0.25   s13    RMSE=  22.31 cyc  score=    1367.7  skill=+0.463 (173.0s)
+  g0.5    s42    RMSE=  23.36 cyc  score=    1710.9  skill=+0.438 (174.5s)
+  g0.5    s7     RMSE=  22.99 cyc  score=    1623.6  skill=+0.447 (230.8s)
+  g0.5    s13    RMSE=  23.08 cyc  score=    1747.9  skill=+0.445 (237.0s)
+  g0.75   s42    RMSE=  22.86 cyc  score=    1268.9  skill=+0.450 (247.5s)
+  g0.75   s7     RMSE=  23.31 cyc  score=    1559.2  skill=+0.439 (243.3s)
+  g0.75   s13    RMSE=  22.82 cyc  score=    1393.7  skill=+0.451 (214.4s)
+  g1.0    s42    RMSE=  24.59 cyc  score=    1715.4  skill=+0.408 (246.4s)
+  g1.0    s7     RMSE=  24.15 cyc  score=    1666.4  skill=+0.419 (240.9s)
+  g1.0    s13    RMSE=  24.29 cyc  score=    1554.5  skill=+0.416 (233.6s)
+  pwlin   s42    RMSE=  14.34 cyc  score=     335.4  skill=+0.655 (262.4s)
+  pwlin   s7     RMSE=  14.46 cyc  score=     329.3  skill=+0.652 (247.1s)
+  pwlin   s13    RMSE=  14.34 cyc  score=     326.5  skill=+0.655 (244.1s)
+
+total 3922s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v15_FD001_runs.csv
+==============================================================================
+V15 FD001: RMSE in cycles vs the official held-out RUL
+==============================================================================
+         rmse     sd     score  skill  n
+arm                                     
+pwlin  14.381  0.072   330.406  0.654  3
+g0.0   22.750  0.207  1821.311  0.453  3
+g0.25  22.772  0.405  1621.753  0.452  3
+g0.75  22.997  0.273  1407.280  0.447  3
+g0.5   23.145  0.197  1694.165  0.443  3
+g1.0   24.344  0.227  1645.429  0.414  3
+
+  improvement over the linear label (gamma=0):
+    pwlin     +36.8%
+    g0.0       +0.0%
+    g0.25      -0.1%
+    g0.75      -1.1%
+    g0.5       -1.7%
+    g1.0       -7.0%
+
+  no-skill = 41.57 cycles; published LSTM baselines on FD001 are ~16-18 cycles

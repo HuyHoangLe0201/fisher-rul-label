@@ -1,0 +1,184 @@
+{
+  "experiment": "E2",
+  "seeds": [
+    42,
+    7,
+    13
+  ],
+  "epochs": 60,
+  "arch": "lstm",
+  "win": 20,
+  "n_bearings": 6,
+  "n_trainings": 66,
+  "runtime_min": 19.052157334486644,
+  "oracle_cond_beta": {
+    "1": 6.0,
+    "2": 1.5,
+    "3": 5.3215881898100825
+  },
+  "beta_used": {
+    "Bearing1_1|ORACLE": 6.0,
+    "Bearing1_1|EARLY10": 1.5,
+    "Bearing1_1|EARLY20": 1.5,
+    "Bearing1_1|LOO": 6.0,
+    "Bearing1_1|EARLY20x1.3": 1.9500000000000002,
+    "Bearing1_2|ORACLE": 6.0,
+    "Bearing1_2|EARLY10": 6.0,
+    "Bearing1_2|EARLY20": 6.0,
+    "Bearing1_2|LOO": 6.0,
+    "Bearing1_2|EARLY20x1.3": 6.0,
+    "Bearing2_1|ORACLE": 1.5,
+    "Bearing2_1|EARLY10": 1.5,
+    "Bearing2_1|EARLY20": 2.853359718788342,
+    "Bearing2_1|LOO": 1.5,
+    "Bearing2_1|EARLY20x1.3": 3.7093676344248445,
+    "Bearing2_2|ORACLE": 1.5,
+    "Bearing2_2|EARLY10": 1.5,
+    "Bearing2_2|EARLY20": 1.5,
+    "Bearing2_2|LOO": 1.5,
+    "Bearing2_2|EARLY20x1.3": 1.9500000000000002,
+    "Bearing3_1|ORACLE": 5.3215881898100825,
+    "Bearing3_1|EARLY10": 1.5,
+    "Bearing3_1|EARLY20": 1.5,
+    "Bearing3_1|LOO": 6.0,
+    "Bearing3_1|EARLY20x1.3": 1.9500000000000002,
+    "Bearing3_2|ORACLE": 5.3215881898100825,
+    "Bearing3_2|EARLY10": 1.5,
+    "Bearing3_2|EARLY20": 1.5,
+    "Bearing3_2|LOO": 1.5,
+    "Bearing3_2|EARLY20x1.3": 1.9500000000000002
+  },
+  "clamp_on_bound": {
+    "ORACLE": 4,
+    "EARLY10": 6,
+    "EARLY20": 5,
+    "LOO": 6,
+    "EARLY20x1.3": 1
+  },
+  "group_means": {
+    "ORACLE": {
+      "rmse_label_linear": 0.5075497350431049,
+      "rmse_label_fisher": 0.20633106596980078,
+      "imp_label": 57.04952053748537,
+      "rmse_tau_linear": 0.1597825985396761,
+      "rmse_tau_fisher": 0.24189656784435035,
+      "imp_tau": -51.854351191842824
+    },
+    "EARLY10": {
+      "rmse_label_linear": 0.5075497350431049,
+      "rmse_label_fisher": 0.34316282702225154,
+      "imp_label": 34.96193779099626,
+      "rmse_tau_linear": 0.1597825985396761,
+      "rmse_tau_fisher": 0.20359222482913583,
+      "imp_tau": -27.851651033554393
+    },
+    "EARLY20": {
+      "rmse_label_linear": 0.5075497350431049,
+      "rmse_label_fisher": 0.314393876063415,
+      "imp_label": 41.53599498450782,
+      "rmse_tau_linear": 0.1597825985396761,
+      "rmse_tau_fisher": 0.20189467185280108,
+      "imp_tau": -26.74610092380705
+    },
+    "LOO": {
+      "rmse_label_linear": 0.5075497350431049,
+      "rmse_label_fisher": 0.26921537077318425,
+      "imp_label": 47.19175057330282,
+      "rmse_tau_linear": 0.1597825985396761,
+      "rmse_tau_fisher": 0.2131205621815241,
+      "imp_tau": -33.35283183094477
+    },
+    "EARLY20x1.3": {
+      "rmse_label_linear": 0.5075497350431049,
+      "rmse_label_fisher": 0.29816522764315145,
+      "imp_label": 42.824709486506244,
+      "rmse_tau_linear": 0.1597825985396761,
+      "rmse_tau_fisher": 0.22999206424079452,
+      "imp_tau": -44.77310183917501
+    }
+  },
+  "retention": [
+    {
+      "metric": "rmse_label",
+      "protocol": "ORACLE",
+      "gain": 0.3012186690733041,
+      "gain_oracle": 0.3012186690733041,
+      "retention_pct": 100.0,
+      "imp_pct": 57.04952053748537
+    },
+    {
+      "metric": "rmse_label",
+      "protocol": "EARLY10",
+      "gain": 0.16438690802085332,
+      "gain_oracle": 0.3012186690733041,
+      "retention_pct": 54.57394408075297,
+      "imp_pct": 34.96193779099626
+    },
+    {
+      "metric": "rmse_label",
+      "protocol": "EARLY20",
+      "gain": 0.19315585897968984,
+      "gain_oracle": 0.3012186690733041,
+      "retention_pct": 64.12479663824679,
+      "imp_pct": 41.53599498450782
+    },
+    {
+      "metric": "rmse_label",
+      "protocol": "LOO",
+      "gain": 0.2383343642699206,
+      "gain_oracle": 0.3012186690733041,
+      "retention_pct": 79.12337074031754,
+      "imp_pct": 47.19175057330282
+    },
+    {
+      "metric": "rmse_label",
+      "protocol": "EARLY20x1.3",
+      "gain": 0.2093845073999534,
+      "gain_oracle": 0.3012186690733041,
+      "retention_pct": 69.51246018187469,
+      "imp_pct": 42.824709486506244
+    },
+    {
+      "metric": "rmse_tau",
+      "protocol": "ORACLE",
+      "gain": -0.08211396930467424,
+      "gain_oracle": -0.08211396930467424,
+      "retention_pct": 100.00000000000001,
+      "imp_pct": -51.854351191842824
+    },
+    {
+      "metric": "rmse_tau",
+      "protocol": "EARLY10",
+      "gain": -0.043809626289459724,
+      "gain_oracle": -0.08211396930467424,
+      "retention_pct": 53.352220895459645,
+      "imp_pct": -27.851651033554393
+    },
+    {
+      "metric": "rmse_tau",
+      "protocol": "EARLY20",
+      "gain": -0.04211207331312497,
+      "gain_oracle": -0.08211396930467424,
+      "retention_pct": 51.28490763474491,
+      "imp_pct": -26.74610092380705
+    },
+    {
+      "metric": "rmse_tau",
+      "protocol": "LOO",
+      "gain": -0.05333796364184798,
+      "gain_oracle": -0.08211396930467424,
+      "retention_pct": 64.95601673321104,
+      "imp_pct": -33.35283183094477
+    },
+    {
+      "metric": "rmse_tau",
+      "protocol": "EARLY20x1.3",
+      "gain": -0.07020946570111841,
+      "gain_oracle": -0.08211396930467424,
+      "retention_pct": 85.50246236497767,
+      "imp_pct": -44.77310183917501
+    }
+  ],
+  "fisher_equals_physics_maxabs": 7.484985009045125e-06,
+  "note": "power-law + homoscedastic noise => Fisher label == physics label; linear label is protocol-independent (uses no physics)."
+}

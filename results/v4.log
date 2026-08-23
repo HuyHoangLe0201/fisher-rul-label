@@ -1,0 +1,187 @@
+==============================================================================
+V4.1  anchored records, refits, and the D3 check
+==============================================================================
+  B0005: n 168->101 (60%)  ab=1.353 b=2.243 R2=0.9695  CVI=0.606  frac_zero 100%->4.5%
+  B0006: n 168->60 (36%)  ab=0.001 b=1.120 R2=0.8905  CVI=0.198  frac_zero 100%->0.0%
+  B0007: n 168->124 (74%)  ab=2.602 b=2.247 R2=0.9854  CVI=0.673  frac_zero 100%->3.4%
+  B0018: n 132->76 (58%)  ab=0.001 b=0.975 R2=0.9037  CVI=0.054  frac_zero 100%->14.3%
+==============================================================================
+V4.2  leave-one-cell-out
+==============================================================================
+archs=['lstm', 'cnn'] labels=['linear', 'fisher', 'physics'] seeds=[42, 7, 13] epochs=80
+
+--- test=B0005 params=percell (ab=1.353 b=2.243 CVI=0.606) n_test=71 noskill=0.2049
+    lstm  linear   s42    rmse_label=0.1120 rmse_tau=0.0767 skill=+0.626 BEATS (10.9s)
+    lstm  linear   s7     rmse_label=0.1136 rmse_tau=0.0799 skill=+0.610 BEATS (7.3s)
+    lstm  linear   s13    rmse_label=0.1296 rmse_tau=0.0777 skill=+0.621 BEATS (7.1s)
+    lstm  fisher   s42    rmse_label=0.0640 rmse_tau=0.0431 skill=+0.790 BEATS (8.3s)
+    lstm  fisher   s7     rmse_label=0.0682 rmse_tau=0.0478 skill=+0.767 BEATS (8.0s)
+    lstm  fisher   s13    rmse_label=0.0821 rmse_tau=0.0590 skill=+0.712 BEATS (8.0s)
+    lstm  physics  s42    rmse_label=0.0640 rmse_tau=0.0431 skill=+0.790 BEATS (8.2s)
+    lstm  physics  s7     rmse_label=0.0682 rmse_tau=0.0478 skill=+0.767 BEATS (8.8s)
+    lstm  physics  s13    rmse_label=0.0821 rmse_tau=0.0590 skill=+0.712 BEATS (8.5s)
+    cnn   linear   s42    rmse_label=0.0988 rmse_tau=0.0774 skill=+0.622 BEATS (3.6s)
+    cnn   linear   s7     rmse_label=0.0985 rmse_tau=0.0786 skill=+0.617 BEATS (3.6s)
+    cnn   linear   s13    rmse_label=0.0962 rmse_tau=0.0788 skill=+0.616 BEATS (3.5s)
+    cnn   fisher   s42    rmse_label=0.0585 rmse_tau=0.0359 skill=+0.825 BEATS (3.5s)
+    cnn   fisher   s7     rmse_label=0.0569 rmse_tau=0.0367 skill=+0.821 BEATS (3.6s)
+    cnn   fisher   s13    rmse_label=0.0561 rmse_tau=0.0359 skill=+0.825 BEATS (3.5s)
+    cnn   physics  s42    rmse_label=0.0585 rmse_tau=0.0359 skill=+0.825 BEATS (3.6s)
+    cnn   physics  s7     rmse_label=0.0569 rmse_tau=0.0367 skill=+0.821 BEATS (3.5s)
+    cnn   physics  s13    rmse_label=0.0561 rmse_tau=0.0359 skill=+0.825 BEATS (3.5s)
+--- test=B0005 params=fleet (ab=0.001 b=1.120 CVI=0.198) n_test=71 noskill=0.2049
+    lstm  linear   s42    rmse_label=0.1120 rmse_tau=0.0767 skill=+0.626 BEATS (7.6s)
+    lstm  linear   s7     rmse_label=0.1136 rmse_tau=0.0799 skill=+0.610 BEATS (7.8s)
+    lstm  linear   s13    rmse_label=0.1296 rmse_tau=0.0777 skill=+0.621 BEATS (7.7s)
+    lstm  fisher   s42    rmse_label=0.0950 rmse_tau=0.0771 skill=+0.624 BEATS (7.6s)
+    lstm  fisher   s7     rmse_label=0.0970 rmse_tau=0.0799 skill=+0.610 BEATS (7.6s)
+    lstm  fisher   s13    rmse_label=0.1062 rmse_tau=0.0790 skill=+0.614 BEATS (8.0s)
+    lstm  physics  s42    rmse_label=0.0950 rmse_tau=0.0771 skill=+0.624 BEATS (7.3s)
+    lstm  physics  s7     rmse_label=0.0970 rmse_tau=0.0799 skill=+0.610 BEATS (7.5s)
+    lstm  physics  s13    rmse_label=0.1062 rmse_tau=0.0790 skill=+0.614 BEATS (6.9s)
+    cnn   linear   s42    rmse_label=0.0988 rmse_tau=0.0774 skill=+0.622 BEATS (3.2s)
+    cnn   linear   s7     rmse_label=0.0985 rmse_tau=0.0786 skill=+0.617 BEATS (3.3s)
+    cnn   linear   s13    rmse_label=0.0962 rmse_tau=0.0788 skill=+0.616 BEATS (3.3s)
+    cnn   fisher   s42    rmse_label=0.0847 rmse_tau=0.0770 skill=+0.624 BEATS (3.3s)
+    cnn   fisher   s7     rmse_label=0.0843 rmse_tau=0.0783 skill=+0.618 BEATS (3.2s)
+    cnn   fisher   s13    rmse_label=0.0815 rmse_tau=0.0789 skill=+0.615 BEATS (3.3s)
+    cnn   physics  s42    rmse_label=0.0847 rmse_tau=0.0770 skill=+0.624 BEATS (3.3s)
+    cnn   physics  s7     rmse_label=0.0843 rmse_tau=0.0783 skill=+0.618 BEATS (3.2s)
+    cnn   physics  s13    rmse_label=0.0816 rmse_tau=0.0789 skill=+0.615 BEATS (3.3s)
+--- test=B0006 params=percell (ab=0.001 b=1.120 CVI=0.198) n_test=30 noskill=0.1467
+    lstm  linear   s42    rmse_label=0.0943 rmse_tau=0.0891 skill=+0.393 BEATS (8.3s)
+    lstm  linear   s7     rmse_label=0.0926 rmse_tau=0.0865 skill=+0.411 BEATS (8.3s)
+    lstm  linear   s13    rmse_label=0.0952 rmse_tau=0.0878 skill=+0.402 BEATS (8.3s)
+    lstm  fisher   s42    rmse_label=0.0913 rmse_tau=0.0764 skill=+0.479 BEATS (8.4s)
+    lstm  fisher   s7     rmse_label=0.0930 rmse_tau=0.0779 skill=+0.469 BEATS (8.4s)
+    lstm  fisher   s13    rmse_label=0.0910 rmse_tau=0.0720 skill=+0.509 BEATS (8.4s)
+    lstm  physics  s42    rmse_label=0.0913 rmse_tau=0.0764 skill=+0.479 BEATS (8.4s)
+    lstm  physics  s7     rmse_label=0.0930 rmse_tau=0.0779 skill=+0.469 BEATS (8.4s)
+    lstm  physics  s13    rmse_label=0.0910 rmse_tau=0.0720 skill=+0.510 BEATS (8.4s)
+    cnn   linear   s42    rmse_label=0.0931 rmse_tau=0.0918 skill=+0.374 BEATS (3.7s)
+    cnn   linear   s7     rmse_label=0.0939 rmse_tau=0.0945 skill=+0.356 BEATS (3.8s)
+    cnn   linear   s13    rmse_label=0.0941 rmse_tau=0.0895 skill=+0.390 BEATS (3.9s)
+    cnn   fisher   s42    rmse_label=0.0936 rmse_tau=0.0800 skill=+0.455 BEATS (3.8s)
+    cnn   fisher   s7     rmse_label=0.0946 rmse_tau=0.0825 skill=+0.438 BEATS (4.1s)
+    cnn   fisher   s13    rmse_label=0.0929 rmse_tau=0.0780 skill=+0.469 BEATS (3.9s)
+    cnn   physics  s42    rmse_label=0.0936 rmse_tau=0.0800 skill=+0.455 BEATS (3.8s)
+    cnn   physics  s7     rmse_label=0.0946 rmse_tau=0.0825 skill=+0.438 BEATS (3.8s)
+    cnn   physics  s13    rmse_label=0.0929 rmse_tau=0.0780 skill=+0.469 BEATS (3.8s)
+--- test=B0006 params=fleet (ab=1.353 b=2.243 CVI=0.606) n_test=30 noskill=0.1467
+    lstm  linear   s42    rmse_label=0.0943 rmse_tau=0.0891 skill=+0.393 BEATS (8.3s)
+    lstm  linear   s7     rmse_label=0.0926 rmse_tau=0.0865 skill=+0.411 BEATS (8.8s)
+    lstm  linear   s13    rmse_label=0.0952 rmse_tau=0.0878 skill=+0.402 BEATS (8.5s)
+    lstm  fisher   s42    rmse_label=0.1575 rmse_tau=0.0949 skill=+0.353 BEATS (8.5s)
+    lstm  fisher   s7     rmse_label=0.1501 rmse_tau=0.0920 skill=+0.373 BEATS (8.4s)
+    lstm  fisher   s13    rmse_label=0.1508 rmse_tau=0.0916 skill=+0.375 BEATS (8.4s)
+    lstm  physics  s42    rmse_label=0.1575 rmse_tau=0.0949 skill=+0.353 BEATS (8.9s)
+    lstm  physics  s7     rmse_label=0.1501 rmse_tau=0.0920 skill=+0.373 BEATS (9.4s)
+    lstm  physics  s13    rmse_label=0.1508 rmse_tau=0.0916 skill=+0.375 BEATS (9.7s)
+    cnn   linear   s42    rmse_label=0.0931 rmse_tau=0.0918 skill=+0.374 BEATS (4.1s)
+    cnn   linear   s7     rmse_label=0.0939 rmse_tau=0.0945 skill=+0.356 BEATS (4.1s)
+    cnn   linear   s13    rmse_label=0.0941 rmse_tau=0.0895 skill=+0.390 BEATS (5.4s)
+    cnn   fisher   s42    rmse_label=0.1452 rmse_tau=0.0934 skill=+0.363 BEATS (6.1s)
+    cnn   fisher   s7     rmse_label=0.1507 rmse_tau=0.0981 skill=+0.331 BEATS (4.8s)
+    cnn   fisher   s13    rmse_label=0.1448 rmse_tau=0.0934 skill=+0.364 BEATS (3.7s)
+    cnn   physics  s42    rmse_label=0.1452 rmse_tau=0.0934 skill=+0.363 BEATS (3.7s)
+    cnn   physics  s7     rmse_label=0.1507 rmse_tau=0.0981 skill=+0.331 BEATS (3.8s)
+    cnn   physics  s13    rmse_label=0.1448 rmse_tau=0.0934 skill=+0.364 BEATS (3.4s)
+--- test=B0007 params=percell (ab=2.602 b=2.247 CVI=0.673) n_test=94 noskill=0.2206
+    lstm  linear   s42    rmse_label=0.1571 rmse_tau=0.1101 skill=+0.501 BEATS (5.5s)
+    lstm  linear   s7     rmse_label=0.1658 rmse_tau=0.1160 skill=+0.474 BEATS (5.4s)
+    lstm  linear   s13    rmse_label=0.1552 rmse_tau=0.1069 skill=+0.515 BEATS (5.5s)
+    lstm  fisher   s42    rmse_label=0.0830 rmse_tau=0.0638 skill=+0.711 BEATS (5.4s)
+    lstm  fisher   s7     rmse_label=0.0838 rmse_tau=0.0649 skill=+0.706 BEATS (5.4s)
+    lstm  fisher   s13    rmse_label=0.1085 rmse_tau=0.0771 skill=+0.650 BEATS (5.5s)
+    lstm  physics  s42    rmse_label=0.0830 rmse_tau=0.0638 skill=+0.711 BEATS (5.5s)
+    lstm  physics  s7     rmse_label=0.0838 rmse_tau=0.0649 skill=+0.706 BEATS (5.4s)
+    lstm  physics  s13    rmse_label=0.1085 rmse_tau=0.0771 skill=+0.650 BEATS (5.5s)
+    cnn   linear   s42    rmse_label=0.1156 rmse_tau=0.0819 skill=+0.629 BEATS (2.4s)
+    cnn   linear   s7     rmse_label=0.1244 rmse_tau=0.0883 skill=+0.600 BEATS (2.6s)
+    cnn   linear   s13    rmse_label=0.1180 rmse_tau=0.0825 skill=+0.626 BEATS (2.5s)
+    cnn   fisher   s42    rmse_label=0.0626 rmse_tau=0.0453 skill=+0.795 BEATS (2.6s)
+    cnn   fisher   s7     rmse_label=0.0626 rmse_tau=0.0465 skill=+0.789 BEATS (2.9s)
+    cnn   fisher   s13    rmse_label=0.0602 rmse_tau=0.0444 skill=+0.799 BEATS (2.6s)
+    cnn   physics  s42    rmse_label=0.0626 rmse_tau=0.0453 skill=+0.795 BEATS (2.8s)
+    cnn   physics  s7     rmse_label=0.0626 rmse_tau=0.0465 skill=+0.789 BEATS (3.1s)
+    cnn   physics  s13    rmse_label=0.0602 rmse_tau=0.0444 skill=+0.799 BEATS (2.7s)
+--- test=B0007 params=fleet (ab=0.001 b=1.120 CVI=0.198) n_test=94 noskill=0.2206
+    lstm  linear   s42    rmse_label=0.1571 rmse_tau=0.1101 skill=+0.501 BEATS (5.4s)
+    lstm  linear   s7     rmse_label=0.1658 rmse_tau=0.1160 skill=+0.474 BEATS (5.7s)
+    lstm  linear   s13    rmse_label=0.1552 rmse_tau=0.1069 skill=+0.515 BEATS (5.7s)
+    lstm  fisher   s42    rmse_label=0.1331 rmse_tau=0.1096 skill=+0.503 BEATS (6.1s)
+    lstm  fisher   s7     rmse_label=0.1408 rmse_tau=0.1144 skill=+0.482 BEATS (6.3s)
+    lstm  fisher   s13    rmse_label=0.1425 rmse_tau=0.1152 skill=+0.478 BEATS (6.8s)
+    lstm  physics  s42    rmse_label=0.1331 rmse_tau=0.1096 skill=+0.503 BEATS (5.8s)
+    lstm  physics  s7     rmse_label=0.1408 rmse_tau=0.1144 skill=+0.482 BEATS (5.9s)
+    lstm  physics  s13    rmse_label=0.1425 rmse_tau=0.1152 skill=+0.478 BEATS (6.1s)
+    cnn   linear   s42    rmse_label=0.1156 rmse_tau=0.0819 skill=+0.629 BEATS (2.8s)
+    cnn   linear   s7     rmse_label=0.1244 rmse_tau=0.0883 skill=+0.600 BEATS (3.1s)
+    cnn   linear   s13    rmse_label=0.1180 rmse_tau=0.0825 skill=+0.626 BEATS (3.2s)
+    cnn   fisher   s42    rmse_label=0.0918 rmse_tau=0.0831 skill=+0.623 BEATS (2.9s)
+    cnn   fisher   s7     rmse_label=0.1018 rmse_tau=0.0899 skill=+0.593 BEATS (3.9s)
+    cnn   fisher   s13    rmse_label=0.0886 rmse_tau=0.0810 skill=+0.633 BEATS (3.5s)
+    cnn   physics  s42    rmse_label=0.0918 rmse_tau=0.0831 skill=+0.623 BEATS (4.0s)
+    cnn   physics  s7     rmse_label=0.1018 rmse_tau=0.0899 skill=+0.593 BEATS (4.0s)
+    cnn   physics  s13    rmse_label=0.0886 rmse_tau=0.0810 skill=+0.633 BEATS (4.0s)
+--- test=B0018 params=percell (ab=0.001 b=0.975 CVI=0.054) n_test=46 noskill=0.1770
+    lstm  linear   s42    rmse_label=0.1202 rmse_tau=0.0841 skill=+0.525 BEATS (13.8s)
+    lstm  linear   s7     rmse_label=0.1175 rmse_tau=0.0900 skill=+0.492 BEATS (8.9s)
+    lstm  linear   s13    rmse_label=0.1314 rmse_tau=0.0867 skill=+0.510 BEATS (8.5s)
+    lstm  fisher   s42    rmse_label=0.1093 rmse_tau=0.0601 skill=+0.661 BEATS (8.9s)
+    lstm  fisher   s7     rmse_label=0.1048 rmse_tau=0.0636 skill=+0.641 BEATS (8.2s)
+    lstm  fisher   s13    rmse_label=0.1104 rmse_tau=0.0582 skill=+0.671 BEATS (8.2s)
+    lstm  physics  s42    rmse_label=0.1093 rmse_tau=0.0601 skill=+0.661 BEATS (8.3s)
+    lstm  physics  s7     rmse_label=0.1048 rmse_tau=0.0636 skill=+0.641 BEATS (8.4s)
+    lstm  physics  s13    rmse_label=0.1104 rmse_tau=0.0582 skill=+0.671 BEATS (7.8s)
+    cnn   linear   s42    rmse_label=0.1256 rmse_tau=0.0767 skill=+0.567 BEATS (4.0s)
+    cnn   linear   s7     rmse_label=0.1286 rmse_tau=0.0797 skill=+0.549 BEATS (3.3s)
+    cnn   linear   s13    rmse_label=0.1233 rmse_tau=0.0777 skill=+0.561 BEATS (3.4s)
+    cnn   fisher   s42    rmse_label=0.1217 rmse_tau=0.0440 skill=+0.751 BEATS (3.4s)
+    cnn   fisher   s7     rmse_label=0.1282 rmse_tau=0.0510 skill=+0.712 BEATS (3.4s)
+    cnn   fisher   s13    rmse_label=0.1184 rmse_tau=0.0446 skill=+0.748 BEATS (3.3s)
+    cnn   physics  s42    rmse_label=0.1217 rmse_tau=0.0440 skill=+0.751 BEATS (3.4s)
+    cnn   physics  s7     rmse_label=0.1282 rmse_tau=0.0510 skill=+0.712 BEATS (3.3s)
+    cnn   physics  s13    rmse_label=0.1184 rmse_tau=0.0446 skill=+0.748 BEATS (3.3s)
+--- test=B0018 params=fleet (ab=1.353 b=2.243 CVI=0.606) n_test=46 noskill=0.1770
+    lstm  linear   s42    rmse_label=0.1202 rmse_tau=0.0841 skill=+0.525 BEATS (7.3s)
+    lstm  linear   s7     rmse_label=0.1175 rmse_tau=0.0900 skill=+0.492 BEATS (7.4s)
+    lstm  linear   s13    rmse_label=0.1314 rmse_tau=0.0867 skill=+0.510 BEATS (7.3s)
+    lstm  fisher   s42    rmse_label=0.1134 rmse_tau=0.0837 skill=+0.527 BEATS (7.5s)
+    lstm  fisher   s7     rmse_label=0.1161 rmse_tau=0.0899 skill=+0.492 BEATS (9.7s)
+    lstm  fisher   s13    rmse_label=0.1112 rmse_tau=0.0890 skill=+0.497 BEATS (8.0s)
+    lstm  physics  s42    rmse_label=0.1134 rmse_tau=0.0837 skill=+0.527 BEATS (8.4s)
+    lstm  physics  s7     rmse_label=0.1161 rmse_tau=0.0899 skill=+0.492 BEATS (8.5s)
+    lstm  physics  s13    rmse_label=0.1112 rmse_tau=0.0890 skill=+0.497 BEATS (8.3s)
+    cnn   linear   s42    rmse_label=0.1256 rmse_tau=0.0767 skill=+0.567 BEATS (3.8s)
+    cnn   linear   s7     rmse_label=0.1286 rmse_tau=0.0797 skill=+0.549 BEATS (3.9s)
+    cnn   linear   s13    rmse_label=0.1233 rmse_tau=0.0777 skill=+0.561 BEATS (4.1s)
+    cnn   fisher   s42    rmse_label=0.1162 rmse_tau=0.0762 skill=+0.569 BEATS (3.8s)
+    cnn   fisher   s7     rmse_label=0.1191 rmse_tau=0.0767 skill=+0.567 BEATS (3.9s)
+    cnn   fisher   s13    rmse_label=0.1129 rmse_tau=0.0750 skill=+0.577 BEATS (3.8s)
+    cnn   physics  s42    rmse_label=0.1162 rmse_tau=0.0762 skill=+0.569 BEATS (4.0s)
+    cnn   physics  s7     rmse_label=0.1191 rmse_tau=0.0767 skill=+0.567 BEATS (4.0s)
+    cnn   physics  s13    rmse_label=0.1129 rmse_tau=0.0750 skill=+0.577 BEATS (4.1s)
+
+total 811s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v4_runs.csv
+==============================================================================
+V4 summary — is fisher ~ linear, as the anchored CVI predicts?
+==============================================================================
+
+[params=fleet]
+  cell        CVI  lin_lab  fis_lab  imp_lab  lin_tau  fis_tau  imp_tau  noskill
+  B0005     0.198   0.1081   0.0915    +15.4   0.0782   0.0784     -0.2   0.2049
+  B0006     0.606   0.0939   0.1499    -59.7   0.0898   0.0939     -4.5   0.1467
+  B0007     0.198   0.1394   0.1164    +16.5   0.0976   0.0989     -1.3   0.2206
+  B0018     0.606   0.1245   0.1148     +7.8   0.0825   0.0818     +0.9   0.1770
+  mean imp_tau = -1.3%  (Theorem 2 predicts ~0 for CVI<1)
+  frac beating no-skill: fisher=100%, linear=100%, physics=100%
+
+[params=percell]
+  cell        CVI  lin_lab  fis_lab  imp_lab  lin_tau  fis_tau  imp_tau  noskill
+  B0005     0.606   0.1081   0.0643    +40.5   0.0782   0.0431    +44.9   0.2049
+  B0006     0.198   0.0939   0.0927     +1.2   0.0898   0.0778    +13.4   0.1467
+  B0007     0.673   0.1394   0.0768    +44.9   0.0976   0.0570    +41.6   0.2206
+  B0018     0.054   0.1245   0.1155     +7.2   0.0825   0.0536    +35.0   0.1770
+  mean imp_tau = +33.7%  (Theorem 2 predicts ~0 for CVI<1)
+  frac beating no-skill: fisher=100%, linear=100%, physics=100%

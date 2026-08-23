@@ -1,0 +1,24 @@
+==============================================================================
+E5  batteries (fitted stretched-exponential parameters)
+==============================================================================
+  B0005  ab=12.30 b=2.86 n=168
+  B0006  ab=12.72 b=1.70 n=168
+  B0007  ab=7.13 b=2.45 n=168
+  B0018  ab=4.77 b=1.45 n=132
+    B0005        A                  seed=42    rmse_label=0.3827  rmse_tau=0.2706  rmse_tau_blend=0.2706  (58s)
+    B0005        A                  seed=7     rmse_label=0.4118  rmse_tau=0.2981  rmse_tau_blend=0.2981  (35s)
+    B0005        A                  seed=13    rmse_label=0.3503  rmse_tau=0.2395  rmse_tau_blend=0.2395  (16s)
+    B0006        A                  seed=42    rmse_label=0.4010  rmse_tau=0.2873  rmse_tau_blend=0.2873  (33s)
+    B0006        A                  seed=7     rmse_label=0.3835  rmse_tau=0.2704  rmse_tau_blend=0.2704  (62s)
+    B0006        A                  seed=13    rmse_label=0.3512  rmse_tau=0.2391  rmse_tau_blend=0.2391  (57s)
+    B0007        A                  seed=42    rmse_label=0.3839  rmse_tau=0.2718  rmse_tau_blend=0.2718  (52s)
+    B0007        A                  seed=7     rmse_label=0.4082  rmse_tau=0.2947  rmse_tau_blend=0.2947  (38s)
+    B0007        A                  seed=13    rmse_label=0.3283  rmse_tau=0.2183  rmse_tau_blend=0.2183  (29s)
+    B0018        A                  seed=42    rmse_label=0.3539  rmse_tau=0.2491  rmse_tau_blend=0.2491  (20s)
+    B0018        A                  seed=7     rmse_label=0.3937  rmse_tau=0.2875  rmse_tau_blend=0.2875  (22s)
+    B0018        A                  seed=13    rmse_label=0.3429  rmse_tau=0.2382  rmse_tau_blend=0.2382  (18s)
+    B0005        C                  seed=42    rmse_label=0.1332  rmse_tau=0.3538  rmse_tau_blend=0.3538  (13s)
+    B0005        C                  seed=7     rmse_label=0.0959  rmse_tau=0.3257  rmse_tau_blend=0.3257  (9s)
+    B0005        C                  seed=13    rmse_label=0.0790  rmse_tau=0.3103  rmse_tau_blend=0.3103  (8s)
+    B0006        C                  seed=42    rmse_label=0.1328  rmse_tau=0.5430  rmse_tau_blend=0.5430  (9s)
+    B0006        C                  seed=7     rmse_label=0.1028  rmse_tau=0.5186  rmse_tau_blend=0.5186  (8s)

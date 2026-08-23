@@ -1,0 +1,354 @@
+==============================================================================
+E3.1  label geometry — does g* diverge from y* as c grows?
+==============================================================================
+
+  power(beta=3.0)   sigma^2 = 0.02^2 (1 + c tau^2)
+    c      ||g*-y*||_2  sup|g*-y*|   ||g*-lin||_2   CVI      J[lin]    J[y*]     J[g*]     J_min
+        0     0.00000     0.00000       0.27603   1.334    4500.0    2500.0    2500.0    2500.0
+        1     0.02171     0.03671       0.25708   1.202    2671.5    1609.5    1597.0    1597.0
+        4     0.04691     0.07701       0.23406   1.076    1247.2     837.0     806.1     806.1
+       16     0.07142     0.11345       0.21030   0.974     410.0     313.4     284.7     284.7
+       64     0.08657     0.13426       0.19469   0.923     112.7      96.0      81.7      81.7
+    CHECK c=0:  max|g* - y*| = 1.501e-06   (Corollary 1: should be 0 up to quadrature error)
+    CHECK c=0:  max|g*(sigma2=const) - g*(sigma2=None)| = 9.808e-13
+
+  exp(alpha=3.0)   sigma^2 = 0.02^2 (1 + c tau^2)
+    c      ||g*-y*||_2  sup|g*-y*|   ||g*-lin||_2   CVI      J[lin]    J[y*]     J[g*]     J_min
+        0     0.00000     0.00000       0.24146   1.420    4143.0    2500.0    2500.0    2500.0
+        1     0.01869     0.02753       0.26005   1.487    3965.4    2254.9    2243.4    2243.4
+        4     0.04720     0.07220       0.28790   1.613    3636.1    1902.5    1846.5    1846.5
+       16     0.08915     0.14358       0.32743   1.865    3030.9    1418.0    1280.9    1280.9
+       64     0.13486     0.22870       0.36849   2.278    2246.2     940.7     741.6     741.6
+    CHECK c=0:  max|g* - y*| = 2.366e-06   (Corollary 1: should be 0 up to quadrature error)
+    CHECK c=0:  max|g*(sigma2=const) - g*(sigma2=None)| = 9.801e-13
+==============================================================================
+E3.2  PRIMARY sweep — Protocol B (multi-unit hold-out, full-life training)
+==============================================================================
+
+  [B 1/30] power(beta=3.0) c=   0 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0196  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0118  late=0.0162  rmse_label=0.2911  own=0.0118  [15.8s]
+      physics            rmse_tau=0.0500  late=0.0072  rmse_label=0.0241  own=0.0142  [13.4s]
+      fisher             rmse_tau=0.0500  late=0.0072  rmse_label=0.0241  own=0.0142  [13.7s]
+      fisher_assume_c64  rmse_tau=0.0263  late=0.0087  rmse_label=0.0941  own=0.0131  [14.7s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [B 2/30] power(beta=3.0) c=   0 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0211  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0113  late=0.0159  rmse_label=0.2917  own=0.0113  [17.1s]
+      physics            rmse_tau=0.0472  late=0.0055  rmse_label=0.0245  own=0.0112  [16.4s]
+      fisher             rmse_tau=0.0474  late=0.0054  rmse_label=0.0245  own=0.0113  [14.5s]
+      fisher_assume_c64  rmse_tau=0.0280  late=0.0081  rmse_label=0.0952  own=0.0134  [14.5s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [B 3/30] power(beta=3.0) c=   0 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0209  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0118  late=0.0164  rmse_label=0.2915  own=0.0118  [14.0s]
+      physics            rmse_tau=0.0501  late=0.0054  rmse_label=0.0243  own=0.0121  [14.2s]
+      fisher             rmse_tau=0.0501  late=0.0054  rmse_label=0.0243  own=0.0121  [14.2s]
+      fisher_assume_c64  rmse_tau=0.0257  late=0.0084  rmse_label=0.0946  own=0.0128  [13.5s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [B 4/30] power(beta=3.0) c=   1 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0229  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0118  late=0.0162  rmse_label=0.2914  own=0.0118  [13.6s]
+      physics            rmse_tau=0.0501  late=0.0074  rmse_label=0.0268  own=0.0143  [14.1s]
+      fisher             rmse_tau=0.0447  late=0.0078  rmse_label=0.0350  own=0.0140  [16.0s]
+      fisher_wrongnoise  rmse_tau=0.0501  late=0.0074  rmse_label=0.0268  own=0.0143  [16.3s]
+
+  [B 5/30] power(beta=3.0) c=   1 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0247  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0112  late=0.0157  rmse_label=0.2921  own=0.0112  [16.1s]
+      physics            rmse_tau=0.0475  late=0.0058  rmse_label=0.0278  own=0.0116  [15.3s]
+      fisher             rmse_tau=0.0433  late=0.0064  rmse_label=0.0366  own=0.0117  [15.7s]
+      fisher_wrongnoise  rmse_tau=0.0475  late=0.0058  rmse_label=0.0278  own=0.0116  [13.8s]
+
+  [B 6/30] power(beta=3.0) c=   1 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0244  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0119  late=0.0165  rmse_label=0.2917  own=0.0119  [13.8s]
+      physics            rmse_tau=0.0502  late=0.0056  rmse_label=0.0276  own=0.0124  [15.3s]
+      fisher             rmse_tau=0.0455  late=0.0068  rmse_label=0.0360  own=0.0132  [17.5s]
+      fisher_wrongnoise  rmse_tau=0.0502  late=0.0056  rmse_label=0.0275  own=0.0124  [17.9s]
+
+  [B 7/30] power(beta=3.0) c=   4 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0306  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0119  late=0.0162  rmse_label=0.2922  own=0.0119  [14.4s]
+      physics            rmse_tau=0.0502  late=0.0079  rmse_label=0.0335  own=0.0148  [14.3s]
+      fisher             rmse_tau=0.0376  late=0.0086  rmse_label=0.0594  own=0.0138  [14.8s]
+      fisher_wrongnoise  rmse_tau=0.0502  late=0.0079  rmse_label=0.0335  own=0.0148  [13.9s]
+
+  [B 8/30] power(beta=3.0) c=   4 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0332  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0113  late=0.0159  rmse_label=0.2933  own=0.0113  [11.2s]
+      physics            rmse_tau=0.0477  late=0.0066  rmse_label=0.0359  own=0.0124  [13.0s]
+      fisher             rmse_tau=0.0366  late=0.0081  rmse_label=0.0620  own=0.0129  [13.3s]
+      fisher_wrongnoise  rmse_tau=0.0476  late=0.0066  rmse_label=0.0359  own=0.0124  [12.2s]
+
+  [B 9/30] power(beta=3.0) c=   4 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0329  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0120  late=0.0167  rmse_label=0.2926  own=0.0120  [12.9s]
+      physics            rmse_tau=0.0503  late=0.0061  rmse_label=0.0355  own=0.0128  [12.3s]
+      fisher             rmse_tau=0.0373  late=0.0081  rmse_label=0.0608  own=0.0135  [13.8s]
+      fisher_wrongnoise  rmse_tau=0.0503  late=0.0061  rmse_label=0.0355  own=0.0128  [18.9s]
+
+  [B 10/30] power(beta=3.0) c=  16 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0509  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0122  late=0.0166  rmse_label=0.2952  own=0.0122  [12.4s]
+      physics            rmse_tau=0.0506  late=0.0096  rmse_label=0.0528  own=0.0163  [11.9s]
+      fisher             rmse_tau=0.0307  late=0.0102  rmse_label=0.0916  own=0.0145  [16.0s]
+      fisher_wrongnoise  rmse_tau=0.0505  late=0.0096  rmse_label=0.0527  own=0.0163  [16.5s]
+
+  [B 11/30] power(beta=3.0) c=  16 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0554  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0120  late=0.0169  rmse_label=0.2974  own=0.0120  [14.9s]
+      physics            rmse_tau=0.0479  late=0.0094  rmse_label=0.0576  own=0.0152  [14.0s]
+      fisher             rmse_tau=0.0336  late=0.0109  rmse_label=0.0961  own=0.0158  [14.8s]
+      fisher_wrongnoise  rmse_tau=0.0479  late=0.0094  rmse_label=0.0576  own=0.0152  [12.6s]
+
+  [B 12/30] power(beta=3.0) c=  16 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0550  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0126  late=0.0173  rmse_label=0.2960  own=0.0126  [12.6s]
+      physics            rmse_tau=0.0509  late=0.0079  rmse_label=0.0570  own=0.0146  [10.9s]
+      fisher             rmse_tau=0.0314  late=0.0097  rmse_label=0.0943  own=0.0147  [13.1s]
+      fisher_wrongnoise  rmse_tau=0.0508  late=0.0079  rmse_label=0.0570  own=0.0146  [12.6s]
+
+  [B 13/30] power(beta=3.0) c=  64 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0960  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0134  late=0.0181  rmse_label=0.3067  own=0.0134  [13.1s]
+      physics            rmse_tau=0.0515  late=0.0136  rmse_label=0.0971  own=0.0204  [12.3s]
+      fisher             rmse_tau=0.0274  late=0.0135  rmse_label=0.1331  own=0.0170  [12.0s]
+      fisher_wrongnoise  rmse_tau=0.0515  late=0.0136  rmse_label=0.0971  own=0.0204  [12.5s]
+
+  [B 14/30] power(beta=3.0) c=  64 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.1045  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0137  late=0.0194  rmse_label=0.3120  own=0.0137  [12.4s]
+      physics            rmse_tau=0.0497  late=0.0161  rmse_label=0.1067  own=0.0231  [13.6s]
+      fisher             rmse_tau=0.0304  late=0.0165  rmse_label=0.1421  own=0.0204  [13.6s]
+      fisher_wrongnoise  rmse_tau=0.0496  late=0.0161  rmse_label=0.1067  own=0.0231  [13.5s]
+
+  [B 15/30] power(beta=3.0) c=  64 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.1039  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0145  late=0.0193  rmse_label=0.3091  own=0.0145  [14.6s]
+      physics            rmse_tau=0.0521  late=0.0125  rmse_label=0.1057  own=0.0195  [13.5s]
+      fisher             rmse_tau=0.0268  late=0.0127  rmse_label=0.1394  own=0.0171  [12.1s]
+      fisher_wrongnoise  rmse_tau=0.0521  late=0.0125  rmse_label=0.1057  own=0.0195  [11.4s]
+
+  [B 16/30] exp(alpha=3.0) c=   0 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0196  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0107  late=0.0160  rmse_label=0.2519  own=0.0107  [11.8s]
+      physics            rmse_tau=0.0444  late=0.0759  rmse_label=0.0234  own=0.0127  [11.9s]
+      fisher             rmse_tau=0.0444  late=0.0759  rmse_label=0.0234  own=0.0127  [12.7s]
+      fisher_assume_c64  rmse_tau=0.0882  late=0.1524  rmse_label=0.1388  own=0.0100  [11.6s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.80e-13) -> copied, not retrained
+
+  [B 17/30] exp(alpha=3.0) c=   0 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0211  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0115  late=0.0176  rmse_label=0.2519  own=0.0115  [13.8s]
+      physics            rmse_tau=0.0384  late=0.0655  rmse_label=0.0254  own=0.0127  [12.7s]
+      fisher             rmse_tau=0.0384  late=0.0655  rmse_label=0.0254  own=0.0127  [11.4s]
+      fisher_assume_c64  rmse_tau=0.0905  late=0.1564  rmse_label=0.1393  own=0.0093  [11.6s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.80e-13) -> copied, not retrained
+
+  [B 18/30] exp(alpha=3.0) c=   0 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0209  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0113  late=0.0170  rmse_label=0.2519  own=0.0113  [11.6s]
+      physics            rmse_tau=0.0372  late=0.0635  rmse_label=0.0240  own=0.0118  [11.7s]
+      fisher             rmse_tau=0.0372  late=0.0635  rmse_label=0.0240  own=0.0118  [11.9s]
+      fisher_assume_c64  rmse_tau=0.1057  late=0.1810  rmse_label=0.1396  own=0.0129  [11.8s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.80e-13) -> copied, not retrained
+
+  [B 19/30] exp(alpha=3.0) c=   1 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0229  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0108  late=0.0160  rmse_label=0.2522  own=0.0108  [11.5s]
+      physics            rmse_tau=0.0443  late=0.0758  rmse_label=0.0262  own=0.0127  [11.7s]
+      fisher             rmse_tau=0.0445  late=0.0763  rmse_label=0.0326  own=0.0112  [11.6s]
+      fisher_wrongnoise  rmse_tau=0.0443  late=0.0758  rmse_label=0.0262  own=0.0127  [11.7s]
+
+  [B 20/30] exp(alpha=3.0) c=   1 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0247  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0116  late=0.0179  rmse_label=0.2522  own=0.0116  [12.0s]
+      physics            rmse_tau=0.0385  late=0.0656  rmse_label=0.0285  own=0.0127  [12.2s]
+      fisher             rmse_tau=0.0446  late=0.0764  rmse_label=0.0352  own=0.0121  [11.4s]
+      fisher_wrongnoise  rmse_tau=0.0385  late=0.0656  rmse_label=0.0285  own=0.0127  [11.7s]
+
+  [B 21/30] exp(alpha=3.0) c=   1 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0244  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0115  late=0.0172  rmse_label=0.2522  own=0.0115  [13.9s]
+      physics            rmse_tau=0.0372  late=0.0635  rmse_label=0.0272  own=0.0117  [13.5s]
+      fisher             rmse_tau=0.0463  late=0.0793  rmse_label=0.0342  own=0.0118  [13.4s]
+      fisher_wrongnoise  rmse_tau=0.0372  late=0.0635  rmse_label=0.0272  own=0.0117  [11.6s]
+
+  [B 22/30] exp(alpha=3.0) c=   4 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0306  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0109  late=0.0162  rmse_label=0.2529  own=0.0109  [11.7s]
+      physics            rmse_tau=0.0442  late=0.0756  rmse_label=0.0332  own=0.0126  [11.7s]
+      fisher             rmse_tau=0.0554  late=0.0955  rmse_label=0.0596  own=0.0112  [11.6s]
+      fisher_wrongnoise  rmse_tau=0.0442  late=0.0756  rmse_label=0.0332  own=0.0126  [11.6s]
+
+  [B 23/30] exp(alpha=3.0) c=   4 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0332  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0120  late=0.0185  rmse_label=0.2530  own=0.0120  [11.6s]
+      physics            rmse_tau=0.0387  late=0.0659  rmse_label=0.0361  own=0.0127  [11.6s]
+      fisher             rmse_tau=0.0543  late=0.0935  rmse_label=0.0620  own=0.0113  [11.7s]
+      fisher_wrongnoise  rmse_tau=0.0387  late=0.0659  rmse_label=0.0361  own=0.0127  [11.6s]
+
+  [B 24/30] exp(alpha=3.0) c=   4 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0329  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0119  late=0.0178  rmse_label=0.2531  own=0.0119  [11.1s]
+      physics            rmse_tau=0.0373  late=0.0636  rmse_label=0.0350  own=0.0118  [10.5s]
+      fisher             rmse_tau=0.0596  late=0.1025  rmse_label=0.0614  own=0.0121  [10.8s]
+      fisher_wrongnoise  rmse_tau=0.0373  late=0.0636  rmse_label=0.0350  own=0.0118  [10.7s]
+
+  [B 25/30] exp(alpha=3.0) c=  16 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0509  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0114  late=0.0170  rmse_label=0.2560  own=0.0114  [11.3s]
+      physics            rmse_tau=0.0440  late=0.0752  rmse_label=0.0526  own=0.0127  [11.3s]
+      fisher             rmse_tau=0.0666  late=0.1150  rmse_label=0.1062  own=0.0101  [12.0s]
+      fisher_wrongnoise  rmse_tau=0.0440  late=0.0752  rmse_label=0.0526  own=0.0127  [11.3s]
+
+  [B 26/30] exp(alpha=3.0) c=  16 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0554  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0130  late=0.0201  rmse_label=0.2563  own=0.0130  [11.7s]
+      physics            rmse_tau=0.0396  late=0.0674  rmse_label=0.0572  own=0.0129  [11.4s]
+      fisher             rmse_tau=0.0819  late=0.1416  rmse_label=0.1092  own=0.0114  [11.5s]
+      fisher_wrongnoise  rmse_tau=0.0396  late=0.0674  rmse_label=0.0572  own=0.0129  [11.5s]
+
+  [B 27/30] exp(alpha=3.0) c=  16 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0550  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0132  late=0.0196  rmse_label=0.2569  own=0.0132  [11.5s]
+      physics            rmse_tau=0.0376  late=0.0640  rmse_label=0.0562  own=0.0120  [11.5s]
+      fisher             rmse_tau=0.0776  late=0.1336  rmse_label=0.1093  own=0.0128  [11.5s]
+      fisher_wrongnoise  rmse_tau=0.0376  late=0.0640  rmse_label=0.0562  own=0.0120  [11.2s]
+
+  [B 28/30] exp(alpha=3.0) c=  64 seed=42 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.0960  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0125  late=0.0183  rmse_label=0.2678  own=0.0125  [11.6s]
+      physics            rmse_tau=0.0437  late=0.0745  rmse_label=0.0970  own=0.0130  [11.4s]
+      fisher             rmse_tau=0.0843  late=0.1454  rmse_label=0.1681  own=0.0101  [11.3s]
+      fisher_wrongnoise  rmse_tau=0.0437  late=0.0745  rmse_label=0.0970  own=0.0130  [11.5s]
+
+  [B 29/30] exp(alpha=3.0) c=  64 seed=7 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.1045  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0133  late=0.0206  rmse_label=0.2698  own=0.0133  [11.3s]
+      physics            rmse_tau=0.0410  late=0.0694  rmse_label=0.1056  own=0.0134  [11.4s]
+      fisher             rmse_tau=0.0932  late=0.1610  rmse_label=0.1740  own=0.0099  [11.3s]
+      fisher_wrongnoise  rmse_tau=0.0410  late=0.0694  rmse_label=0.1056  own=0.0134  [11.4s]
+
+  [B 30/30] exp(alpha=3.0) c=  64 seed=13 Ntr=720 Nte=720 tau_te=[0.10,1.00] sd(resid_te)=0.1039  const-predictor rmse_tau=0.2611
+      linear             rmse_tau=0.0153  late=0.0224  rmse_label=0.2712  own=0.0153  [11.4s]
+      physics            rmse_tau=0.0386  late=0.0652  rmse_label=0.1045  own=0.0128  [11.5s]
+      fisher             rmse_tau=0.1063  late=0.1819  rmse_label=0.1735  own=0.0133  [11.8s]
+      fisher_wrongnoise  rmse_tau=0.0386  late=0.0652  rmse_label=0.1045  own=0.0128  [11.8s]
+
+  Protocol B done, elapsed 25.8 min
+==============================================================================
+E3.3  Protocol A — paper-faithful 70/30 in-time split (power-law only, c in {0, 64})
+==============================================================================
+
+  [A 1/6] power(beta=3.0) c=   0 seed=42 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.0188  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1414  late=0.1414  rmse_label=0.1822  own=0.1414  [8.6s]
+      physics            rmse_tau=0.1424  late=0.1424  rmse_label=0.3042  own=0.3036  [8.0s]
+      fisher             rmse_tau=0.1424  late=0.1424  rmse_label=0.3042  own=0.3036  [9.4s]
+      fisher_assume_c64  rmse_tau=0.1552  late=0.1552  rmse_label=0.2239  own=0.2648  [9.5s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [A 2/6] power(beta=3.0) c=   0 seed=7 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.0214  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1469  late=0.1469  rmse_label=0.1806  own=0.1469  [9.1s]
+      physics            rmse_tau=0.1561  late=0.1561  rmse_label=0.3250  own=0.3251  [8.0s]
+      fisher             rmse_tau=0.1564  late=0.1564  rmse_label=0.3255  own=0.3255  [8.7s]
+      fisher_assume_c64  rmse_tau=0.1511  late=0.1511  rmse_label=0.2168  own=0.2586  [7.9s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [A 3/6] power(beta=3.0) c=   0 seed=13 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.0206  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1333  late=0.1333  rmse_label=0.1826  own=0.1333  [8.0s]
+      physics            rmse_tau=0.1603  late=0.1603  rmse_label=0.3330  own=0.3321  [8.0s]
+      fisher             rmse_tau=0.1603  late=0.1603  rmse_label=0.3330  own=0.3321  [8.2s]
+      fisher_assume_c64  rmse_tau=0.1773  late=0.1773  rmse_label=0.2517  own=0.2971  [9.9s]
+      fisher_wrongnoise  == fisher at c=0 (max label diff 9.81e-13) -> copied, not retrained
+
+  [A 4/6] power(beta=3.0) c=  64 seed=42 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.1321  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1400  late=0.1400  rmse_label=0.2249  own=0.1400  [9.3s]
+      physics            rmse_tau=0.1420  late=0.1420  rmse_label=0.3303  own=0.3029  [7.7s]
+      fisher             rmse_tau=0.1546  late=0.1546  rmse_label=0.2588  own=0.2640  [8.0s]
+      fisher_wrongnoise  rmse_tau=0.1419  late=0.1419  rmse_label=0.3301  own=0.3027  [8.4s]
+
+  [A 5/6] power(beta=3.0) c=  64 seed=7 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.1493  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1479  late=0.1479  rmse_label=0.2405  own=0.1479  [7.9s]
+      physics            rmse_tau=0.1575  late=0.1575  rmse_label=0.3551  own=0.3271  [8.0s]
+      fisher             rmse_tau=0.1523  late=0.1523  rmse_label=0.2629  own=0.2603  [8.0s]
+      fisher_wrongnoise  rmse_tau=0.1575  late=0.1575  rmse_label=0.3551  own=0.3271  [8.2s]
+
+  [A 6/6] power(beta=3.0) c=  64 seed=13 Ntr=500 Nte=220 tau_te=[0.73,1.00] sd(resid_te)=0.1448  const-predictor rmse_tau=0.0798
+      linear             rmse_tau=0.1340  late=0.1340  rmse_label=0.2279  own=0.1340  [8.5s]
+      physics            rmse_tau=0.1602  late=0.1602  rmse_label=0.3638  own=0.3319  [8.8s]
+      fisher             rmse_tau=0.1786  late=0.1786  rmse_label=0.2917  own=0.2991  [10.1s]
+      fisher_wrongnoise  rmse_tau=0.1602  late=0.1602  rmse_label=0.3638  own=0.3319  [10.4s]
+==============================================================================
+E3.4  paired comparisons  (primary metric = rmse_tau)
+==============================================================================
+
+  ---- protocol B : mean +- std of rmse_tau over 3 replicates ----
+    exp(alpha=3.0)
+      c                linear            physics             fisher  fisher_wrongnoise  fisher_assume_c64
+        0      0.0112+-0.0004     0.0400+-0.0039     0.0400+-0.0039     0.0400+-0.0039     0.0948+-0.0095
+        1      0.0113+-0.0005     0.0400+-0.0038     0.0451+-0.0010     0.0400+-0.0038                   
+        4      0.0116+-0.0006     0.0400+-0.0037     0.0564+-0.0028     0.0400+-0.0037                   
+       16      0.0125+-0.0009     0.0404+-0.0033     0.0754+-0.0079     0.0404+-0.0033                   
+       64      0.0137+-0.0015     0.0411+-0.0026     0.0946+-0.0111     0.0411+-0.0026                   
+    power(beta=3.0)
+      c                linear            physics             fisher  fisher_wrongnoise  fisher_assume_c64
+        0      0.0116+-0.0003     0.0491+-0.0016     0.0492+-0.0015     0.0492+-0.0015     0.0267+-0.0012
+        1      0.0116+-0.0004     0.0492+-0.0015     0.0445+-0.0012     0.0492+-0.0015                   
+        4      0.0118+-0.0004     0.0494+-0.0015     0.0372+-0.0005     0.0494+-0.0015                   
+       16      0.0123+-0.0003     0.0498+-0.0017     0.0319+-0.0015     0.0497+-0.0016                   
+       64      0.0138+-0.0006     0.0511+-0.0013     0.0282+-0.0019     0.0511+-0.0013                   
+
+  ---- protocol A : mean +- std of rmse_tau over 3 replicates ----
+    power(beta=3.0)
+      c                linear            physics             fisher  fisher_wrongnoise  fisher_assume_c64
+        0      0.1405+-0.0068     0.1529+-0.0094     0.1530+-0.0094     0.1530+-0.0094     0.1612+-0.0141
+       64      0.1406+-0.0070     0.1532+-0.0098     0.1618+-0.0146     0.1532+-0.0099                   
+
+  ---- headline paired tests on rmse_tau (fisher vs physics) ----
+    [A] power(beta=3.0)  c=   0  physics 0.1529+-0.0094 -> fisher 0.1530+-0.0094     -0.06% +- 0.11  wins 1/3  p=0.4234  within seed noise
+    [A] power(beta=3.0)  c=  64  physics 0.1532+-0.0098 -> fisher 0.1618+-0.0146     -5.70% +- 7.90  wins 1/3  p=0.3488  within seed noise
+    [B] exp(alpha=3.0)   c=   0  physics 0.0400+-0.0039 -> fisher 0.0400+-0.0039     -0.00% +- 0.00  wins 2/3  p=0.5095  within seed noise
+    [B] exp(alpha=3.0)   c=   1  physics 0.0400+-0.0038 -> fisher 0.0451+-0.0010    -13.58% +-12.34  wins 0/3  p=0.1930  EXCEEDS seed noise
+    [B] exp(alpha=3.0)   c=   4  physics 0.0400+-0.0037 -> fisher 0.0564+-0.0028    -41.94% +-17.34  wins 0/3  p=0.0367  EXCEEDS seed noise
+    [B] exp(alpha=3.0)   c=  16  physics 0.0404+-0.0033 -> fisher 0.0754+-0.0079    -88.28% +-31.85  wins 0/3  p=0.0301  EXCEEDS seed noise
+    [B] exp(alpha=3.0)   c=  64  physics 0.0411+-0.0026 -> fisher 0.0946+-0.0111   -131.94% +-41.55  wins 0/3  p=0.0210  EXCEEDS seed noise
+    [B] power(beta=3.0)  c=   0  physics 0.0491+-0.0016 -> fisher 0.0492+-0.0015     -0.14% +- 0.24  wins 2/3  p=0.4245  within seed noise
+    [B] power(beta=3.0)  c=   1  physics 0.0492+-0.0015 -> fisher 0.0445+-0.0012     +9.63% +- 0.97  wins 3/3  p=0.0049  EXCEEDS seed noise
+    [B] power(beta=3.0)  c=   4  physics 0.0494+-0.0015 -> fisher 0.0372+-0.0005    +24.74% +- 1.30  wins 3/3  p=0.0022  EXCEEDS seed noise
+    [B] power(beta=3.0)  c=  16  physics 0.0498+-0.0017 -> fisher 0.0319+-0.0015    +35.72% +- 5.21  wins 3/3  p=0.0101  EXCEEDS seed noise
+    [B] power(beta=3.0)  c=  64  physics 0.0511+-0.0013 -> fisher 0.0282+-0.0019    +44.74% +- 5.20  wins 3/3  p=0.0064  EXCEEDS seed noise
+
+  ---- headline paired tests on rmse_tau (fisher vs linear) ----
+    [A] power(beta=3.0)  c=   0  linear 0.1405+-0.0068 -> fisher 0.1530+-0.0094     -9.14% +-10.04  wins 0/3  p=0.2441
+    [A] power(beta=3.0)  c=  64  linear 0.1406+-0.0070 -> fisher 0.1618+-0.0146    -15.57% +-15.84  wins 0/3  p=0.2218
+    [B] exp(alpha=3.0)   c=   0  linear 0.0112+-0.0004 -> fisher 0.0400+-0.0039   -258.88% +-48.26  wins 0/3  p=0.0072
+    [B] exp(alpha=3.0)   c=   1  linear 0.0113+-0.0005 -> fisher 0.0451+-0.0010   -299.62% +-15.07  wins 0/3  p=0.0003
+    [B] exp(alpha=3.0)   c=   4  linear 0.0116+-0.0006 -> fisher 0.0564+-0.0028   -386.81% +-29.68  wins 0/3  p=0.0012
+    [B] exp(alpha=3.0)   c=  16  linear 0.0125+-0.0009 -> fisher 0.0754+-0.0079   -501.30% +-26.49  wins 0/3  p=0.0041
+    [B] exp(alpha=3.0)   c=  64  linear 0.0137+-0.0015 -> fisher 0.0946+-0.0111   -590.10% +-12.18  wins 0/3  p=0.0047
+    [B] power(beta=3.0)  c=   0  linear 0.0116+-0.0003 -> fisher 0.0492+-0.0015   -322.57% +- 2.18  wins 0/3  p=0.0003
+    [B] power(beta=3.0)  c=   1  linear 0.0116+-0.0004 -> fisher 0.0445+-0.0012   -282.73% +- 4.32  wins 0/3  p=0.0002
+    [B] power(beta=3.0)  c=   4  linear 0.0118+-0.0004 -> fisher 0.0372+-0.0005   -215.98% +- 6.32  wins 0/3  p=0.0000
+    [B] power(beta=3.0)  c=  16  linear 0.0123+-0.0003 -> fisher 0.0319+-0.0015   -159.98% +-17.93  wins 0/3  p=0.0026
+    [B] power(beta=3.0)  c=  64  linear 0.0138+-0.0006 -> fisher 0.0282+-0.0019   -104.04% +-18.06  wins 0/3  p=0.0076
+
+  ---- CONTROL: mis-specified g*(assume c=64) on c=0 data ----
+    [A] power(beta=3.0)  c=0  physics 0.1529 -> g*(assume c=64) 0.1612     -5.47% +- 7.52  wins 1/3
+    [B] exp(alpha=3.0)   c=0  physics 0.0400 -> g*(assume c=64) 0.0948   -139.47% +-42.90  wins 0/3
+    [B] power(beta=3.0)  c=0  physics 0.0491 -> g*(assume c=64) 0.0267    +45.61% +- 4.21  wins 3/3
+    If this is strongly POSITIVE the 'Fisher gain' is a label-conditioning artefact, not noise modelling.
+==============================================================================
+E3.5  where does the difference live?  rmse_tau by tau bin (protocol B, mean over replicates)
+==============================================================================
+
+  exp(alpha=3.0)  c=0
+    label                   0.10_0.30     0.30_0.50     0.50_0.70     0.70_0.85     0.85_1.00
+    linear                     0.0109        0.0026        0.0033        0.0077        0.0225
+    physics                    0.0089        0.0041        0.0100        0.0163        0.0952
+    fisher                     0.0089        0.0041        0.0100        0.0163        0.0952
+    fisher_wrongnoise          0.0089        0.0041        0.0100        0.0163        0.0952
+    fisher_assume_c64          0.0064        0.0087        0.0159        0.0931        0.2111
+
+  exp(alpha=3.0)  c=64
+    label                   0.10_0.30     0.30_0.50     0.50_0.70     0.70_0.85     0.85_1.00
+    linear                     0.0111        0.0053        0.0078        0.0147        0.0247
+    physics                    0.0094        0.0069        0.0132        0.0212        0.0962
+    fisher                     0.0073        0.0109        0.0172        0.0940        0.2101
+    fisher_wrongnoise          0.0094        0.0069        0.0132        0.0212        0.0962
+
+  power(beta=3.0)  c=0
+    label                   0.10_0.30     0.30_0.50     0.50_0.70     0.70_0.85     0.85_1.00
+    linear                     0.0136        0.0039        0.0038        0.0072        0.0217
+    physics                    0.1031        0.0118        0.0048        0.0032        0.0078
+    fisher                     0.1032        0.0118        0.0049        0.0032        0.0078
+    fisher_wrongnoise          0.1032        0.0118        0.0049        0.0032        0.0078
+    fisher_assume_c64          0.0545        0.0103        0.0039        0.0025        0.0116
+
+  power(beta=3.0)  c=64
+    label                   0.10_0.30     0.30_0.50     0.50_0.70     0.70_0.85     0.85_1.00
+    linear                     0.0141        0.0071        0.0085        0.0133        0.0232
+    physics                    0.1052        0.0147        0.0118        0.0139        0.0142
+    fisher                     0.0551        0.0125        0.0086        0.0126        0.0157
+    fisher_wrongnoise          0.1052        0.0147        0.0118        0.0139        0.0142
+
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e3_heteroscedastic.pdf
+==============================================================================
+E3 done.  total wall clock 29.3 min
+==============================================================================
+  results/: e3_SMOKE_all_runs.csv, e3_SMOKE_mechanism.csv, e3_SMOKE_paired.csv, e3_SMOKE_summary.json, e3_SMOKE_sweep_protocolA.csv, e3_SMOKE_sweep_protocolB.csv, e3_all_runs.csv, e3_mechanism.csv, e3_paired.csv, e3_run.log, e3_summary.json, e3_sweep_protocolA.csv, e3_sweep_protocolB.csv

@@ -1,0 +1,9 @@
+==============================================================================
+E5  bearings shard 0: ['Bearing1_2', 'Bearing2_1', 'Bearing3_1']
+==============================================================================
+  Bearing1_2  beta=6.000  n=871
+  Bearing2_1  beta=1.500  n=911
+  Bearing3_1  beta=5.322  n=515
+    Bearing1_2   B_anchor_lam1      seed=42    rmse_label=0.3397  rmse_tau=0.4167  rmse_tau_blend=0.1391  (194s)
+    Bearing1_2   B_anchor_lam1      seed=7     rmse_label=0.3293  rmse_tau=0.4305  rmse_tau_blend=0.1518  (189s)
+    Bearing1_2   B_anchor_lam1      seed=13    rmse_label=0.3123  rmse_tau=0.4525  rmse_tau_blend=0.1729  (75s)

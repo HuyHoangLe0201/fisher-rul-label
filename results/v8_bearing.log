@@ -1,0 +1,121 @@
+==============================================================================
+V8 blend + FLEET PRIOR — bearing  archs=['lstm'] seeds=[42, 7, 13] epochs=40
+==============================================================================
+
+--- test=Bearing1_1  beta=31.48 (fleet, cond 1, n=1)  ratio=5.67  CVI=5.464
+    g=0.0   lstm  s42    rmse_tau=0.2112 skill=+0.264 BEATS (51.7s)
+    g=0.0   lstm  s7     rmse_tau=0.2256 skill=+0.213 BEATS (51.7s)
+    g=0.0   lstm  s13    rmse_tau=0.2210 skill=+0.229 BEATS (48.7s)
+    g=0.25  lstm  s42    rmse_tau=0.2293 skill=+0.200 BEATS (48.7s)
+    g=0.25  lstm  s7     rmse_tau=0.2241 skill=+0.218 BEATS (48.6s)
+    g=0.25  lstm  s13    rmse_tau=0.2205 skill=+0.231 BEATS (48.8s)
+    g=0.5   lstm  s42    rmse_tau=0.2286 skill=+0.203 BEATS (49.0s)
+    g=0.5   lstm  s7     rmse_tau=0.2213 skill=+0.228 BEATS (47.5s)
+    g=0.5   lstm  s13    rmse_tau=0.2196 skill=+0.234 BEATS (44.2s)
+    g=0.75  lstm  s42    rmse_tau=0.2068 skill=+0.279 BEATS (44.1s)
+    g=0.75  lstm  s7     rmse_tau=0.2081 skill=+0.274 BEATS (44.1s)
+    g=0.75  lstm  s13    rmse_tau=0.2064 skill=+0.280 BEATS (44.1s)
+    g=1.0   lstm  s42    rmse_tau=0.4569 skill=-0.594       (44.4s)
+    g=1.0   lstm  s7     rmse_tau=0.4567 skill=-0.593       (44.3s)
+    g=1.0   lstm  s13    rmse_tau=0.4570 skill=-0.594       (44.5s)
+
+--- test=Bearing1_2  beta=24.74 (fleet, cond 1, n=1)  ratio=5.67  CVI=4.828
+    g=0.0   lstm  s42    rmse_tau=0.2602 skill=+0.079 BEATS (63.2s)
+    g=0.0   lstm  s7     rmse_tau=0.2603 skill=+0.078 BEATS (63.2s)
+    g=0.0   lstm  s13    rmse_tau=0.2611 skill=+0.075 BEATS (63.5s)
+    g=0.25  lstm  s42    rmse_tau=0.2510 skill=+0.111 BEATS (64.2s)
+    g=0.25  lstm  s7     rmse_tau=0.2550 skill=+0.097 BEATS (63.6s)
+    g=0.25  lstm  s13    rmse_tau=0.2551 skill=+0.096 BEATS (64.1s)
+    g=0.5   lstm  s42    rmse_tau=0.2538 skill=+0.101 BEATS (63.4s)
+    g=0.5   lstm  s7     rmse_tau=0.2548 skill=+0.097 BEATS (63.8s)
+    g=0.5   lstm  s13    rmse_tau=0.2544 skill=+0.099 BEATS (63.8s)
+    g=0.75  lstm  s42    rmse_tau=0.2387 skill=+0.155 BEATS (63.9s)
+    g=0.75  lstm  s7     rmse_tau=0.2379 skill=+0.157 BEATS (63.5s)
+    g=0.75  lstm  s13    rmse_tau=0.2399 skill=+0.150 BEATS (63.4s)
+    g=1.0   lstm  s42    rmse_tau=0.4245 skill=-0.503       (63.5s)
+    g=1.0   lstm  s7     rmse_tau=0.4244 skill=-0.503       (63.9s)
+    g=1.0   lstm  s13    rmse_tau=0.4242 skill=-0.502       (64.5s)
+
+--- test=Bearing2_1  beta=1.84 (fleet, cond 2, n=1)  ratio=6.24  CVI=0.808
+    g=0.0   lstm  s42    rmse_tau=0.2759 skill=+0.024 BEATS (63.1s)
+    g=0.0   lstm  s7     rmse_tau=0.2755 skill=+0.025 BEATS (63.6s)
+    g=0.0   lstm  s13    rmse_tau=0.2845 skill=-0.007       (63.2s)
+    g=0.25  lstm  s42    rmse_tau=0.2389 skill=+0.155 BEATS (63.2s)
+    g=0.25  lstm  s7     rmse_tau=0.2391 skill=+0.154 BEATS (63.4s)
+    g=0.25  lstm  s13    rmse_tau=0.2425 skill=+0.142 BEATS (63.2s)
+    g=0.5   lstm  s42    rmse_tau=0.2142 skill=+0.242 BEATS (63.1s)
+    g=0.5   lstm  s7     rmse_tau=0.2164 skill=+0.234 BEATS (63.4s)
+    g=0.5   lstm  s13    rmse_tau=0.2168 skill=+0.233 BEATS (63.5s)
+    g=0.75  lstm  s42    rmse_tau=0.2240 skill=+0.207 BEATS (63.1s)
+    g=0.75  lstm  s7     rmse_tau=0.2277 skill=+0.194 BEATS (63.5s)
+    g=0.75  lstm  s13    rmse_tau=0.2265 skill=+0.199 BEATS (64.0s)
+    g=1.0   lstm  s42    rmse_tau=0.2737 skill=+0.032 BEATS (63.4s)
+    g=1.0   lstm  s7     rmse_tau=0.2754 skill=+0.026 BEATS (63.9s)
+    g=1.0   lstm  s13    rmse_tau=0.2820 skill=+0.002 BEATS (63.4s)
+
+--- test=Bearing2_2  beta=22.23 (fleet, cond 2, n=1)  ratio=5.67  CVI=4.567
+    g=0.0   lstm  s42    rmse_tau=0.2425 skill=+0.139 BEATS (64.5s)
+    g=0.0   lstm  s7     rmse_tau=0.3250 skill=-0.153       (64.5s)
+    g=0.0   lstm  s13    rmse_tau=0.3199 skill=-0.135       (64.4s)
+    g=0.25  lstm  s42    rmse_tau=0.3387 skill=-0.202       (64.5s)
+    g=0.25  lstm  s7     rmse_tau=0.3394 skill=-0.204       (64.6s)
+    g=0.25  lstm  s13    rmse_tau=0.3417 skill=-0.213       (64.8s)
+    g=0.5   lstm  s42    rmse_tau=0.3456 skill=-0.226       (64.4s)
+    g=0.5   lstm  s7     rmse_tau=0.3463 skill=-0.229       (64.9s)
+    g=0.5   lstm  s13    rmse_tau=0.3457 skill=-0.227       (64.7s)
+    g=0.75  lstm  s42    rmse_tau=0.3527 skill=-0.252       (64.3s)
+    g=0.75  lstm  s7     rmse_tau=0.3528 skill=-0.252       (64.7s)
+    g=0.75  lstm  s13    rmse_tau=0.3531 skill=-0.253       (64.8s)
+    g=1.0   lstm  s42    rmse_tau=0.4638 skill=-0.646       (64.6s)
+    g=1.0   lstm  s7     rmse_tau=0.4637 skill=-0.646       (64.5s)
+    g=1.0   lstm  s13    rmse_tau=0.4649 skill=-0.650       (64.3s)
+
+--- test=Bearing3_1  beta=110.74 (fleet, cond 3, n=1)  ratio=6.24  CVI=9.915
+    g=0.0   lstm  s42    rmse_tau=0.3354 skill=-0.206       (81.5s)
+    g=0.0   lstm  s7     rmse_tau=0.3208 skill=-0.154       (79.6s)
+    g=0.0   lstm  s13    rmse_tau=0.3195 skill=-0.149       (78.2s)
+    g=0.25  lstm  s42    rmse_tau=0.3017 skill=-0.085       (77.6s)
+    g=0.25  lstm  s7     rmse_tau=0.3069 skill=-0.104       (67.9s)
+    g=0.25  lstm  s13    rmse_tau=0.2926 skill=-0.052       (68.4s)
+    g=0.5   lstm  s42    rmse_tau=0.2643 skill=+0.049 BEATS (67.9s)
+    g=0.5   lstm  s7     rmse_tau=0.2680 skill=+0.036 BEATS (67.6s)
+    g=0.5   lstm  s13    rmse_tau=0.2679 skill=+0.036 BEATS (67.9s)
+    g=0.75  lstm  s42    rmse_tau=0.2691 skill=+0.032 BEATS (67.6s)
+    g=0.75  lstm  s7     rmse_tau=0.2690 skill=+0.032 BEATS (68.0s)
+    g=0.75  lstm  s13    rmse_tau=0.2700 skill=+0.029 BEATS (67.3s)
+    g=1.0   lstm  s42    rmse_tau=0.5163 skill=-0.857       (67.8s)
+    g=1.0   lstm  s7     rmse_tau=0.5164 skill=-0.858       (67.9s)
+    g=1.0   lstm  s13    rmse_tau=0.5163 skill=-0.857       (67.3s)
+
+--- test=Bearing3_2  beta=44.57 (fleet, cond 3, n=1)  ratio=6.24  CVI=6.504
+    g=0.0   lstm  s42    rmse_tau=0.3498 skill=-0.226       (56.7s)
+    g=0.0   lstm  s7     rmse_tau=0.3489 skill=-0.223       (56.7s)
+    g=0.0   lstm  s13    rmse_tau=0.3518 skill=-0.233       (56.7s)
+    g=0.25  lstm  s42    rmse_tau=0.3435 skill=-0.204       (56.5s)
+    g=0.25  lstm  s7     rmse_tau=0.3475 skill=-0.218       (57.2s)
+    g=0.25  lstm  s13    rmse_tau=0.3449 skill=-0.209       (56.7s)
+    g=0.5   lstm  s42    rmse_tau=0.3446 skill=-0.208       (56.6s)
+    g=0.5   lstm  s7     rmse_tau=0.3463 skill=-0.214       (57.1s)
+    g=0.5   lstm  s13    rmse_tau=0.3428 skill=-0.202       (56.9s)
+    g=0.75  lstm  s42    rmse_tau=0.3281 skill=-0.150       (56.8s)
+    g=0.75  lstm  s7     rmse_tau=0.3055 skill=-0.071       (56.8s)
+    g=0.75  lstm  s13    rmse_tau=0.3063 skill=-0.074       (56.7s)
+    g=1.0   lstm  s42    rmse_tau=0.4761 skill=-0.669       (56.5s)
+    g=1.0   lstm  s7     rmse_tau=0.4754 skill=-0.666       (56.3s)
+    g=1.0   lstm  s13    rmse_tau=0.4770 skill=-0.672       (56.3s)
+
+total 5498s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v8_bearing_runs.csv
+==============================================================================
+V8 bearing: blend under a fleet prior (no test-unit data)
+==============================================================================
+  unit             CVI  g=0.0    g=0.25   g=0.5    g=0.75   g=1.0      gamma*  best vs lin  g=.75 vs lin
+  Bearing2_1     0.808  0.2787   0.2402   0.2158   0.2261   0.2770       0.50       +22.6%        +18.9%
+  Bearing2_2     4.567  0.2958   0.3399   0.3459   0.3529   0.4641       0.00        +0.0%        -19.3%
+  Bearing1_2     4.828  0.2605   0.2537   0.2543   0.2388   0.4244       0.75        +8.3%         +8.3%
+  Bearing1_1     5.464  0.2193   0.2246   0.2232   0.2071   0.4569       0.75        +5.6%         +5.6%
+  Bearing3_2     6.504  0.3502   0.3453   0.3446   0.3133   0.4762       0.75       +10.5%        +10.5%
+  Bearing3_1     9.915  0.3252   0.3004   0.2668   0.2694   0.5163       0.50       +18.0%        +17.2%
+
+  best gamma vs linear : mean +10.8%  non-negative 6/6
+  gamma=0.75 vs linear : mean +6.9%  positive 5/6
+  gamma=1    vs linear : mean -53.7%  positive 1/6

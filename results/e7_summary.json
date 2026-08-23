@@ -1,0 +1,320 @@
+{
+  "experiment": "E7",
+  "reviewer": "R2-5",
+  "scope": {
+    "battery": {
+      "cells": [
+        "B0005",
+        "B0006",
+        "B0007",
+        "B0018"
+      ],
+      "thresholds": [
+        0.7,
+        0.75,
+        0.8,
+        0.85
+      ],
+      "arms": [
+        "A_record",
+        "B_threshold"
+      ],
+      "labels": [
+        "linear",
+        "fisher",
+        "physics"
+      ],
+      "arch": "lstm",
+      "seeds": [
+        42,
+        7,
+        13
+      ],
+      "epochs": 80,
+      "n_runs": 270
+    },
+    "bearing": {
+      "variants": [
+        "A_env_sg21",
+        "B_nonmono_sg21",
+        "C_env_sg101",
+        "D_env_raw",
+        "E_alarm3x_trunc"
+      ],
+      "trained_variants": [
+        "A_env_sg21",
+        "B_nonmono_sg21",
+        "E_alarm3x_trunc"
+      ],
+      "trained_bearings": [
+        "Bearing1_1",
+        "Bearing2_2",
+        "Bearing3_1"
+      ],
+      "labels": [
+        "linear",
+        "fisher"
+      ],
+      "arch": "lstm",
+      "seeds": [
+        42,
+        7,
+        13
+      ],
+      "epochs": 60,
+      "n_runs": 54
+    }
+  },
+  "battery_arm_means": {
+    "A_record": {
+      "imp_label_pct": 48.770535146333415,
+      "imp_tau_pct": -55.333476873555824,
+      "n_tau_positive": 1,
+      "n": 16
+    },
+    "B_threshold": {
+      "imp_label_pct": -15.115378207042358,
+      "imp_tau_pct": -6.579063244082243,
+      "n_tau_positive": 5,
+      "n": 14
+    }
+  },
+  "mechanism": {
+    "A_record": {
+      "n": 16,
+      "pearson_r": 0.7469041711355414,
+      "pearson_p": 0.0008854896321938341,
+      "spearman_rho": 0.7857849762900913,
+      "spearman_p": 0.00030831540012762296
+    },
+    "B_threshold": {
+      "n": 14,
+      "pearson_r": 0.11904795485235375,
+      "pearson_p": 0.6852174688159186,
+      "spearman_rho": -0.14994569343361014,
+      "spearman_p": 0.6088989868999821
+    },
+    "both": {
+      "n": 30,
+      "pearson_r": 0.8068112138946987,
+      "pearson_p": 7.257278898620317e-08,
+      "spearman_rho": 0.7807705800003333,
+      "spearman_p": 3.582659010630925e-07
+    },
+    "tau_vs_saturation_pearson": {
+      "r": -0.7679329340329745,
+      "p": 7.289407583920574e-07
+    },
+    "n_configs_test_fully_saturated": 11,
+    "n_configs_total": 30,
+    "max_rmse_label_of_const_zero_on_saturated": 0.0,
+    "geometry_A_record": {
+      "b_min": 0.9185044048069304,
+      "b_max": 3.147232125162543,
+      "CVI_min": 0.3255493818575043,
+      "CVI_max": 1.8571471719111847,
+      "Delta_min": 0.002293572803299,
+      "Delta_max": 0.1590612509270918,
+      "sep_min": 0.0478671662391908,
+      "sep_max": 0.3986240182227381,
+      "n_ab_at_bound": 0,
+      "n_fits": 16
+    },
+    "geometry_B_threshold": {
+      "b_min": 0.899077212402905,
+      "b_max": 2.319102458077099,
+      "CVI_min": 0.0135814153474827,
+      "CVI_max": 0.8199977153881157,
+      "Delta_min": 3.318064786631521e-06,
+      "Delta_max": 0.0272813056461093,
+      "sep_min": 0.0018206385433779,
+      "sep_max": 0.1650875137232914,
+      "n_ab_at_bound": 6,
+      "n_fits": 14
+    },
+    "cvi_vs_implabel_pearson": {
+      "r": 0.6851108033298351,
+      "p": 2.955296611689714e-05
+    },
+    "beta_raw_range_over_variants": {
+      "min": -0.0236391339620105,
+      "max": 111.03664340444396
+    },
+    "clamp_binds": "28/30",
+    "cond_beta_by_variant": {
+      "1": {
+        "A_env_sg21": 6.0,
+        "B_nonmono_sg21": 6.0,
+        "C_env_sg101": 6.0,
+        "D_env_raw": 1.5,
+        "E_alarm3x_trunc": 1.5
+      },
+      "2": {
+        "A_env_sg21": 1.5,
+        "B_nonmono_sg21": 1.5,
+        "C_env_sg101": 1.5,
+        "D_env_raw": 1.5,
+        "E_alarm3x_trunc": 1.5
+      },
+      "3": {
+        "A_env_sg21": 5.3215881898100825,
+        "B_nonmono_sg21": 6.0,
+        "C_env_sg101": 6.0,
+        "D_env_raw": 1.5,
+        "E_alarm3x_trunc": 1.5
+      }
+    },
+    "bearing_A_env_sg21": {
+      "imp_label_mean": 56.36015409959462,
+      "imp_tau_mean": -24.064536465147985,
+      "n_tau_positive": 1,
+      "n": 3
+    },
+    "bearing_B_nonmono_sg21": {
+      "imp_label_mean": 49.16753526368422,
+      "imp_tau_mean": -25.24342174275235,
+      "n_tau_positive": 1,
+      "n": 3
+    },
+    "bearing_E_alarm3x_trunc": {
+      "imp_label_mean": -12.914281161464231,
+      "imp_tau_mean": -12.426801594376785,
+      "n_tau_positive": 0,
+      "n": 3
+    },
+    "fisher_equals_physics_max_abs_diff_const_noise": 0.002402316848444941,
+    "fisher_vs_physics_max_abs_diff_hetero_noise": 0.04522750133222586
+  },
+  "r2_5_text": [
+    "Failure threshold criterion (new subsection).",
+    "",
+    "For every unit the framework needs a failure threshold z_thr and a healthy",
+    "reference z_0, because these two numbers define both the health scale",
+    "h = (z - z_thr)/(z_0 - z_thr) and the normalised time tau = i/N_thr, where",
+    "N_thr is the first cycle at which the threshold is crossed. The boundary",
+    "conditions g(0)=1 and g(1)=0 of Theorem 1 are statements about tau and are",
+    "therefore only consistent with the measured health when tau=1 is the",
+    "threshold-crossing instant, not merely the last available observation.",
+    "",
+    "Batteries (NASA PCoE). z is the discharge capacity, z_0 = C_nom is the capacity",
+    "of the first discharge cycle of the record and z_thr = C_eol = 0.80 C_nom, the",
+    "standard 80%-of-nominal end-of-life criterion. N_eol is the first cycle with",
+    "C <= C_eol (cycle 100/60/123/74 for B0005/B0006/B0007/B0018) and the record is",
+    "truncated there, so SoH(tau=1)=0 exactly. The stretched-exponential parameters",
+    "(alpha_b, b) are refitted for each threshold, because changing C_eol changes both",
+    "the vertical scale and the time scale of the normalised curve.",
+    "",
+    "Bearings (PRONOSTIA). The rig stops when the raw vibration amplitude exceeds 20 g,",
+    "so the physical threshold is an amplitude limit. Because the RMS value reached at",
+    "that instant is unit-dependent (1.79-7.80 g RMS here), we state explicitly which",
+    "convention is used: the health indicator is normalised by the final value of the",
+    "monotone Savitzky-Golay (window 21, order 3) RMS envelope of that same record, so",
+    "the threshold is implicit and per-unit and HI(tau=1)=0 holds by construction.",
+    "",
+    "Threshold sensitivity (new appendix). We repeated the battery study for",
+    "eol_frac in {0.70,0.75,0.80,0.85} under both anchoring conventions (4 cells x 4",
+    "thresholds x {linear, Fisher, physics} x LSTM x 3 seeds, 270 runs) and the bearing",
+    "study for five health-indicator constructions. Four facts must be reported.",
+    "",
+    "(i) Feasibility. At eol_frac = 0.70 cells B0007 and B0018 never reach the threshold",
+    "within the available record (minimum SoH 0.135 and 0.076), so the threshold-anchored",
+    "convention is undefined and the record-anchored convention violates g(1)=0. A",
+    "threshold is only admissible for a unit if the record actually crosses it.",
+    "",
+    "(ii) The record-anchored convention manufactures the label-space gain. At",
+    "eol_frac = 0.80 the end-of-life crossing occurs at cycle 100/60/123/74 of",
+    "B0005/B0006/B0007/B0018, so 27-64% of each record lies beyond end of life and the",
+    "clipped SoH is identically zero there. The 30% test window is then fully saturated in",
+    "11 of the 16 (cell, threshold) combinations, and on those a model that outputs zero",
+    "everywhere attains RMSE = 0.000 against the measured signal. Consistently, the",
+    "reported advantage of the Fisher-optimal label grows monotonically with the",
+    "threshold (B0005: +21.6% at 0.70, +54.6% at 0.75, +75.2% at 0.80, +82.1% at 0.85) and",
+    "across all 30 configurations it correlates with the saturated fraction of the test",
+    "window at r = +0.81 (p = 7e-08). In the label-invariant tau metric the same",
+    "correlation reverses sign (r = -0.77, p = 7e-07) and the mean effect is -55.3%",
+    "(1 of 16 configurations positive).",
+    "",
+    "(iii) Under the self-consistent threshold-anchored convention the saturation",
+    "disappears (at most 20% of any test window), the refitted exponent is b = 0.90-2.32",
+    "with alpha_b driven to its lower bound in 6 of 14 fits (the stretched exponential",
+    "degenerating to the power law 1 - tau^b), CVI falls from 0.33-1.86 to 0.01-0.82 and the",
+    "RMS separation between the Fisher and linear labels falls from 0.048-0.399 to",
+    "0.002-0.165. The measured effect is then -15.1% in label space and -6.6% in tau space",
+    "(5 of 14 configurations positive). The battery gains must therefore be presented as",
+    "conditional on the record-anchored convention.",
+    "",
+    "(iv) Bearings. Because the PRONOSTIA health indicator carries no explicit threshold,",
+    "the fitted Paris exponent is not identifiable from the data: over five defensible",
+    "constructions of the same six records the per-bearing beta spans -0.02 to 111.0, and",
+    "the clamp to [1.5, 6.0] is active in 28 of 30 cases, so the values 6.00/1.50/5.32 used",
+    "in the paper are set by the clamp rather than by the fit. Two of the five",
+    "constructions (unsmoothed envelope; explicit 3x-baseline alarm with truncation) put",
+    "every operating condition at beta = 1.50, which removes the condition-dependent CVI",
+    "ordering the paper uses to explain when the Fisher label helps. On Bearing1_1 the",
+    "label-space gain is stable across the two implicit-threshold constructions (+75.3%,",
+    "+75.7%) but drops to +20.7% under the explicit alarm threshold, and in tau space it",
+    "falls from +44.7% and +35.8% to -6.5%."
+  ],
+  "definitions": {
+    "general": [
+      "A run-to-failure record for unit u is a sequence of condition-monitoring",
+      "cycles i = 0..N_rec-1 with a scalar degradation observable z_i (battery:",
+      "discharge capacity C_i in Ah; bearing: per-acquisition RMS of the",
+      "horizontal+vertical accelerometer pair, r_i = sqrt(mean(a_h^2 + a_v^2)) in g).",
+      "A failure threshold is a pair (z_thr, z_0): z_0 is the healthy reference and",
+      "z_thr the value at which the unit is declared failed. It induces",
+      "    h_i = clip((z_i - z_thr) / (z_0 - z_thr), 0, 1)   [batteries, z decreasing]",
+      "    h_i = clip(1 - (e_i - e_0) / (z_thr - e_0), 0, 1)  [bearings, z increasing]",
+      "so that h = 1 at the healthy reference and h = 0 at the threshold.",
+      "Normalised time is tau_i = i / i_end. The choice of i_end is the crux of R2-5:",
+      "  ARM A record-anchored   i_end = N_rec - 1 (last available cycle).",
+      "  ARM B threshold-anchored i_end = N_thr = min{ i : z_i crosses z_thr },",
+      "                          and the record is truncated at N_thr.",
+      "Only ARM B makes tau = 1 coincide with the failure event. The label boundary",
+      "conditions of Theorem 1, g(0)=1 and g(1)=0, are statements about tau, so they",
+      "are consistent with the measured health h only under ARM B; under ARM A",
+      "g(1)=0 is imposed at the end of the *record*, which is generally NOT the",
+      "failure instant."
+    ],
+    "battery": [
+      "z_i = discharge capacity C_i of discharge cycle i (NASA PCoE, .mat field",
+      "cycle[i].data.Capacity, discharge cycles only, in acquisition order).",
+      "z_0 = C_nom := C_0, the capacity of the FIRST discharge cycle of the record",
+      "      (not the datasheet 2 Ah rating).",
+      "z_thr = C_eol := eol_frac * C_nom, with eol_frac = 0.80 in the submitted paper",
+      "      (i.e. the classical 80%-of-nominal end-of-life criterion; IEEE 1188 /",
+      "      SAE J2288 style).",
+      "SoH_i = clip((C_i - C_eol) / (C_nom - C_eol), 0, 1).",
+      "ARM A (submitted): tau_i = i/(N_rec-1) over ALL discharge cycles.",
+      "ARM B (proposed):  N_eol = first i with C_i <= C_eol; keep i = 0..N_eol;",
+      "                   tau_i = i/N_eol, so SoH(tau=1) = 0 exactly and there is no",
+      "                   interior saturation.",
+      "Physics: SoH*(tau) = (exp(-a_b tau^b) - exp(-a_b)) / (1 - exp(-a_b)),",
+      "         (a_b, b) by bounded least squares on (tau_i, SoH_i) of the SAME arm",
+      "         and the SAME threshold -- refitting is mandatory, because changing",
+      "         eol_frac changes both the vertical scale and (arm B) the time scale.",
+      "Windowing: win = 30 discharge cycles, 70/30 chronological train/test split."
+    ],
+    "bearing": [
+      "z_i = per-acquisition RMS r_i (10 s at 25.6 kHz per acquisition, one",
+      "      acquisition every 10 s; PRONOSTIA / IEEE PHM 2012).",
+      "The rig itself stops when the raw vibration amplitude exceeds 20 g, so the",
+      "physical failure threshold is an amplitude limit, not an RMS limit, and the",
+      "RMS value at that instant differs from bearing to bearing (here 1.79-7.80 g",
+      "RMS on the smoothed envelope).",
+      "SUBMITTED construction (fl.monotone_hi): r -> Savitzky-Golay(win=21, poly=3)",
+      "      -> monotone envelope e_i = cummax(r_s) -> HI_i = clip(1 - (e_i - e_0) /",
+      "      (e_{N-1} - e_0), 0, 1), tau_i = i/(N_rec-1).",
+      "      => the threshold is IMPLICIT and per-unit: it is whatever the smoothed",
+      "      envelope happens to reach on the last cycle of that particular record.",
+      "      HI(1)=0 therefore holds by construction, for every unit, whatever the",
+      "      true damage state -- it is a normalisation, not a criterion.",
+      "ALTERNATIVE tested here (E_alarm3x_trunc): explicit rule-based threshold",
+      "      r_thr = 3 x r_base with r_base = median of the first 10% of the record;",
+      "      truncate at the first crossing N_thr, tau_i = i/N_thr.",
+      "Physics: y*(tau) = 1 - tau^beta (Paris law); beta = per-operating-condition",
+      "      median of the per-bearing log-log fits, clamped to [1.5, 6.0].",
+      "Windowing: win = 20 acquisitions, 70/30 chronological train/test split."
+    ]
+  }
+}

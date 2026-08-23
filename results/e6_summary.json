@@ -1,0 +1,140 @@
+{
+  "experiment": "E6",
+  "reviewer_comment": "R2-4",
+  "config": {
+    "arch": "lstm",
+    "epochs": 60,
+    "seeds": [
+      42,
+      7,
+      13
+    ],
+    "split": 0.7,
+    "rmax_grid": [
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2
+    ],
+    "bearings": [
+      "Bearing1_1",
+      "Bearing1_2",
+      "Bearing2_1",
+      "Bearing2_2",
+      "Bearing3_1",
+      "Bearing3_2"
+    ],
+    "beta_per_condition": {
+      "1": 6.0,
+      "2": 1.5,
+      "3": 5.3215881898100825
+    },
+    "workers": 3,
+    "threads": 2
+  },
+  "skipped_groups": [
+    {
+      "group": "P2 small Rmax (geometry says these MUST differ)",
+      "configs": [
+        "pwlinear/R0.2/paper",
+        "pwlinear/R0.3/paper"
+      ],
+      "est_min": 19.376373842027455
+    },
+    {
+      "group": "P3 mid Rmax",
+      "configs": [
+        "pwlinear/R0.4/paper",
+        "pwlinear/R0.6/paper"
+      ],
+      "est_min": 19.376373842027455
+    },
+    {
+      "group": "P6 paper Rmax=0.7 (curve fill-in)",
+      "configs": [
+        "pwlinear/R0.7/paper"
+      ],
+      "est_min": 9.139483121605243
+    },
+    {
+      "group": "P7 paper Rmax=0.9 (curve fill-in)",
+      "configs": [
+        "pwlinear/R0.9/paper"
+      ],
+      "est_min": 9.139483121605243
+    }
+  ],
+  "n_runs": 90,
+  "runtime_min": 42.96085681517919,
+  "manuscript_setting": {
+    "arm": "pw_paper_R0.8",
+    "label": "pwlinear",
+    "variant": "paper",
+    "rmax": 0.8,
+    "n_runs": 18,
+    "n_bearings": 6,
+    "rmse_own_target": 0.15667469065139705,
+    "rmse_label_mean": 0.5102056778916159,
+    "rmse_label_sd": 0.16755555893028498,
+    "rmse_label_gain_mean": 0.11657102540656807,
+    "rmse_label_gain_sd": 2.5727426308072907,
+    "rmse_label_gain_min": -3.5956044466882853,
+    "rmse_label_gain_max": 7.752211216584361,
+    "rmse_label_gain_ci95": 1.2230042143601132,
+    "rmse_label_n_better": 7,
+    "rmse_label_n_pairs": 18,
+    "rmse_label_pooled_gain": -0.5232872101253705,
+    "rmse_label_p_ttest": 0.1973600128778922,
+    "rmse_label_p_wilcoxon": 0.18146514892578125,
+    "rmse_tau_mean": 0.1566746907042749,
+    "rmse_tau_sd": 0.012741448557226299,
+    "rmse_tau_gain_mean": 1.9783453475275694,
+    "rmse_tau_gain_sd": 5.604980817145058,
+    "rmse_tau_gain_min": -7.001900974797712,
+    "rmse_tau_gain_max": 16.248485138062136,
+    "rmse_tau_gain_ci95": 2.664438750573749,
+    "rmse_tau_n_better": 11,
+    "rmse_tau_n_pairs": 18,
+    "rmse_tau_pooled_gain": 1.9450852995171612,
+    "rmse_tau_p_ttest": 0.17328918749365008,
+    "rmse_tau_p_wilcoxon": 0.30379486083984375
+  },
+  "fisher": {
+    "arm": "fisher",
+    "label": "fisher",
+    "variant": "-",
+    "rmax": NaN,
+    "n_runs": 18,
+    "n_bearings": 6,
+    "rmse_own_target": 0.37537565807385703,
+    "rmse_label_mean": 0.20633106596980078,
+    "rmse_label_sd": 0.10134847271429698,
+    "rmse_label_gain_mean": 57.04952053748538,
+    "rmse_label_gain_sd": 19.179831939467476,
+    "rmse_label_gain_min": 25.052330137521846,
+    "rmse_label_gain_max": 80.54142498591288,
+    "rmse_label_gain_ci95": 9.117513353959911,
+    "rmse_label_n_better": 18,
+    "rmse_label_n_pairs": 18,
+    "rmse_label_pooled_gain": 59.34761625816412,
+    "rmse_label_p_ttest": 6.557463809427902e-07,
+    "rmse_label_p_wilcoxon": 7.62939453125e-06,
+    "rmse_tau_mean": 0.24189656784435037,
+    "rmse_tau_sd": 0.10348327064651103,
+    "rmse_tau_gain_mean": -51.85435119184283,
+    "rmse_tau_gain_sd": 65.42320892863917,
+    "rmse_tau_gain_min": -128.5437103746788,
+    "rmse_tau_gain_max": 52.589014535974435,
+    "rmse_tau_gain_ci95": 31.1002193840046,
+    "rmse_tau_n_better": 4,
+    "rmse_tau_n_pairs": 18,
+    "rmse_tau_pooled_gain": -51.39105888540821,
+    "rmse_tau_p_ttest": 0.004623180350399957,
+    "rmse_tau_p_wilcoxon": 0.0076904296875
+  },
+  "crossover_rmax": 0.5
+}

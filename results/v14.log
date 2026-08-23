@@ -1,0 +1,138 @@
+==============================================================================
+V14 within-unit, leak-free  gammas=[0.0, 0.25, 0.5, 0.75, 1.0] seeds=[42, 7, 13] epochs=60 beta clamp=(2.0, 5.0)
+==============================================================================
+
+--- Bearing1_1  n=2803  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=5.67
+    g=0.0   s42    rmse_tau=0.2428 (no-skill 0.0860) skill=-1.822       (80.4s)
+    g=0.0   s7     rmse_tau=0.2744 (no-skill 0.0860) skill=-2.190       (70.5s)
+    g=0.0   s13    rmse_tau=0.2763 (no-skill 0.0860) skill=-2.212       (74.2s)
+    g=0.25  s42    rmse_tau=0.2716 (no-skill 0.0860) skill=-2.157       (85.7s)
+    g=0.25  s7     rmse_tau=0.2512 (no-skill 0.0860) skill=-1.920       (79.6s)
+    g=0.25  s13    rmse_tau=0.2363 (no-skill 0.0860) skill=-1.746       (79.2s)
+    g=0.5   s42    rmse_tau=0.2221 (no-skill 0.0860) skill=-1.582       (82.7s)
+    g=0.5   s7     rmse_tau=0.1849 (no-skill 0.0860) skill=-1.149       (82.4s)
+    g=0.5   s13    rmse_tau=0.1787 (no-skill 0.0860) skill=-1.078       (80.4s)
+    g=0.75  s42    rmse_tau=0.1729 (no-skill 0.0860) skill=-1.010       (74.2s)
+    g=0.75  s7     rmse_tau=0.1595 (no-skill 0.0860) skill=-0.854       (75.7s)
+    g=0.75  s13    rmse_tau=0.1546 (no-skill 0.0860) skill=-0.797       (77.6s)
+    g=1.0   s42    rmse_tau=0.3520 (no-skill 0.0860) skill=-3.092       (81.8s)
+    g=1.0   s7     rmse_tau=0.3464 (no-skill 0.0860) skill=-3.026       (77.5s)
+    g=1.0   s13    rmse_tau=0.3435 (no-skill 0.0860) skill=-2.992       (70.9s)
+
+--- Bearing1_2  n=871  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=5.67
+    g=0.0   s42    rmse_tau=0.4130 (no-skill 0.0849) skill=-3.863       (12.9s)
+    g=0.0   s7     rmse_tau=0.4086 (no-skill 0.0849) skill=-3.810       (10.5s)
+    g=0.0   s13    rmse_tau=0.4040 (no-skill 0.0849) skill=-3.757       (9.8s)
+    g=0.25  s42    rmse_tau=0.4674 (no-skill 0.0849) skill=-4.502       (10.0s)
+    g=0.25  s7     rmse_tau=0.4785 (no-skill 0.0849) skill=-4.633       (10.1s)
+    g=0.25  s13    rmse_tau=0.4773 (no-skill 0.0849) skill=-4.619       (10.6s)
+    g=0.5   s42    rmse_tau=0.4654 (no-skill 0.0849) skill=-4.479       (13.8s)
+    g=0.5   s7     rmse_tau=0.4674 (no-skill 0.0849) skill=-4.503       (11.1s)
+    g=0.5   s13    rmse_tau=0.4677 (no-skill 0.0849) skill=-4.506       (10.8s)
+    g=0.75  s42    rmse_tau=0.4368 (no-skill 0.0849) skill=-4.143       (10.7s)
+    g=0.75  s7     rmse_tau=0.4382 (no-skill 0.0849) skill=-4.159       (10.6s)
+    g=0.75  s13    rmse_tau=0.4387 (no-skill 0.0849) skill=-4.165       (11.3s)
+    g=1.0   s42    rmse_tau=0.3585 (no-skill 0.0849) skill=-3.220       (11.3s)
+    g=1.0   s7     rmse_tau=0.3588 (no-skill 0.0849) skill=-3.224       (10.4s)
+    g=1.0   s13    rmse_tau=0.3587 (no-skill 0.0849) skill=-3.223       (11.8s)
+
+--- Bearing2_1  n=911  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+    g=0.0   s42    rmse_tau=0.3280 (no-skill 0.0850) skill=-2.858       (11.8s)
+    g=0.0   s7     rmse_tau=0.3357 (no-skill 0.0850) skill=-2.948       (11.0s)
+    g=0.0   s13    rmse_tau=0.3377 (no-skill 0.0850) skill=-2.972       (10.5s)
+    g=0.25  s42    rmse_tau=0.3297 (no-skill 0.0850) skill=-2.878       (12.2s)
+    g=0.25  s7     rmse_tau=0.3355 (no-skill 0.0850) skill=-2.946       (13.0s)
+    g=0.25  s13    rmse_tau=0.3388 (no-skill 0.0850) skill=-2.985       (11.7s)
+    g=0.5   s42    rmse_tau=0.3244 (no-skill 0.0850) skill=-2.816       (15.7s)
+    g=0.5   s7     rmse_tau=0.3322 (no-skill 0.0850) skill=-2.908       (21.3s)
+    g=0.5   s13    rmse_tau=0.3317 (no-skill 0.0850) skill=-2.902       (11.7s)
+    g=0.75  s42    rmse_tau=0.3928 (no-skill 0.0850) skill=-3.620       (10.3s)
+    g=0.75  s7     rmse_tau=0.4244 (no-skill 0.0850) skill=-3.992       (10.9s)
+    g=0.75  s13    rmse_tau=0.4290 (no-skill 0.0850) skill=-4.047       (11.2s)
+    g=1.0   s42    rmse_tau=0.3586 (no-skill 0.0850) skill=-3.218       (21.0s)
+    g=1.0   s7     rmse_tau=0.3582 (no-skill 0.0850) skill=-3.213       (15.3s)
+    g=1.0   s13    rmse_tau=0.3584 (no-skill 0.0850) skill=-3.216       (11.0s)
+
+--- Bearing2_2  n=797  beta(train 70% only)=2.66  CVI=1.20  ratio(LOO)=5.67
+    g=0.0   s42    rmse_tau=0.2437 (no-skill 0.0849) skill=-1.871       (9.8s)
+    g=0.0   s7     rmse_tau=0.2386 (no-skill 0.0849) skill=-1.811       (11.5s)
+    g=0.0   s13    rmse_tau=0.2432 (no-skill 0.0849) skill=-1.866       (10.9s)
+    g=0.25  s42    rmse_tau=0.2428 (no-skill 0.0849) skill=-1.861       (13.0s)
+    g=0.25  s7     rmse_tau=0.2356 (no-skill 0.0849) skill=-1.777       (9.5s)
+    g=0.25  s13    rmse_tau=0.2375 (no-skill 0.0849) skill=-1.799       (10.5s)
+    g=0.5   s42    rmse_tau=0.2396 (no-skill 0.0849) skill=-1.823       (9.9s)
+    g=0.5   s7     rmse_tau=0.2426 (no-skill 0.0849) skill=-1.859       (9.7s)
+    g=0.5   s13    rmse_tau=0.2414 (no-skill 0.0849) skill=-1.845       (11.3s)
+    g=0.75  s42    rmse_tau=0.2380 (no-skill 0.0849) skill=-1.805       (10.2s)
+    g=0.75  s7     rmse_tau=0.2414 (no-skill 0.0849) skill=-1.845       (10.4s)
+    g=0.75  s13    rmse_tau=0.2389 (no-skill 0.0849) skill=-1.816       (11.0s)
+    g=1.0   s42    rmse_tau=0.2360 (no-skill 0.0849) skill=-1.781       (11.5s)
+    g=1.0   s7     rmse_tau=0.2365 (no-skill 0.0849) skill=-1.787       (11.3s)
+    g=1.0   s13    rmse_tau=0.2353 (no-skill 0.0849) skill=-1.773       (12.5s)
+
+--- Bearing3_1  n=515  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+    g=0.0   s42    rmse_tau=0.4874 (no-skill 0.0837) skill=-4.824       (7.1s)
+    g=0.0   s7     rmse_tau=0.4873 (no-skill 0.0837) skill=-4.823       (7.3s)
+    g=0.0   s13    rmse_tau=0.4867 (no-skill 0.0837) skill=-4.816       (6.7s)
+    g=0.25  s42    rmse_tau=0.4790 (no-skill 0.0837) skill=-4.725       (14.0s)
+    g=0.25  s7     rmse_tau=0.4792 (no-skill 0.0837) skill=-4.727       (7.8s)
+    g=0.25  s13    rmse_tau=0.4788 (no-skill 0.0837) skill=-4.722       (6.4s)
+    g=0.5   s42    rmse_tau=0.4645 (no-skill 0.0837) skill=-4.551       (6.3s)
+    g=0.5   s7     rmse_tau=0.4649 (no-skill 0.0837) skill=-4.556       (6.3s)
+    g=0.5   s13    rmse_tau=0.4646 (no-skill 0.0837) skill=-4.552       (5.8s)
+    g=0.75  s42    rmse_tau=0.4328 (no-skill 0.0837) skill=-4.172       (6.1s)
+    g=0.75  s7     rmse_tau=0.4332 (no-skill 0.0837) skill=-4.177       (6.6s)
+    g=0.75  s13    rmse_tau=0.4333 (no-skill 0.0837) skill=-4.178       (7.6s)
+    g=1.0   s42    rmse_tau=0.3547 (no-skill 0.0837) skill=-3.239       (9.7s)
+    g=1.0   s7     rmse_tau=0.3569 (no-skill 0.0837) skill=-3.264       (8.3s)
+    g=1.0   s13    rmse_tau=0.3570 (no-skill 0.0837) skill=-3.266       (13.2s)
+
+--- Bearing3_2  n=1637  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+    g=0.0   s42    rmse_tau=0.5008 (no-skill 0.0858) skill=-4.840       (34.3s)
+    g=0.0   s7     rmse_tau=0.5006 (no-skill 0.0858) skill=-4.837       (29.7s)
+    g=0.0   s13    rmse_tau=0.5006 (no-skill 0.0858) skill=-4.838       (19.6s)
+    g=0.25  s42    rmse_tau=0.4926 (no-skill 0.0858) skill=-4.745       (19.9s)
+    g=0.25  s7     rmse_tau=0.4924 (no-skill 0.0858) skill=-4.742       (21.5s)
+    g=0.25  s13    rmse_tau=0.4927 (no-skill 0.0858) skill=-4.746       (38.5s)
+    g=0.5   s42    rmse_tau=0.4784 (no-skill 0.0858) skill=-4.579       (22.9s)
+    g=0.5   s7     rmse_tau=0.4781 (no-skill 0.0858) skill=-4.576       (32.1s)
+==============================================================================
+V14 within-unit, leak-free  gammas=[0.0, 0.25, 0.5, 0.75, 1.0] seeds=[42, 7, 13] epochs=60 beta clamp=(2.0, 5.0)
+==============================================================================
+resuming: 83 rows
+
+--- Bearing1_1  n=2803  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=5.67
+
+--- Bearing1_2  n=871  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=5.67
+
+--- Bearing2_1  n=911  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+
+--- Bearing2_2  n=797  beta(train 70% only)=2.66  CVI=1.20  ratio(LOO)=5.67
+
+--- Bearing3_1  n=515  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+
+--- Bearing3_2  n=1637  beta(train 70% only)=5.00  CVI=1.94  ratio(LOO)=6.24
+    g=0.5   s13    rmse_tau=0.4784 (no-skill 0.0858) skill=-4.579       (28.5s)
+    g=0.75  s42    rmse_tau=0.4466 (no-skill 0.0858) skill=-4.208       (26.0s)
+    g=0.75  s7     rmse_tau=0.4462 (no-skill 0.0858) skill=-4.203       (19.6s)
+    g=0.75  s13    rmse_tau=0.4464 (no-skill 0.0858) skill=-4.206       (21.6s)
+    g=1.0   s42    rmse_tau=0.3630 (no-skill 0.0858) skill=-3.233       (21.5s)
+    g=1.0   s7     rmse_tau=0.3628 (no-skill 0.0858) skill=-3.231       (19.9s)
+    g=1.0   s13    rmse_tau=0.3627 (no-skill 0.0858) skill=-3.230       (18.8s)
+
+total 157s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v14_runs.csv
+==============================================================================
+V14: within-unit, leak-free -- the paper's own setting
+==============================================================================
+  unit          beta    CVI  g=0.0    g=0.25   g=0.5    g=0.75   g=1.0        g*  best v lin  noskill
+  Bearing1_1    5.00   1.94  0.2645   0.2530   0.1952   0.1623   0.3473     0.75      +38.6%   0.0860
+  Bearing1_2    5.00   1.94  0.4086   0.4744   0.4668   0.4379   0.3587     1.00      +12.2%   0.0849
+  Bearing2_1    5.00   1.94  0.3338   0.3346   0.3295   0.4154   0.3584     0.50       +1.3%   0.0850
+  Bearing2_2    2.66   1.20  0.2418   0.2386   0.2412   0.2395   0.2360     1.00       +2.4%   0.0849
+  Bearing3_1    5.00   1.94  0.4871   0.4790   0.4647   0.4331   0.3562     1.00      +26.9%   0.0837
+  Bearing3_2    5.00   1.94  0.5007   0.4926   0.4783   0.4464   0.3628     1.00      +27.5%   0.0858
+
+  best gamma vs linear : mean +18.2%  non-negative 6/6
+  gamma=1.0 vs linear : mean +5.1%  positive 4/6  p=0.688
+  gamma* values: [0.5, 0.75, 1.0, 1.0, 1.0, 1.0]
+  frac beating no-skill by gamma: {0.0: 0.0, 0.25: 0.0, 0.5: 0.0, 0.75: 0.0, 1.0: 0.0}

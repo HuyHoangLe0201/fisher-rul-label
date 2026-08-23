@@ -1,0 +1,31 @@
+==============================================================================
+V23 common-subset test on FD001  (engines with true RUL <= 85)
+==============================================================================
+  common subset: 50 of 100 test engines, RUL 7-85
+  Rmax=   90 s42    all= 21.52  common= 10.04  bias= +2.19  (367.9s)
+  Rmax=   90 s7     all= 21.48  common=  9.85  bias= +2.24  (315.7s)
+  Rmax=   90 s13    all= 21.46  common=  9.85  bias= +2.44  (256.2s)
+  Rmax=  125 s42    all= 14.34  common= 13.33  bias= +4.88  (362.2s)
+  Rmax=  125 s7     all= 14.46  common= 13.06  bias= +4.47  (352.7s)
+  Rmax=  125 s13    all= 14.34  common= 13.18  bias= +4.70  (318.3s)
+  Rmax=  175 s42    all= 20.74  common= 15.58  bias= +6.11  (306.0s)
+  Rmax=  175 s7     all= 20.58  common= 16.70  bias= +6.89  (302.8s)
+  Rmax=  175 s13    all= 20.49  common= 16.12  bias= +6.59  (313.9s)
+  Rmax=  250 s42    all= 25.43  common= 19.69  bias= +8.13  (292.6s)
+  Rmax=  250 s7     all= 25.87  common= 18.54  bias= +7.62  (375.7s)
+  Rmax=  250 s13    all= 25.46  common= 19.67  bias= +8.08  (313.4s)
+
+total 3877s
+==============================================================================
+V23: error on engines no cap ever truncates
+==============================================================================
+          all  common     sd   bias
+rmax                               
+90.0   21.489   9.911  0.110  2.291
+125.0  14.381  13.191  0.135  4.686
+175.0  20.604  16.131  0.562  6.531
+250.0  25.590  19.299  0.657  7.941
+
+  common-subset error at Rmax=90: 9.91
+  common-subset error at Rmax=250: 19.30
+  => a tighter cap HELPS on engines it never truncates

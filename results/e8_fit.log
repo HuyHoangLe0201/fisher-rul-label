@@ -1,0 +1,205 @@
+==============================================================================
+E8.0  protocol sanity checks
+==============================================================================
+  Delta general vs closed form, beta=1.5000  : 0.011905 vs 0.011905   abs err 5.35e-13
+  Delta general vs closed form, beta=3.0000  : 0.076190 vs 0.076190   abs err 1.00e-13
+  Delta general vs closed form, beta=5.3216  : 0.146056 vs 0.146056   abs err 8.32e-13
+  Delta general vs closed form, beta=6.0000  : 0.160256 vs 0.160256   abs err 1.25e-12
+  -> the generalised Delta reproduces Proposition 1 exactly, so it is
+     a legitimate way to score NON-power-law families.
+  nesting check, power beta=1: max|y - (1-tau)| = 0.00e+00
+  nesting check, stretched b=1 vs exp a=3: max diff = 0.00e+00
+
+  paper per-condition clamped beta: cond1=6.0000, cond2=1.5000, cond3=5.3216
+==============================================================================
+E8.1a  shape of the signals the models have to fit
+==============================================================================
+  Bearing1_1  n=2803  tau at y=0.9 / 0.5 / 0.1: 0.901 / 0.993 / 0.999   frac of record with y>0.9: 0.901   frac at y=0: 0.000
+  Bearing1_2  n=871   tau at y=0.9 / 0.5 / 0.1: 0.949 / 0.992 / 1.000   frac of record with y>0.9: 0.948   frac at y=0: 0.000
+  Bearing2_1  n=911   tau at y=0.9 / 0.5 / 0.1: 0.178 / 0.986 / 0.995   frac of record with y>0.9: 0.178   frac at y=0: 0.000
+  Bearing2_2  n=797   tau at y=0.9 / 0.5 / 0.1: 0.247 / 0.555 / 0.996   frac of record with y>0.9: 0.247   frac at y=0: 0.000
+  Bearing3_1  n=515   tau at y=0.9 / 0.5 / 0.1: 0.951 / 0.959 / 0.967   frac of record with y>0.9: 0.950   frac at y=0: 0.000
+  Bearing3_2  n=1637  tau at y=0.9 / 0.5 / 0.1: 0.975 / 0.992 / 0.998   frac of record with y>0.9: 0.974   frac at y=0: 0.000
+  B0005       n=168   tau at y=0.9 / 0.5 / 0.1: 0.066 / 0.377 / 0.527   frac of record with y>0.9: 0.119   frac at y=0: 0.393
+  B0006       n=168   tau at y=0.9 / 0.5 / 0.1: 0.042 / 0.204 / 0.335   frac of record with y>0.9: 0.042   frac at y=0: 0.643
+  B0007       n=168   tau at y=0.9 / 0.5 / 0.1: 0.096 / 0.389 / 0.635   frac of record with y>0.9: 0.161   frac at y=0: 0.268
+  B0018       n=132   tau at y=0.9 / 0.5 / 0.1: 0.053 / 0.244 / 0.511   frac of record with y>0.9: 0.061   frac at y=0: 0.439
+  -> the PRONOSTIA health indicator built by fl.monotone_hi is an
+     extreme LATE-KNEE curve: 4 of 6 bearings sit above 0.9 for >90% of
+     the record and cross 0.5 only after tau=0.95.  The NASA SoH is the
+     opposite: it is CLIPPED at zero for 27-64% of the record.
+==============================================================================
+E8.1  candidate degradation models, common NLS protocol
+==============================================================================
+
+  Bearing1_1  (bearing, n=2803, cond 1)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                         748.2218 -41.2677    -3700.1    -3694.1  13377.2  0.000   4  1.000    0.08 |  0.7469   4
+    *power      beta=64.78                  6.3252   0.6427   -17077.2   -17065.4      0.0  1.000   1  0.999    1.56 |  0.3551   1 <-paper
+     exp        alpha=0.001 !B            748.4387 -41.2799    -3697.2    -3685.4  13380.0  0.000   5  1.000    0.08 |  0.7469   5
+     stretched  ab=0.001, b=20 !B          21.8329  -0.2334   -13602.6   -13584.8   3474.6  0.000   3  1.000    0.44 |  0.3551   2
+     logistic   k=119.1, t0=0.995 !B        7.2557   0.5901   -16690.5   -16672.7    386.7  0.000   2  0.999    1.65 |  0.3817   3
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  Bearing1_2  (bearing, n=871, cond 1)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                         212.4795 -28.6960    -1226.8    -1222.0   3514.1  0.000   4  1.000    0.18 |  0.7304   4
+    *power      beta=38.71                  3.7508   0.4758    -4740.9    -4731.4      0.0  1.000   1  0.992    3.32 |  0.3857   1 <-paper
+     exp        alpha=0.001 !B            212.5421 -28.7048    -1224.5    -1215.0   3516.4  0.000   5  1.000    0.18 |  0.7304   5
+     stretched  ab=0.001, b=20 !B           6.2351   0.1286    -4296.3    -4281.9    444.7  0.000   3  0.997    1.14 |  0.3857   2
+     logistic   k=60.56, t0=0.995 !B        4.1822   0.4155    -4644.1    -4629.8     96.8  0.000   2  0.992    3.47 |  0.4141   3
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  Bearing2_1  (bearing, n=911, cond 2)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                         116.0405  -8.2774    -1875.2    -1870.4    999.2  0.000   4  1.000    0.14 |  0.5692   4
+    *power      beta=11.52                 38.6652  -2.0913    -2874.4    -2864.8      0.0  0.737   1  1.000    0.20 |  0.4590   2 <-paper
+     exp        alpha=0.001 !B            116.0816  -8.2806    -1872.9    -1863.3   1001.5  0.000   5  1.000    0.14 |  0.5692   5
+     stretched  ab=0.001, b=11.53 !B       38.6676  -2.0914    -2872.3    -2857.9      2.1  0.263   2  1.000    0.20 |  0.4591   3
+     logistic   k=25.35, t0=0.995 !B       40.9140  -2.2710    -2820.9    -2806.5     53.5  0.000   3  0.999    0.25 |  0.4582   1
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  Bearing2_2  (bearing, n=797, cond 2)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                          29.7014   0.0704    -2619.9    -2615.2    357.1  0.000   4  0.999    0.30 |  0.3220   4
+    *power      beta=1.593                 18.9274   0.4076    -2977.0    -2967.6      0.0  0.552   1  1.000    0.20 |  0.2873   1 <-paper
+     exp        alpha=0.001 !B             29.7189   0.0699    -2617.4    -2608.0    359.6  0.000   5  0.999    0.30 |  0.3221   5
+     stretched  ab=0.001, b=1.594 !B       18.9300   0.4075    -2974.9    -2960.8      2.1  0.192   3  1.000    0.20 |  0.2874   2
+     logistic   k=2.706, t0=0.995 !B       18.9165   0.4080    -2975.4    -2961.4      1.5  0.255   2  0.999    0.20 |  0.2900   3
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  Bearing3_1  (bearing, n=515, cond 3)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                         119.0475  -6.0684     -752.3     -748.0   2037.8  0.000   4  0.999    0.27 |  0.7011   4
+     power      beta=18.93                  4.6297   0.7251    -2422.5    -2414.0    367.6  0.000   3  0.988    3.06 |  0.3442   1 <-paper
+     exp        alpha=0.001 !B            119.0840  -6.0706     -750.1     -741.6   2040.0  0.000   5  0.999    0.27 |  0.7012   5
+     stretched  ab=0.4172, b=20 !B          4.5404   0.7304    -2430.5    -2417.8    359.6  0.000   2  0.989    2.92 |  0.3443   2
+    *logistic   k=245, t0=0.9575            2.2587   0.8659    -2790.1    -2777.4      0.0  1.000   1  0.986    3.72 |  0.3725   3
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  Bearing3_2  (bearing, n=1637, cond 3)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                         443.7234 -46.1786    -2135.0    -2129.6   7628.2  0.000   4  1.000    0.10 |  0.7711   4
+    *power      beta=85.91                  4.1959   0.5539    -9763.2    -9752.4      0.0  0.995   1  0.991    7.53 |  0.3917   1 <-paper
+     exp        alpha=0.001 !B            443.8464 -46.1917    -2132.5    -2121.7   7630.6  0.000   5  1.000    0.10 |  0.7711   5
+     stretched  ab=0.001, b=20 !B          18.8086  -0.9998    -7305.3    -7289.1   2457.8  0.000   3  0.999    0.44 |  0.3918   2
+     logistic   k=166, t0=0.995 !B          4.2183   0.5515    -9752.5    -9736.3     10.7  0.005   2  0.993    5.39 |  0.4229   3
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  B0005  (battery, n=168, 39% of record clipped at SoH=0)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                           7.1191   0.7054     -529.1     -526.0    517.8  0.000   5  0.977    1.92 |  0.1737   5
+     power      beta=0.6442                 4.2734   0.8231     -612.8     -606.6    434.0  0.000   4  0.980    1.71 |  0.1225   4
+     exp        alpha=1.657                 2.9878   0.8763     -672.9     -666.7    373.9  0.000   3  0.972    2.34 |  0.0890   3
+     stretched  ab=12.3, b=2.857            0.3544   0.9853    -1029.1    -1019.7     17.8  0.000   2  0.750   24.01 |  0.0037   1 <-paper
+    *logistic   k=11.13, t0=0.3629          0.3189   0.9868    -1046.9    -1037.5      0.0  1.000   1  0.719   27.49 |  0.0088   2
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  B0006  (battery, n=168, 64% of record clipped at SoH=0)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                          21.8169  -0.4101     -340.9     -337.8    589.9  0.000   5  0.974    2.25 |  0.1737   5
+     power      beta=0.3053                 4.1712   0.7304     -616.9     -610.6    314.0  0.000   4  0.957    3.67 |  0.0590   4
+     exp        alpha=4.764                 1.3582   0.9122     -805.4     -799.1    125.5  0.000   3  0.891    9.67 |  0.0133   3
+     stretched  ab=12.72, b=1.703           0.6938   0.9552     -916.2     -906.9     14.6  0.001   2  0.784   20.35 |  0.0003   1 <-paper
+    *logistic   k=11.6, t0=0.1613           0.6360   0.9589     -930.8     -921.5      0.0  0.999   1  0.764   22.44 |  0.0008   2
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  B0007  (battery, n=168, 27% of record clipped at SoH=0)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                           4.5792   0.8050     -603.2     -600.1    515.6  0.000   5  0.970    2.57 |  0.1690   5
+     power      beta=0.7231                 3.0337   0.8708     -670.4     -664.1    448.5  0.000   4  0.973    2.28 |  0.1325   4
+     exp        alpha=1.255                 2.1753   0.9074     -726.3     -720.0    392.6  0.000   3  0.964    3.04 |  0.1057   3
+     stretched  ab=7.128, b=2.452           0.2192   0.9907    -1109.8    -1100.5      9.0  0.011   2  0.640   36.88 |  0.0185   1 <-paper
+    *logistic   k=8.894, t0=0.3822          0.2077   0.9912    -1118.8    -1109.5      0.0  0.989   1  0.627   38.49 |  0.0211   2
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+
+  B0018  (battery, n=132, 44% of record clipped at SoH=0)
+    model      params                         SSE       R2        AIC        BIC     dAIC   wAIC  rk   rho1   n_eff |    hold rkH
+     linear     -                           8.0266   0.4276     -367.6     -364.7    303.3  0.000   5  0.931    4.70 |  0.1730   5
+     power      beta=0.4727                 2.1351   0.8477     -540.4     -534.6    130.5  0.000   4  0.927    5.00 |  0.0901   4
+     exp        alpha=2.671                 1.0906   0.9222     -629.1     -623.3     41.8  0.000   3  0.868    9.35 |  0.0498   3
+     stretched  ab=4.769, b=1.447           0.8144   0.9419     -665.6     -657.0      5.3  0.067   2  0.821   13.00 |  0.0256   2 <-paper
+    *logistic   k=6.021, t0=0.1862          0.7825   0.9442     -670.9     -662.2      0.0  0.933   1  0.814   13.55 |  0.0240   1
+      !B = fit sits on a parameter bound (family cannot reach the shape);  hold = RMSE on tau>0.70 after fitting on tau<=0.70 only
+==============================================================================
+E8.2  are the paper's two choices the best-supported models?
+==============================================================================
+  Bearing1_1  paper family power      AIC rank 1/5  dAIC       0.0   best(AIC) = power      | holdout rank 1/5  best(holdout) = power
+  Bearing1_2  paper family power      AIC rank 1/5  dAIC       0.0   best(AIC) = power      | holdout rank 1/5  best(holdout) = power
+  Bearing2_1  paper family power      AIC rank 1/5  dAIC       0.0   best(AIC) = power      | holdout rank 2/5  best(holdout) = logistic
+  Bearing2_2  paper family power      AIC rank 1/5  dAIC       0.0   best(AIC) = power      | holdout rank 1/5  best(holdout) = power
+  Bearing3_1  paper family power      AIC rank 3/5  dAIC     367.6   best(AIC) = logistic   | holdout rank 1/5  best(holdout) = power
+  Bearing3_2  paper family power      AIC rank 1/5  dAIC       0.0   best(AIC) = power      | holdout rank 1/5  best(holdout) = power
+  B0005       paper family stretched  AIC rank 2/5  dAIC      17.8   best(AIC) = logistic   | holdout rank 1/5  best(holdout) = stretched
+  B0006       paper family stretched  AIC rank 2/5  dAIC      14.6   best(AIC) = logistic   | holdout rank 1/5  best(holdout) = stretched
+  B0007       paper family stretched  AIC rank 2/5  dAIC       9.0   best(AIC) = logistic   | holdout rank 1/5  best(holdout) = stretched
+  B0018       paper family stretched  AIC rank 2/5  dAIC       5.3   best(AIC) = logistic   | holdout rank 2/5  best(holdout) = logistic
+
+  bearings: paper family is the AIC winner on 5/6 units; mean AIC rank 1.33; median dAIC 0.0
+           holdout winner on 5/6 units; mean holdout rank 1.17
+           AIC winners: {'power': 5, 'logistic': 1}
+           holdout winners: {'power': 5, 'logistic': 1}
+
+  batterys: paper family is the AIC winner on 0/4 units; mean AIC rank 2.00; median dAIC 11.8
+           holdout winner on 3/4 units; mean holdout rank 1.25
+           AIC winners: {'logistic': 4}
+           holdout winners: {'stretched': 3, 'logistic': 1}
+==============================================================================
+E8.3  effect of the model choice on CVI, Delta and g*
+==============================================================================
+  Bearing1_1  paper       power(beta=6) -> CVI   2.183  Delta 0.1603
+              same family, refitted power(beta=64.78) -> CVI   7.916  Delta 0.3110
+              best(AIC)   power(beta=64.78) -> CVI   7.916  Delta 0.3110
+              g*_paper vs g*_best : L2 0.2380 sup 0.7116 | tau>=0.70: L2 0.4317 sup 0.7116
+                decomposed: parameter error only L2 0.2380, family error only L2 0.0000   [scale: |g*_paper - linear| L2 0.4001]
+  Bearing1_2  paper       power(beta=6) -> CVI   2.183  Delta 0.1603
+              same family, refitted power(beta=38.71) -> CVI   6.106  Delta 0.2970
+              best(AIC)   power(beta=38.71) -> CVI   6.106  Delta 0.2970
+              g*_paper vs g*_best : L2 0.2142 sup 0.6002 | tau>=0.70: L2 0.3878 sup 0.6002
+                decomposed: parameter error only L2 0.2142, family error only L2 0.0000   [scale: |g*_paper - linear| L2 0.4001]
+  Bearing2_1  paper       power(beta=1.5) -> CVI   0.578  Delta 0.0119
+              same family, refitted power(beta=11.52) -> CVI   3.206  Delta 0.2270
+              best(AIC)   power(beta=11.52) -> CVI   3.206  Delta 0.2270
+              g*_paper vs g*_best : L2 0.3858 sup 0.6411 | tau>=0.70: L2 0.5469 sup 0.6411
+                decomposed: parameter error only L2 0.3858, family error only L2 0.0000   [scale: |g*_paper - linear| L2 0.1091]
+  Bearing2_2  paper       power(beta=1.5) -> CVI   0.578  Delta 0.0119
+              same family, refitted power(beta=1.593) -> CVI   0.647  Delta 0.0156
+              best(AIC)   power(beta=1.593) -> CVI   0.647  Delta 0.0156
+              g*_paper vs g*_best : L2 0.0159 sup 0.0222 | tau>=0.70: L2 0.0123 sup 0.0191
+                decomposed: parameter error only L2 0.0159, family error only L2 0.0000   [scale: |g*_paper - linear| L2 0.1091]
+  Bearing3_1  paper       power(beta=5.322) -> CVI   2.022  Delta 0.1461
+              same family, refitted power(beta=18.93) -> CVI   4.204  Delta 0.2635
+              best(AIC)   logistic(k=245, t0=0.9575) -> CVI   7.856  Delta 0.2887
+              g*_paper vs g*_best : L2 0.2203 sup 0.7062 | tau>=0.70: L2 0.3967 sup 0.7062
+                decomposed: parameter error only L2 0.1800, family error only L2 0.0805   [scale: |g*_paper - linear| L2 0.3820]
+  Bearing3_2  paper       power(beta=5.322) -> CVI   2.022  Delta 0.1461
+              same family, refitted power(beta=85.91) -> CVI   9.096  Delta 0.3164
+              best(AIC)   power(beta=85.91) -> CVI   9.096  Delta 0.3164
+              g*_paper vs g*_best : L2 0.2644 sup 0.7806 | tau>=0.70: L2 0.4780 sup 0.7806
+                decomposed: parameter error only L2 0.2644, family error only L2 0.0000   [scale: |g*_paper - linear| L2 0.3820]
+  B0005       paper       stretched(ab=3, b=0.7) -> CVI   6.421  Delta 0.1116
+              same family, refitted stretched(ab=12.3, b=2.857) -> CVI   1.295  Delta 0.0402
+              best(AIC)   logistic(k=11.13, t0=0.3629) -> CVI   1.368  Delta 0.0385
+              g*_paper vs g*_best : L2 0.2731 sup 0.5292 | tau>=0.70: L2 0.0177 sup 0.0269
+                decomposed: parameter error only L2 0.2773, family error only L2 0.0081   [scale: |g*_paper - linear| L2 0.3339]
+  B0006       paper       stretched(ab=2.5, b=0.72) -> CVI   5.119  Delta 0.0875
+              same family, refitted stretched(ab=12.72, b=1.703) -> CVI   1.569  Delta 0.1209
+              best(AIC)   logistic(k=11.6, t0=0.1613) -> CVI   1.507  Delta 0.1201
+              g*_paper vs g*_best : L2 0.1024 sup 0.1939 | tau>=0.70: L2 0.0352 sup 0.0657
+                decomposed: parameter error only L2 0.1043, family error only L2 0.0060   [scale: |g*_paper - linear| L2 0.2956]
+  B0007       paper       stretched(ab=2.8, b=0.68) -> CVI   7.067  Delta 0.1082
+              same family, refitted stretched(ab=7.128, b=2.452) -> CVI   1.088  Delta 0.0259
+              best(AIC)   logistic(k=8.894, t0=0.3822) -> CVI   1.142  Delta 0.0255
+              g*_paper vs g*_best : L2 0.2780 sup 0.5099 | tau>=0.70: L2 0.0078 sup 0.0110
+                decomposed: parameter error only L2 0.2817, family error only L2 0.0079   [scale: |g*_paper - linear| L2 0.3288]
+  B0018       paper       stretched(ab=3.5, b=0.65) -> CVI   9.305  Delta 0.1431
+              same family, refitted stretched(ab=4.769, b=1.447) -> CVI   1.091  Delta 0.0519
+              best(AIC)   logistic(k=6.021, t0=0.1862) -> CVI   1.004  Delta 0.0514
+              g*_paper vs g*_best : L2 0.2019 sup 0.3959 | tau>=0.70: L2 0.0054 sup 0.0149
+                decomposed: parameter error only L2 0.2026, family error only L2 0.0067   [scale: |g*_paper - linear| L2 0.3780]
+
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e8_model_fits.pdf
+
+  wrote results/e8_fit_meta.json
+
+Done in 0.5 min.

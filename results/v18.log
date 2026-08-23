@@ -1,0 +1,41 @@
+==============================================================================
+V18 C-MAPSS FD001 architectures  archs=['lstm', 'cnn', 'attn', 'tcn'] R_max=[125.0, 50.0] seeds=[42, 7, 13] epochs=30
+==============================================================================
+  100 train / 100 test engines, 17 channels, 17731 windows, no-skill 41.57 cycles
+
+  Rmax=  125 lstm  s42    RMSE=  14.34 cyc  skill=+0.655 (189.8s)
+  Rmax=  125 lstm  s7     RMSE=  14.46 cyc  skill=+0.652 (185.6s)
+  Rmax=  125 lstm  s13    RMSE=  14.34 cyc  skill=+0.655 (183.5s)
+  Rmax=  125 cnn   s42    RMSE=  13.97 cyc  skill=+0.664 (85.6s)
+  Rmax=  125 cnn   s7     RMSE=  14.04 cyc  skill=+0.662 (91.3s)
+  Rmax=  125 cnn   s13    RMSE=  14.07 cyc  skill=+0.662 (89.1s)
+  Rmax=  125 attn  s42    RMSE=  17.59 cyc  skill=+0.577 (759.4s)
+  Rmax=  125 attn  s7     RMSE=  17.00 cyc  skill=+0.591 (761.1s)
+  Rmax=  125 attn  s13    RMSE=  16.11 cyc  skill=+0.613 (775.1s)
+  Rmax=  125 tcn   s42    RMSE=  14.80 cyc  skill=+0.644 (354.3s)
+  Rmax=  125 tcn   s7     RMSE=  15.08 cyc  skill=+0.637 (348.1s)
+  Rmax=  125 tcn   s13    RMSE=  15.14 cyc  skill=+0.636 (317.9s)
+  Rmax=   50 lstm  s42    RMSE=  46.18 cyc  skill=-0.111 (176.0s)
+  Rmax=   50 lstm  s7     RMSE=  46.20 cyc  skill=-0.111 (175.4s)
+  Rmax=   50 lstm  s13    RMSE=  46.19 cyc  skill=-0.111 (176.9s)
+  Rmax=   50 cnn   s42    RMSE=  46.14 cyc  skill=-0.110 (79.8s)
+  Rmax=   50 cnn   s7     RMSE=  46.13 cyc  skill=-0.110 (272.4s)
+  Rmax=   50 cnn   s13    RMSE=  46.11 cyc  skill=-0.109 (108.9s)
+  Rmax=   50 attn  s42    RMSE=  46.14 cyc  skill=-0.110 (881.3s)
+  Rmax=   50 attn  s7     RMSE=  46.11 cyc  skill=-0.109 (961.3s)
+  Rmax=   50 attn  s13    RMSE=  46.13 cyc  skill=-0.110 (1068.9s)
+  Rmax=   50 tcn   s42    RMSE=  46.05 cyc  skill=-0.108 (353.4s)
+  Rmax=   50 tcn   s7     RMSE=  46.03 cyc  skill=-0.107 (461.5s)
+  Rmax=   50 tcn   s13    RMSE=  46.02 cyc  skill=-0.107 (344.9s)
+
+total 9201s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v18_FD001_runs.csv
+==============================================================================
+V18 FD001: is the label-horizon effect architecture-independent?
+==============================================================================
+  arch            Rmax=50        Rmax=125    ratio
+  attn        46.12+-0.02     16.90+-0.75     2.73x
+  cnn         46.13+-0.02     14.03+-0.05     3.29x
+  lstm        46.19+-0.01     14.38+-0.07     3.21x
+  tcn         46.03+-0.02     15.01+-0.18     3.07x
+
+  no-skill = 41.57 cycles; published LSTM baselines on FD001 ~16-18 cycles

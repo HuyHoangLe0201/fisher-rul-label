@@ -1,0 +1,111 @@
+==============================================================================
+E7.2a  battery threshold feasibility + refitted physics parameters
+==============================================================================
+  B0005 ef=0.70 A_record     n= 168 n_test= 42  a_b= 2.81 b=2.040 R2=+0.9916  CVI= 0.67  Delta=0.0044  sat= 3.0%  min_SoH=0.000  |g*-g_lin|=0.0661
+  B0005 ef=0.70 B_threshold  n= 162 n_test= 40  a_b= 2.38 b=1.987 R2=+0.9910  CVI= 0.60  Delta=0.0035  sat= 0.6%  min_SoH=0.000  |g*-g_lin|=0.0593
+  B0005 ef=0.75 A_record     n= 168 n_test= 42  a_b= 6.03 b=2.499 R2=+0.9892  CVI= 1.02  Delta=0.0178  sat=25.6%  min_SoH=0.000  |g*-g_lin|=0.1333
+  B0005 ef=0.75 B_threshold  n= 126 n_test= 29  a_b= 1.75 b=2.112 R2=+0.9840  CVI= 0.56  Delta=0.0075  sat= 0.8%  min_SoH=0.000  |g*-g_lin|=0.0868
+  B0005 ef=0.80 A_record     n= 168 n_test= 42  a_b=12.30 b=2.857 R2=+0.9853  CVI= 1.30  Delta=0.0402  sat=39.3%  min_SoH=0.000  |g*-g_lin|=0.2003
+  B0005 ef=0.80 B_threshold  n= 101 n_test= 22  a_b= 1.35 b=2.243 R2=+0.9695  CVI= 0.61  Delta=0.0152  sat= 1.0%  min_SoH=0.000  |g*-g_lin|=0.1232
+  B0005 ef=0.85 A_record     n= 168 n_test= 42  a_b=26.72 b=3.147 R2=+0.9750  CVI= 1.56  Delta=0.0673  sat=53.0%  min_SoH=0.000  |g*-g_lin|=0.2592
+  B0005 ef=0.85 B_threshold  n=  79 n_test= 15  a_b= 0.00 b=1.865 R2=+0.9467  CVI= 0.82  Delta=0.0273  sat= 1.3%  min_SoH=0.000  |g*-g_lin|=0.1651
+  B0006 ef=0.70 A_record     n= 168 n_test= 42  a_b= 7.42 b=1.783 R2=+0.9742  CVI= 1.20  Delta=0.0630  sat=38.7%  min_SoH=0.000  |g*-g_lin|=0.2508
+  B0006 ef=0.70 B_threshold  n= 102 n_test= 22  a_b= 1.61 b=1.407 R2=+0.9596  CVI= 0.43  Delta=0.0026  sat= 1.0%  min_SoH=0.000  |g*-g_lin|=0.0509
+  B0006 ef=0.75 A_record     n= 168 n_test= 42  a_b=11.38 b=1.872 R2=+0.9638  CVI= 1.41  Delta=0.0929  sat=56.5%  min_SoH=0.000  |g*-g_lin|=0.3047
+  B0006 ef=0.75 B_threshold  n=  70 n_test= 12  a_b= 0.00 b=1.228 R2=+0.9328  CVI= 0.33  Delta=0.0031  sat= 1.4%  min_SoH=0.000  |g*-g_lin|=0.0555
+  B0006 ef=0.80 A_record     n= 168 n_test= 42  a_b=12.72 b=1.703 R2=+0.9552  CVI= 1.57  Delta=0.1209  sat=64.3%  min_SoH=0.000  |g*-g_lin|=0.3475
+  B0006 ef=0.80 B_threshold  n=  61 n_test= 10  a_b= 0.00 b=1.091 R2=+0.9024  CVI= 0.16  Delta=0.0006  sat= 1.6%  min_SoH=0.000  |g*-g_lin|=0.0236
+  B0006 ef=0.85 A_record     n= 168 n_test= 42  a_b=14.48 b=1.499 R2=+0.9357  CVI= 1.86  Delta=0.1591  sat=70.8%  min_SoH=0.000  |g*-g_lin|=0.3986
+  B0006 ef=0.85 B_threshold  n=  46 n_test=  5  a_b= 0.00 b=1.055 R2=+0.8612  CVI= 0.10  Delta=0.0002  sat= 2.2%  min_SoH=0.000  |g*-g_lin|=0.0145
+  B0007 ef=0.70 A_record     n= 168 n_test= 42  a_b= 0.17 b=1.292 R2=+0.9600  CVI= 0.33  Delta=0.0030  sat= 0.0%  min_SoH=0.135  |g*-g_lin|=0.0549
+  B0007 ef=0.70 B_threshold  -> INFEASIBLE: threshold never crossed
+  B0007 ef=0.75 A_record     n= 168 n_test= 42  a_b= 2.66 b=1.880 R2=+0.9906  CVI= 0.64  Delta=0.0042  sat= 4.2%  min_SoH=0.000  |g*-g_lin|=0.0644
+  B0007 ef=0.75 B_threshold  n= 160 n_test= 39  a_b= 2.14 b=1.820 R2=+0.9888  CVI= 0.55  Delta=0.0026  sat= 0.6%  min_SoH=0.000  |g*-g_lin|=0.0508
+  B0007 ef=0.80 A_record     n= 168 n_test= 42  a_b= 7.13 b=2.452 R2=+0.9907  CVI= 1.09  Delta=0.0259  sat=26.8%  min_SoH=0.000  |g*-g_lin|=0.1608
+  B0007 ef=0.80 B_threshold  n= 124 n_test= 29  a_b= 2.60 b=2.247 R2=+0.9854  CVI= 0.67  Delta=0.0057  sat= 0.8%  min_SoH=0.000  |g*-g_lin|=0.0757
+  B0007 ef=0.85 A_record     n= 168 n_test= 42  a_b=22.64 b=3.095 R2=+0.9866  CVI= 1.51  Delta=0.0613  sat=48.2%  min_SoH=0.000  |g*-g_lin|=0.2475
+  B0007 ef=0.85 B_threshold  n=  85 n_test= 17  a_b= 1.02 b=2.319 R2=+0.9790  CVI= 0.68  Delta=0.0230  sat= 1.2%  min_SoH=0.000  |g*-g_lin|=0.1517
+  B0018 ef=0.70 A_record     n= 132 n_test= 31  a_b= 0.27 b=0.919 R2=+0.9481  CVI= 0.37  Delta=0.0023  sat= 0.0%  min_SoH=0.076  |g*-g_lin|=0.0479
+  B0018 ef=0.70 B_threshold  -> INFEASIBLE: threshold never crossed
+  B0018 ef=0.75 A_record     n= 132 n_test= 31  a_b= 2.87 b=1.383 R2=+0.9543  CVI= 0.78  Delta=0.0201  sat=17.4%  min_SoH=0.000  |g*-g_lin|=0.1417
+  B0018 ef=0.75 B_threshold  n=  99 n_test= 21  a_b= 0.00 b=0.937 R2=+0.9558  CVI= 0.15  Delta=0.0003  sat= 1.0%  min_SoH=0.000  |g*-g_lin|=0.0179
+  B0018 ef=0.80 A_record     n= 132 n_test= 31  a_b= 4.77 b=1.447 R2=+0.9419  CVI= 1.09  Delta=0.0519  sat=43.9%  min_SoH=0.000  |g*-g_lin|=0.2276
+  B0018 ef=0.80 B_threshold  n=  75 n_test= 14  a_b= 0.00 b=0.994 R2=+0.8951  CVI= 0.01  Delta=0.0000  sat= 1.3%  min_SoH=0.000  |g*-g_lin|=0.0018
+  B0018 ef=0.85 A_record     n= 132 n_test= 31  a_b= 6.80 b=1.351 R2=+0.9427  CVI= 1.44  Delta=0.0997  sat=53.8%  min_SoH=0.000  |g*-g_lin|=0.3155
+  B0018 ef=0.85 B_threshold  n=  62 n_test= 10  a_b= 0.35 b=0.899 R2=+0.8551  CVI= 0.48  Delta=0.0037  sat= 1.6%  min_SoH=0.000  |g*-g_lin|=0.0606
+==============================================================================
+E7.2b  battery training sweep (lstm, epochs=80, seeds=[42, 7, 13], labels=['linear', 'fisher', 'physics'])
+==============================================================================
+  done B0005 ef=0.70 A_record     n_test= 42 sat_test= 11.9% [27s]
+  done B0005 ef=0.70 B_threshold  n_test= 40 sat_test=  2.5% [55s]
+  done B0005 ef=0.75 A_record     n_test= 42 sat_test=100.0% [84s]
+  done B0005 ef=0.75 B_threshold  n_test= 29 sat_test=  3.4% [115s]
+  done B0005 ef=0.80 A_record     n_test= 42 sat_test=100.0% [153s]
+  done B0005 ef=0.80 B_threshold  n_test= 22 sat_test=  4.5% [176s]
+  done B0005 ef=0.85 A_record     n_test= 42 sat_test=100.0% [215s]
+  done B0005 ef=0.85 B_threshold  n_test= 15 sat_test=  6.7% [238s]
+  done B0006 ef=0.70 A_record     n_test= 42 sat_test=100.0% [273s]
+  done B0006 ef=0.70 B_threshold  n_test= 22 sat_test=  4.5% [291s]
+  done B0006 ef=0.75 A_record     n_test= 42 sat_test=100.0% [320s]
+  done B0006 ef=0.75 B_threshold  n_test= 12 sat_test=  8.3% [330s]
+  done B0006 ef=0.80 A_record     n_test= 42 sat_test=100.0% [363s]
+  done B0006 ef=0.80 B_threshold  n_test= 10 sat_test= 10.0% [374s]
+  done B0006 ef=0.85 A_record     n_test= 42 sat_test=100.0% [415s]
+  done B0006 ef=0.85 B_threshold  n_test=  5 sat_test= 20.0% [427s]
+  done B0007 ef=0.70 A_record     n_test= 42 sat_test=  0.0% [481s]
+  done B0007 ef=0.75 A_record     n_test= 42 sat_test= 16.7% [519s]
+  done B0007 ef=0.75 B_threshold  n_test= 39 sat_test=  2.6% [553s]
+  done B0007 ef=0.80 A_record     n_test= 42 sat_test=100.0% [585s]
+  done B0007 ef=0.80 B_threshold  n_test= 29 sat_test=  3.4% [610s]
+  done B0007 ef=0.85 A_record     n_test= 42 sat_test=100.0% [641s]
+  done B0007 ef=0.85 B_threshold  n_test= 17 sat_test=  5.9% [656s]
+  done B0018 ef=0.70 A_record     n_test= 31 sat_test=  0.0% [682s]
+  done B0018 ef=0.75 A_record     n_test= 31 sat_test= 64.5% [710s]
+  done B0018 ef=0.75 B_threshold  n_test= 21 sat_test=  4.8% [728s]
+  done B0018 ef=0.80 A_record     n_test= 31 sat_test=100.0% [753s]
+  done B0018 ef=0.80 B_threshold  n_test= 14 sat_test=  7.1% [762s]
+  done B0018 ef=0.85 A_record     n_test= 31 sat_test=100.0% [786s]
+  done B0018 ef=0.85 B_threshold  n_test= 10 sat_test= 10.0% [794s]
+==============================================================================
+E7.2c  fisher vs linear per threshold (battery)
+==============================================================================
+
+  === A_record ===
+  cell       ef  nte   satT  rmseL_lin rmseL_fis   impL%  rmseT_lin rmseT_fis   impT%
+  B0005    0.70   42    12%     0.2651    0.2078   +21.6     0.2141    0.2365   -10.5
+  B0005    0.75   42   100%     0.3288    0.1493   +54.6     0.2194    0.2595   -18.3
+  B0005    0.80   42   100%     0.3590    0.0888   +75.2     0.2487    0.3191   -28.3
+  B0005    0.85   42   100%     0.3393    0.0608   +82.1     0.2268    0.3948   -74.1
+  B0006    0.70   42   100%     0.3479    0.1337   +61.6     0.2380    0.3910   -64.3
+  B0006    0.75   42   100%     0.3385    0.1531   +54.8     0.2260    0.5005  -121.4
+  B0006    0.80   42   100%     0.3514    0.1054   +70.0     0.2392    0.5208  -117.7
+  B0006    0.85   42   100%     0.3731    0.0675   +81.9     0.2599    0.5554  -113.6
+  B0007    0.70   42     0%     0.1149    0.2114   -84.0     0.2146    0.2558   -19.2
+  B0007    0.75   42    17%     0.2609    0.1782   +31.7     0.2117    0.2238    -5.7
+  B0007    0.80   42   100%     0.3284    0.1185   +63.9     0.2193    0.2764   -26.0
+  B0007    0.85   42   100%     0.3497    0.0626   +82.1     0.2365    0.3762   -59.1
+  B0018    0.70   31     0%     0.1739    0.1171   +32.7     0.2195    0.2074    +5.5
+  B0018    0.75   31    65%     0.3040    0.1438   +52.7     0.2194    0.2472   -12.7
+  B0018    0.80   31   100%     0.3490    0.2138   +38.7     0.2442    0.4382   -79.5
+  B0018    0.85   31   100%     0.2964    0.1165   +60.7     0.1935    0.4653  -140.4
+  arm mean improvement: label +48.8%   tau -55.3%   (tau: 1/16 configs positive)
+
+  === B_threshold ===
+  cell       ef  nte   satT  rmseL_lin rmseL_fis   impL%  rmseT_lin rmseT_fis   impT%
+  B0005    0.70   40     2%     0.2424    0.2175   +10.3     0.2110    0.2351   -11.4
+  B0005    0.75   29     3%     0.2272    0.3116   -37.1     0.2254    0.2652   -17.7
+  B0005    0.80   22     5%     0.2121    0.3745   -76.6     0.2256    0.2763   -22.5
+  B0005    0.85   15     7%     0.2820    0.4680   -65.9     0.3163    0.2980    +5.8
+  B0006    0.70   22     5%     0.2409    0.2097   +13.0     0.2106    0.2544   -20.8
+  B0006    0.75   12     8%     0.3139    0.3404    -8.5     0.3422    0.3059   +10.6
+  B0006    0.80   10    10%     0.3161    0.3222    -1.9     0.3362    0.3162    +6.0
+  B0006    0.85    5    20%     0.3436    0.3447    -0.3     0.3460    0.3314    +4.2
+  B0007    0.75   39     3%     0.2273    0.1889   +16.9     0.2079    0.2259    -8.6
+  B0007    0.80   29     3%     0.2795    0.3120   -11.6     0.2513    0.2909   -15.8
+  B0007    0.85   17     6%     0.2857    0.4402   -54.1     0.2989    0.2864    +4.2
+  B0018    0.75   21     5%     0.2778    0.2759    +0.7     0.2608    0.2775    -6.4
+  B0018    0.80   14     7%     0.3348    0.3341    +0.2     0.3434    0.3448    -0.4
+  B0018    0.85   10    10%     0.3045    0.2941    +3.4     0.3379    0.4032   -19.3
+  arm mean improvement: label -15.1%   tau -6.6%   (tau: 5/14 configs positive)
+
+  total battery wall time 795s

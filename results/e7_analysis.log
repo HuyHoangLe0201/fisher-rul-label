@@ -1,0 +1,141 @@
+==============================================================================
+E7.4a  MECHANISM: does the threshold drive the label-space 'gain'?
+==============================================================================
+  A_record     n=16  corr(frac_test_saturated, imp_label%)  Pearson r=+0.747 (p=0.00089)  Spearman rho=+0.786 (p=0.00031)
+  B_threshold  n=14  corr(frac_test_saturated, imp_label%)  Pearson r=+0.119 (p=0.69)  Spearman rho=-0.150 (p=0.61)
+  both         n=30  corr(frac_test_saturated, imp_label%)  Pearson r=+0.807 (p=7.3e-08)  Spearman rho=+0.781 (p=3.6e-07)
+  both         corr(frac_test_saturated, imp_TAU%)   Pearson r=-0.768 (p=7.3e-07)
+
+  degenerate-metric check (configs whose test window is 100% saturated):
+    11 of 30 (cell,threshold,arm) configs; on those the CONSTANT-ZERO predictor scores rmse_label = 0.00e+00 (perfect)
+
+  monotone trend of imp_label% with the threshold (ARM A):
+    B0005: 0.70->+21.6%  0.75->+54.6%  0.80->+75.2%  0.85->+82.1%
+    B0006: 0.70->+61.6%  0.75->+54.8%  0.80->+70.0%  0.85->+81.9%
+    B0007: 0.70->-84.0%  0.75->+31.7%  0.80->+63.9%  0.85->+82.1%
+    B0018: 0.70->+32.7%  0.75->+52.7%  0.80->+38.7%  0.85->+60.7%
+  ... and of imp_TAU% with the threshold (ARM A):
+    B0005: 0.70->-10.5%  0.75->-18.3%  0.80->-28.3%  0.85->-74.1%
+    B0006: 0.70->-64.3%  0.75->-121.4%  0.80->-117.7%  0.85->-113.6%
+    B0007: 0.70->-19.2%  0.75->-5.7%  0.80->-26.0%  0.85->-59.1%
+    B0018: 0.70->+5.5%  0.75->-12.7%  0.80->-79.5%  0.85->-140.4%
+==============================================================================
+E7.4b  label geometry vs threshold (why the gain collapses under ARM B)
+==============================================================================
+  A_record: b in [0.919, 3.147]  CVI in [0.326, 1.857]  Delta in [0.00229, 0.15906]  |g*-g_lin|_rms in [0.0479, 0.3986]  a_b at lower bound in 0/16 fits
+  B_threshold: b in [0.899, 2.319]  CVI in [0.014, 0.820]  Delta in [0.00000, 0.02728]  |g*-g_lin|_rms in [0.0018, 0.1651]  a_b at lower bound in 6/14 fits
+  corr(CVI, imp_label%) over all 30 battery configs: r=+0.685 (p=3e-05)
+==============================================================================
+E7.4c  bearing: how much does the HI construction move beta?
+==============================================================================
+variant     A_env_sg21  B_nonmono_sg21  C_env_sg101  D_env_raw  E_alarm3x_trunc
+bearing                                                                        
+Bearing1_1      9.8766         11.5973      10.8885     0.3139           1.8032
+Bearing1_2     25.5242         25.6624      39.0832     0.1842           0.1016
+Bearing2_1      0.2825          0.2967       0.3092     0.3011           0.2614
+Bearing2_2      0.6685         -0.0236       0.6784     0.6521           1.5324
+Bearing3_1      0.0036          0.4286      37.1496     0.0000          -0.0000
+Bearing3_2     10.6396         28.8889     111.0366     0.2365           0.5374
+
+  per-condition CLAMPED beta actually used, by variant:
+variant  A_env_sg21  B_nonmono_sg21  C_env_sg101  D_env_raw  E_alarm3x_trunc
+cond                                                                        
+1              6.00             6.0          6.0        1.5              1.5
+2              1.50             1.5          1.5        1.5              1.5
+3              5.32             6.0          6.0        1.5              1.5
+
+  clamp binds in 28/30 (bearing,variant) rows -> the beta the paper uses is set by the clamp, not by the fit
+
+  trained-variant improvements (3 bearings):
+    A_env_sg21         label  +56.4%   tau  -24.1%   tau positive 1/3
+    B_nonmono_sg21     label  +49.2%   tau  -25.2%   tau positive 1/3
+    E_alarm3x_trunc    label  -12.9%   tau  -12.4%   tau positive 0/3
+==============================================================================
+E7.4d  structural check found while running E7 (explains a duplicate arm)
+==============================================================================
+  Under homoscedastic noise sqrt(I) = |dy*/dtau|, so Theorem 1 gives
+    g*(tau) = int_tau^1 |y*'| / int_0^1 |y*'| = (y*(tau)-y*(1))/(y*(0)-y*(1)) = y*(tau)
+  i.e. the Fisher-optimal label IS the physics label whenever sigma is constant.
+    battery ab=12.3 b=2.857: max|g*-y*| = 2.96e-06
+    battery ab=0.001 b=1.091: max|g*-y*| = 1.74e-05
+    battery ab=3 b=0.700: max|g*-y*| = 2.40e-03
+    power   beta=1.50: max|g*-y*| = 6.56e-06
+    power   beta=5.32: max|g*-y*| = 5.74e-06
+    power   beta=6.00: max|g*-y*| = 7.48e-06
+    with sigma^2 = 1 + 4 tau^2 (beta=6) they DO differ: max|g*-y*| = 0.0452
+  => the 'physics' arm of the battery sweep duplicates the 'fisher' arm to 5
+     decimals (verified in e7_battery_runs.csv); the two labels are only
+     distinct under heteroscedastic noise.
+==============================================================================
+E7.4e  VERDICT + text for R2-5
+==============================================================================
+  Failure threshold criterion (new subsection).
+  
+  For every unit the framework needs a failure threshold z_thr and a healthy
+  reference z_0, because these two numbers define both the health scale
+  h = (z - z_thr)/(z_0 - z_thr) and the normalised time tau = i/N_thr, where
+  N_thr is the first cycle at which the threshold is crossed. The boundary
+  conditions g(0)=1 and g(1)=0 of Theorem 1 are statements about tau and are
+  therefore only consistent with the measured health when tau=1 is the
+  threshold-crossing instant, not merely the last available observation.
+  
+  Batteries (NASA PCoE). z is the discharge capacity, z_0 = C_nom is the capacity
+  of the first discharge cycle of the record and z_thr = C_eol = 0.80 C_nom, the
+  standard 80%-of-nominal end-of-life criterion. N_eol is the first cycle with
+  C <= C_eol (cycle 100/60/123/74 for B0005/B0006/B0007/B0018) and the record is
+  truncated there, so SoH(tau=1)=0 exactly. The stretched-exponential parameters
+  (alpha_b, b) are refitted for each threshold, because changing C_eol changes both
+  the vertical scale and the time scale of the normalised curve.
+  
+  Bearings (PRONOSTIA). The rig stops when the raw vibration amplitude exceeds 20 g,
+  so the physical threshold is an amplitude limit. Because the RMS value reached at
+  that instant is unit-dependent (1.79-7.80 g RMS here), we state explicitly which
+  convention is used: the health indicator is normalised by the final value of the
+  monotone Savitzky-Golay (window 21, order 3) RMS envelope of that same record, so
+  the threshold is implicit and per-unit and HI(tau=1)=0 holds by construction.
+  
+  Threshold sensitivity (new appendix). We repeated the battery study for
+  eol_frac in {0.70,0.75,0.80,0.85} under both anchoring conventions (4 cells x 4
+  thresholds x {linear, Fisher, physics} x LSTM x 3 seeds, 270 runs) and the bearing
+  study for five health-indicator constructions. Four facts must be reported.
+  
+  (i) Feasibility. At eol_frac = 0.70 cells B0007 and B0018 never reach the threshold
+  within the available record (minimum SoH 0.135 and 0.076), so the threshold-anchored
+  convention is undefined and the record-anchored convention violates g(1)=0. A
+  threshold is only admissible for a unit if the record actually crosses it.
+  
+  (ii) The record-anchored convention manufactures the label-space gain. At
+  eol_frac = 0.80 the end-of-life crossing occurs at cycle 100/60/123/74 of
+  B0005/B0006/B0007/B0018, so 27-64% of each record lies beyond end of life and the
+  clipped SoH is identically zero there. The 30% test window is then fully saturated in
+  11 of the 16 (cell, threshold) combinations, and on those a model that outputs zero
+  everywhere attains RMSE = 0.000 against the measured signal. Consistently, the
+  reported advantage of the Fisher-optimal label grows monotonically with the
+  threshold (B0005: +21.6% at 0.70, +54.6% at 0.75, +75.2% at 0.80, +82.1% at 0.85) and
+  across all 30 configurations it correlates with the saturated fraction of the test
+  window at r = +0.81 (p = 7e-08). In the label-invariant tau metric the same
+  correlation reverses sign (r = -0.77, p = 7e-07) and the mean effect is -55.3%
+  (1 of 16 configurations positive).
+  
+  (iii) Under the self-consistent threshold-anchored convention the saturation
+  disappears (at most 20% of any test window), the refitted exponent is b = 0.90-2.32
+  with alpha_b driven to its lower bound in 6 of 14 fits (the stretched exponential
+  degenerating to the power law 1 - tau^b), CVI falls from 0.33-1.86 to 0.01-0.82 and the
+  RMS separation between the Fisher and linear labels falls from 0.048-0.399 to
+  0.002-0.165. The measured effect is then -15.1% in label space and -6.6% in tau space
+  (5 of 14 configurations positive). The battery gains must therefore be presented as
+  conditional on the record-anchored convention.
+  
+  (iv) Bearings. Because the PRONOSTIA health indicator carries no explicit threshold,
+  the fitted Paris exponent is not identifiable from the data: over five defensible
+  constructions of the same six records the per-bearing beta spans -0.02 to 111.0, and
+  the clamp to [1.5, 6.0] is active in 28 of 30 cases, so the values 6.00/1.50/5.32 used
+  in the paper are set by the clamp rather than by the fit. Two of the five
+  constructions (unsmoothed envelope; explicit 3x-baseline alarm with truncation) put
+  every operating condition at beta = 1.50, which removes the condition-dependent CVI
+  ordering the paper uses to explain when the Fisher label helps. On Bearing1_1 the
+  label-space gain is stable across the two implicit-threshold constructions (+75.3%,
+  +75.7%) but drops to +20.7% under the explicit alarm threshold, and in tau space it
+  falls from +44.7% and +35.8% to -6.5%.
+
+  summary -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\e7_summary.json

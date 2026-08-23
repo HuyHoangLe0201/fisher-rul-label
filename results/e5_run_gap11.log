@@ -1,0 +1,14 @@
+==============================================================================
+E5  bearings shard 0: ['Bearing1_1']
+==============================================================================
+  Bearing1_1  beta=6.000  n=2803
+    Bearing1_1   B_anchor_lam10     seed=42    rmse_label=0.1527  rmse_tau=0.6369  rmse_tau_blend=0.1300  (68s)
+    Bearing1_1   B_anchor_lam10     seed=7     rmse_label=0.1456  rmse_tau=0.6535  rmse_tau_blend=0.1426  (63s)
+    Bearing1_1   B_anchor_lam10     seed=13    rmse_label=0.1421  rmse_tau=0.6628  rmse_tau_blend=0.1511  (75s)
+    Bearing1_1   D_anchor_lam1      seed=42    rmse_label=0.1396  rmse_tau=0.0999  rmse_tau_blend=0.0999  (65s)
+    Bearing1_1   D_anchor_lam1      seed=7     rmse_label=0.1122  rmse_tau=0.2247  rmse_tau_blend=0.2247  (66s)
+    Bearing1_1   D_anchor_lam1      seed=13    rmse_label=0.1612  rmse_tau=0.0834  rmse_tau_blend=0.0834  (60s)
+    Bearing1_1   B_anchor_lam0.1    seed=42    rmse_label=0.5572  rmse_tau=0.2098  rmse_tau_blend=0.1614  (44s)
+    Bearing1_1   B_anchor_lam0.1    seed=7     rmse_label=0.5569  rmse_tau=0.2093  rmse_tau_blend=0.1607  (46s)
+    Bearing1_1   B_anchor_lam0.1    seed=13    rmse_label=0.5649  rmse_tau=0.2016  rmse_tau_blend=0.1535  (42s)
+  wrote D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\e5_runs_bearings_gap11.csv  (9 runs, 529s)

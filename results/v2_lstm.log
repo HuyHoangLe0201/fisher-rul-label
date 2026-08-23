@@ -1,0 +1,64 @@
+==============================================================================
+V2 LOBO  archs=['lstm'] labels=['linear', 'fisher'] seeds=[42, 7, 13] epochs=40
+==============================================================================
+units: ['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+
+--- test=Bearing1_1 (cond 1, beta_prior=6.00, ratio=5.67) n_test=2783 n_cyc=2803 noskill=0.2867
+    lstm  linear    s42    rmse_label=0.4137 rmse_tau=0.2112 rul_cyc=  591.9 skill=+0.264 BEATS (59.5s)
+    lstm  linear    s7     rmse_label=0.4117 rmse_tau=0.2256 rul_cyc=  632.4 skill=+0.213 BEATS (74.6s)
+    lstm  linear    s13    rmse_label=0.4127 rmse_tau=0.2210 rul_cyc=  619.5 skill=+0.229 BEATS (76.5s)
+    lstm  fisher    s42    rmse_label=0.1139 rmse_tau=0.3339 rul_cyc=  936.0 skill=-0.165       (68.9s)
+    lstm  fisher    s7     rmse_label=0.1184 rmse_tau=0.3292 rul_cyc=  922.6 skill=-0.148       (65.8s)
+    lstm  fisher    s13    rmse_label=0.1214 rmse_tau=0.3261 rul_cyc=  914.1 skill=-0.137       (66.0s)
+--- test=Bearing1_2 (cond 1, beta_prior=6.00, ratio=5.67) n_test=851 n_cyc=871 noskill=0.2824
+    lstm  linear    s42    rmse_label=0.5614 rmse_tau=0.2602 rul_cyc=  226.6 skill=+0.079 BEATS (101.0s)
+    lstm  linear    s7     rmse_label=0.5603 rmse_tau=0.2603 rul_cyc=  226.8 skill=+0.078 BEATS (89.2s)
+    lstm  linear    s13    rmse_label=0.5612 rmse_tau=0.2611 rul_cyc=  227.4 skill=+0.075 BEATS (115.1s)
+    lstm  fisher    s42    rmse_label=0.0990 rmse_tau=0.3420 rul_cyc=  297.9 skill=-0.211       (90.8s)
+    lstm  fisher    s7     rmse_label=0.1067 rmse_tau=0.3444 rul_cyc=  300.0 skill=-0.220       (93.4s)
+    lstm  fisher    s13    rmse_label=0.1083 rmse_tau=0.3450 rul_cyc=  300.5 skill=-0.222       (76.2s)
+--- test=Bearing2_1 (cond 2, beta_prior=1.50, ratio=6.24) n_test=891 n_cyc=911 noskill=0.2826
+    lstm  linear    s42    rmse_label=0.5192 rmse_tau=0.2759 rul_cyc=  251.4 skill=+0.024 BEATS (86.0s)
+    lstm  linear    s7     rmse_label=0.5204 rmse_tau=0.2755 rul_cyc=  251.0 skill=+0.025 BEATS (84.8s)
+    lstm  linear    s13    rmse_label=0.5383 rmse_tau=0.2845 rul_cyc=  259.2 skill=-0.007       (70.3s)
+    lstm  fisher    s42    rmse_label=0.3722 rmse_tau=0.2138 rul_cyc=  194.8 skill=+0.243 BEATS (108.3s)
+    lstm  fisher    s7     rmse_label=0.2861 rmse_tau=0.1909 rul_cyc=  173.9 skill=+0.325 BEATS (70.8s)
+    lstm  fisher    s13    rmse_label=0.3187 rmse_tau=0.2055 rul_cyc=  187.2 skill=+0.273 BEATS (76.9s)
+--- test=Bearing2_2 (cond 2, beta_prior=1.50, ratio=5.67) n_test=777 n_cyc=797 noskill=0.2818
+    lstm  linear    s42    rmse_label=0.3506 rmse_tau=0.2425 rul_cyc=  193.3 skill=+0.139 BEATS (81.9s)
+    lstm  linear    s7     rmse_label=0.4528 rmse_tau=0.3250 rul_cyc=  259.0 skill=-0.153       (73.0s)
+    lstm  linear    s13    rmse_label=0.4467 rmse_tau=0.3199 rul_cyc=  254.9 skill=-0.135       (71.0s)
+    lstm  fisher    s42    rmse_label=0.3429 rmse_tau=0.2650 rul_cyc=  211.2 skill=+0.059 BEATS (77.0s)
+    lstm  fisher    s7     rmse_label=0.3646 rmse_tau=0.2790 rul_cyc=  222.4 skill=+0.010 BEATS (77.6s)
+    lstm  fisher    s13    rmse_label=0.3526 rmse_tau=0.2716 rul_cyc=  216.5 skill=+0.036 BEATS (75.9s)
+--- test=Bearing3_1 (cond 3, beta_prior=6.00, ratio=6.24) n_test=495 n_cyc=515 noskill=0.2780
+    lstm  linear    s42    rmse_label=0.2747 rmse_tau=0.3354 rul_cyc=  172.7 skill=-0.206       (78.9s)
+    lstm  linear    s7     rmse_label=0.2990 rmse_tau=0.3208 rul_cyc=  165.2 skill=-0.154       (76.6s)
+    lstm  linear    s13    rmse_label=0.3021 rmse_tau=0.3195 rul_cyc=  164.5 skill=-0.149       (82.7s)
+    lstm  fisher    s42    rmse_label=0.0683 rmse_tau=0.3017 rul_cyc=  155.4 skill=-0.085       (86.2s)
+    lstm  fisher    s7     rmse_label=0.0683 rmse_tau=0.3008 rul_cyc=  154.9 skill=-0.082       (94.0s)
+    lstm  fisher    s13    rmse_label=0.0680 rmse_tau=0.3002 rul_cyc=  154.6 skill=-0.080       (88.1s)
+--- test=Bearing3_2 (cond 3, beta_prior=1.50, ratio=6.24) n_test=1617 n_cyc=1637 noskill=0.2853
+    lstm  linear    s42    rmse_label=0.2555 rmse_tau=0.3498 rul_cyc=  572.6 skill=-0.226       (78.3s)
+    lstm  linear    s7     rmse_label=0.2588 rmse_tau=0.3489 rul_cyc=  571.2 skill=-0.223       (70.1s)
+    lstm  linear    s13    rmse_label=0.2547 rmse_tau=0.3518 rul_cyc=  576.0 skill=-0.233       (67.1s)
+    lstm  fisher    s42    rmse_label=0.0680 rmse_tau=0.4210 rul_cyc=  689.2 skill=-0.476       (69.4s)
+    lstm  fisher    s7     rmse_label=0.0650 rmse_tau=0.4240 rul_cyc=  694.1 skill=-0.486       (73.1s)
+    lstm  fisher    s13    rmse_label=0.0667 rmse_tau=0.4224 rul_cyc=  691.4 skill=-0.480       (64.3s)
+
+total 2861s, 36 new runs -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v2_runs.csv
+==============================================================================
+V2 summary (mean over seeds)
+==============================================================================
+
+[lstm]
+  unit          lin_lab  fis_lab  imp_lab  lin_tau  fis_tau  imp_tau  noskill
+  Bearing1_1     0.4127   0.1179    +71.4   0.2193   0.3297    -50.4   0.2867
+  Bearing1_2     0.5609   0.1047    +81.3   0.2605   0.3438    -32.0   0.2824
+  Bearing2_1     0.5260   0.3257    +38.1   0.2787   0.2034    +27.0   0.2826
+  Bearing2_2     0.4167   0.3534    +15.2   0.2958   0.2719     +8.1   0.2818
+  Bearing3_1     0.2919   0.0682    +76.6   0.3252   0.3009     +7.5   0.2780
+  Bearing3_2     0.2563   0.0666    +74.0   0.3502   0.4225    -20.6   0.2853
+  MEAN                              +59.5                      -10.1
+  fisher wins: label 6/6   tau 3/6
+  frac beating no-skill: fisher=33%, linear=50%

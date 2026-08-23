@@ -1,0 +1,107 @@
+==============================================================================
+E3.A1  label geometry vs measured error  (protocol B)
+==============================================================================
+  physics             c label               ||g-lin||2       K  own_err pred_rmse_tau obs_rmse_tau
+  exp(alpha=3.0)      0 fisher                  0.2415    2.74   0.0124        0.0338       0.0400
+  exp(alpha=3.0)      0 fisher_assume_c64       0.3685   10.27   0.0107        0.1103       0.0948
+  exp(alpha=3.0)      0 fisher_wrongnoise       0.2415    2.74   0.0124        0.0338       0.0400
+  exp(alpha=3.0)      0 linear                  0.0000    1.00   0.0112        0.0112       0.0112
+  exp(alpha=3.0)      0 physics                 0.2415    2.74   0.0124        0.0338       0.0400
+  exp(alpha=3.0)      1 fisher                  0.2600    3.40   0.0117        0.0399       0.0451
+  exp(alpha=3.0)      1 fisher_wrongnoise       0.2415    2.74   0.0123        0.0338       0.0400
+  exp(alpha=3.0)      1 linear                  0.0000    1.00   0.0113        0.0113       0.0113
+  exp(alpha=3.0)      1 physics                 0.2415    2.74   0.0123        0.0338       0.0400
+  exp(alpha=3.0)      4 fisher                  0.2879    4.65   0.0115        0.0536       0.0564
+  exp(alpha=3.0)      4 fisher_wrongnoise       0.2415    2.74   0.0124        0.0338       0.0400
+  exp(alpha=3.0)      4 linear                  0.0000    1.00   0.0116        0.0116       0.0116
+  exp(alpha=3.0)      4 physics                 0.2415    2.74   0.0124        0.0338       0.0400
+  exp(alpha=3.0)     16 fisher                  0.3274    6.96   0.0114        0.0796       0.0754
+  exp(alpha=3.0)     16 fisher_wrongnoise       0.2415    2.74   0.0126        0.0343       0.0404
+  exp(alpha=3.0)     16 linear                  0.0000    1.00   0.0125        0.0125       0.0125
+  exp(alpha=3.0)     16 physics                 0.2415    2.74   0.0126        0.0343       0.0404
+  exp(alpha=3.0)     64 fisher                  0.3685   10.27   0.0111        0.1139       0.0946
+  exp(alpha=3.0)     64 fisher_wrongnoise       0.2415    2.74   0.0131        0.0358       0.0411
+  exp(alpha=3.0)     64 linear                  0.0000    1.00   0.0137        0.0137       0.0137
+  exp(alpha=3.0)     64 physics                 0.2415    2.74   0.0131        0.0358       0.0411
+  power(beta=3.0)     0 fisher                  0.2760    6.48   0.0125        0.0811       0.0492
+  power(beta=3.0)     0 fisher_assume_c64       0.1947    1.93   0.0131        0.0253       0.0267
+  power(beta=3.0)     0 fisher_wrongnoise       0.2760    6.48   0.0125        0.0811       0.0492
+  power(beta=3.0)     0 linear                  0.0000    1.00   0.0116        0.0116       0.0116
+  power(beta=3.0)     0 physics                 0.2760    6.48   0.0125        0.0811       0.0491
+  power(beta=3.0)     1 fisher                  0.2571    5.25   0.0130        0.0681       0.0445
+  power(beta=3.0)     1 fisher_wrongnoise       0.2760    6.48   0.0127        0.0826       0.0492
+  power(beta=3.0)     1 linear                  0.0000    1.00   0.0116        0.0116       0.0116
+  power(beta=3.0)     1 physics                 0.2760    6.48   0.0127        0.0826       0.0492
+  power(beta=3.0)     4 fisher                  0.2341    3.87   0.0134        0.0520       0.0372
+  power(beta=3.0)     4 fisher_wrongnoise       0.2760    6.48   0.0133        0.0863       0.0494
+  power(beta=3.0)     4 linear                  0.0000    1.00   0.0118        0.0118       0.0118
+  power(beta=3.0)     4 physics                 0.2760    6.48   0.0133        0.0863       0.0494
+  power(beta=3.0)    16 fisher                  0.2103    2.61   0.0150        0.0392       0.0319
+  power(beta=3.0)    16 fisher_wrongnoise       0.2760    6.48   0.0154        0.0995       0.0497
+  power(beta=3.0)    16 linear                  0.0000    1.00   0.0123        0.0123       0.0123
+  power(beta=3.0)    16 physics                 0.2760    6.48   0.0154        0.0996       0.0498
+  power(beta=3.0)    64 fisher                  0.1947    1.93   0.0182        0.0350       0.0282
+  power(beta=3.0)    64 fisher_wrongnoise       0.2760    6.48   0.0210        0.1362       0.0511
+  power(beta=3.0)    64 linear                  0.0000    1.00   0.0138        0.0138       0.0138
+  power(beta=3.0)    64 physics                 0.2760    6.48   0.0210        0.1363       0.0511
+==============================================================================
+E3.A2  H1 vs H2 — does the ranking follow the noise or the geometry?
+==============================================================================
+  [A] rmse_tau vs ||g - linear||_2         Spearman rho=+0.251 (p=0.51)   Pearson r=+0.699 (p=0.036)   n=9
+  [A] rmse_tau vs eps*K (H2 prediction)    Spearman rho=+0.996 (p=1.5e-08)   Pearson r=+0.999 (p=1.9e-11)   n=9
+  [A] rmse_tau vs amplification K          Spearman rho=-0.251 (p=0.51)   Pearson r=-0.769 (p=0.015)   n=9
+  [B] rmse_tau vs ||g - linear||_2         Spearman rho=+0.963 (p=2.2e-24)   Pearson r=+0.909 (p=9.1e-17)   n=42
+  [B] rmse_tau vs eps*K (H2 prediction)    Spearman rho=+0.936 (p=1.1e-19)   Pearson r=+0.799 (p=2.3e-10)   n=42
+  [B] rmse_tau vs amplification K          Spearman rho=+0.934 (p=1.7e-19)   Pearson r=+0.914 (p=3e-17)   n=42
+==============================================================================
+E3.A3  the falsification test
+==============================================================================
+  H1 requires: a g* built for the WRONG noise must LOSE.
+
+  exp(alpha=3.0)
+    DATA c=0  (constant noise; correct label is y* itself)
+       correct  g*(c=0) = y*         rmse_tau = 0.0400
+       WRONG    g*(assume c=64)      rmse_tau = 0.0948   -> -137.0% vs correct
+    DATA c=64 (growing noise; correct label is g*(c=64))
+       WRONG    g*(assume c=0) = y*  rmse_tau = 0.0411
+       correct  g*(c=64)             rmse_tau = 0.0946   -> -130.2% vs wrong
+    ==> H1 FALSIFIED (the same label wins on both noise structures)
+    ||g*-linear||_2 :  c=0 0.2415 -> c=64 0.3685   (linear label itself: 0.0000)
+    linear label rmse_tau = 0.0112 (c=0), 0.0137 (c=64)
+
+  power(beta=3.0)
+    DATA c=0  (constant noise; correct label is y* itself)
+       correct  g*(c=0) = y*         rmse_tau = 0.0491
+       WRONG    g*(assume c=64)      rmse_tau = 0.0267   -> +45.7% vs correct
+    DATA c=64 (growing noise; correct label is g*(c=64))
+       WRONG    g*(assume c=0) = y*  rmse_tau = 0.0511
+       correct  g*(c=64)             rmse_tau = 0.0282   -> +44.8% vs wrong
+    ==> H1 FALSIFIED (the same label wins on both noise structures)
+    ||g*-linear||_2 :  c=0 0.2760 -> c=64 0.1947   (linear label itself: 0.0000)
+    linear label rmse_tau = 0.0116 (c=0), 0.0138 (c=64)
+
+==============================================================================
+E3.A4  Corollary 1 verified inside the training pipeline
+==============================================================================
+  g* built with CONSTANT sigma^2 is numerically the physics label.
+  max |rmse_tau(physics) - rmse_tau(fisher_wrongnoise)| over 36 matched runs = 2.90e-04  (mean 2.37e-05)
+==============================================================================
+E3.A5  is the network limited by observation noise at all?
+==============================================================================
+  [B] linear label: observation noise sd vs label-space error
+     c=   0  sd(obs-y*)=0.0205   label-space RMSE=0.0114   rmse_tau=0.0114
+     c=   1  sd(obs-y*)=0.0240   label-space RMSE=0.0115   rmse_tau=0.0115
+     c=   4  sd(obs-y*)=0.0322   label-space RMSE=0.0117   rmse_tau=0.0117
+     c=  16  sd(obs-y*)=0.0537   label-space RMSE=0.0124   rmse_tau=0.0124
+     c=  64  sd(obs-y*)=0.1014   label-space RMSE=0.0138   rmse_tau=0.0138
+     -> if label-space error barely grows with the observation noise,
+        tau is being read off the input feature and Theorem 1's premise fails.
+  [A] linear label: observation noise sd vs label-space error
+     c=   0  sd(obs-y*)=0.0203   label-space RMSE=0.1405   rmse_tau=0.1405
+     c=  64  sd(obs-y*)=0.1421   label-space RMSE=0.1406   rmse_tau=0.1406
+     -> if label-space error barely grows with the observation noise,
+        tau is being read off the input feature and Theorem 1's premise fails.
+
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e3_conditioning.pdf
+
+Done.

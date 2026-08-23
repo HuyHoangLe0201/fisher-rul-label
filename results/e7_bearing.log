@@ -1,0 +1,81 @@
+==============================================================================
+E7.3a  bearing HI constructions -- beta / CVI sensitivity (all 6 bearings)
+==============================================================================
+  sanity: |A_env_sg21 - fl.monotone_hi|_max = 0.00e+00 (must be 0)
+
+  bearing     variant                n  thr(g RMS)  beta_raw beta_cond  clamped?    CVI   Delta
+  Bearing1_1  A_env_sg21          2803       7.803     9.877      6.00       YES   2.18  0.1603
+  Bearing1_1  B_nonmono_sg21      2803       7.803    11.597      6.00       YES   2.18  0.1603
+  Bearing1_1  C_env_sg101         2803       7.160    10.888      6.00       YES   2.18  0.1603
+  Bearing1_1  D_env_raw           2803       8.297     0.314      1.50       YES   0.58  0.0119
+  Bearing1_1  E_alarm3x_trunc     2745       1.798     1.803      1.50       YES   0.58  0.0119
+  Bearing1_2  A_env_sg21           871       4.612    25.524      6.00       YES   2.18  0.1603
+  Bearing1_2  B_nonmono_sg21       871       4.612    25.662      6.00       YES   2.18  0.1603
+  Bearing1_2  C_env_sg101          871       3.639    39.083      6.00       YES   2.18  0.1603
+  Bearing1_2  D_env_raw            871       4.641     0.184      1.50       YES   0.58  0.0119
+  Bearing1_2  E_alarm3x_trunc      834       1.897     0.102      1.50       YES   0.58  0.0119
+  Bearing2_1  A_env_sg21           911       3.256     0.282      1.50       YES   0.58  0.0119
+  Bearing2_1  B_nonmono_sg21       911       3.232     0.297      1.50       YES   0.58  0.0119
+  Bearing2_1  C_env_sg101          911       3.385     0.309      1.50       YES   0.58  0.0119
+  Bearing2_1  D_env_raw            911       3.764     0.301      1.50       YES   0.58  0.0119
+  Bearing2_1  E_alarm3x_trunc      895       1.730     0.261      1.50       YES   0.58  0.0119
+  Bearing2_2  A_env_sg21           797       3.035     0.668      1.50       YES   0.58  0.0119
+  Bearing2_2  B_nonmono_sg21       797       3.035    -0.024      1.50       YES   0.58  0.0119
+  Bearing2_2  C_env_sg101          797       2.814     0.678      1.50       YES   0.58  0.0119
+  Bearing2_2  D_env_raw            797       3.335     0.652      1.50       YES   0.58  0.0119
+  Bearing2_2  E_alarm3x_trunc      403       1.447     1.532      1.50       YES   0.58  0.0119
+  Bearing3_1  A_env_sg21           515       1.794     0.004      5.32        no   2.02  0.1461
+  Bearing3_1  B_nonmono_sg21       515       1.715     0.429      6.00       YES   2.18  0.1603
+  Bearing3_1  C_env_sg101          515       2.156    37.150      6.00       YES   2.18  0.1603
+  Bearing3_1  D_env_raw            515       2.974     0.000      1.50       YES   0.58  0.0119
+  Bearing3_1  E_alarm3x_trunc      498       1.651    -0.000      1.50       YES   0.58  0.0119
+  Bearing3_2  A_env_sg21          1637       3.017    10.640      5.32        no   2.02  0.1461
+  Bearing3_2  B_nonmono_sg21      1637       3.017    28.889      6.00       YES   2.18  0.1603
+  Bearing3_2  C_env_sg101         1637       3.146   111.037      6.00       YES   2.18  0.1603
+  Bearing3_2  D_env_raw           1637       3.304     0.236      1.50       YES   0.58  0.0119
+  Bearing3_2  E_alarm3x_trunc     1622       1.522     0.537      1.50       YES   0.58  0.0119
+
+  per-condition clamped beta by variant:
+    A_env_sg21         c1: beta=6.00 (raw med 17.70) CVI=2.18  c2: beta=1.50 (raw med 0.48) CVI=0.58  c3: beta=5.32 (raw med 5.32) CVI=2.02
+    B_nonmono_sg21     c1: beta=6.00 (raw med 18.63) CVI=2.18  c2: beta=1.50 (raw med 0.14) CVI=0.58  c3: beta=6.00 (raw med 14.66) CVI=2.18
+    C_env_sg101        c1: beta=6.00 (raw med 24.99) CVI=2.18  c2: beta=1.50 (raw med 0.49) CVI=0.58  c3: beta=6.00 (raw med 74.09) CVI=2.18
+    D_env_raw          c1: beta=1.50 (raw med 0.25) CVI=0.58  c2: beta=1.50 (raw med 0.48) CVI=0.58  c3: beta=1.50 (raw med 0.12) CVI=0.58
+    E_alarm3x_trunc    c1: beta=1.50 (raw med 0.95) CVI=0.58  c2: beta=1.50 (raw med 0.90) CVI=0.58  c3: beta=1.50 (raw med 0.27) CVI=0.58
+
+  raw per-bearing beta spread by variant:
+    A_env_sg21         min=  0.0036  med=  5.2725  max= 25.5242
+    B_nonmono_sg21     min= -0.0236  med=  6.0130  max= 28.8889
+    C_env_sg101        min=  0.3092  med= 24.0190  max=111.0366
+    D_env_raw          min=  0.0000  med=  0.2688  max=  0.6521
+    E_alarm3x_trunc    min= -0.0000  med=  0.3994  max=  1.8032
+==============================================================================
+E7.3b  bearing training (lstm, epochs=60, seeds=[42, 7, 13], labels=['linear', 'fisher'])
+  bearings=['Bearing1_1', 'Bearing2_2', 'Bearing3_1']  variants=['A_env_sg21', 'B_nonmono_sg21', 'E_alarm3x_trunc']
+==============================================================================
+  done Bearing1_1 A_env_sg21         beta=6.00 n= 2803 n_test=  835 [284s]
+  done Bearing1_1 B_nonmono_sg21     beta=6.00 n= 2803 n_test=  835 [585s]
+  done Bearing1_1 E_alarm3x_trunc    beta=1.50 n= 2745 n_test=  818 [815s]
+  done Bearing2_2 A_env_sg21         beta=1.50 n=  797 n_test=  234 [867s]
+  done Bearing2_2 B_nonmono_sg21     beta=1.50 n=  797 n_test=  234 [922s]
+  done Bearing2_2 E_alarm3x_trunc    beta=1.50 n=  403 n_test=  115 [950s]
+  done Bearing3_1 A_env_sg21         beta=5.32 n=  515 n_test=  149 [988s]
+  done Bearing3_1 B_nonmono_sg21     beta=6.00 n=  515 n_test=  149 [1023s]
+  done Bearing3_1 E_alarm3x_trunc    beta=1.50 n=  498 n_test=  144 [1059s]
+==============================================================================
+E7.3c  fisher vs linear per HI construction (bearing)
+==============================================================================
+  bearing     variant             beta   CVI  rmseL_lin rmseL_fis   impL%  rmseT_lin rmseT_fis   impT%
+  Bearing1_1  A_env_sg21          6.00  2.18     0.6104    0.1509   +75.3     0.1606    0.0888   +44.7
+  Bearing1_1  B_nonmono_sg21      6.00  2.18     0.6201    0.1510   +75.7     0.1614    0.1037   +35.8
+  Bearing1_1  E_alarm3x_trunc     1.50  0.58     0.2930    0.2324   +20.7     0.1599    0.1702    -6.5
+  Bearing2_2  A_env_sg21          1.50  0.58     0.1749    0.0784   +55.2     0.1653    0.1739    -5.2
+  Bearing2_2  B_nonmono_sg21      1.50  0.58     0.4287    0.3102   +27.6     0.1555    0.1707    -9.8
+  Bearing2_2  E_alarm3x_trunc     1.50  0.58     0.1662    0.3048   -83.4     0.1939    0.2143   -10.5
+  Bearing3_1  A_env_sg21          5.32  2.02     0.5873    0.3605   +38.6     0.1657    0.3509  -111.8
+  Bearing3_1  B_nonmono_sg21      6.00  2.18     0.6477    0.3613   +44.2     0.1665    0.3358  -101.7
+  Bearing3_1  E_alarm3x_trunc     1.50  0.58     0.6111    0.4648   +23.9     0.1646    0.1980   -20.3
+  variant A_env_sg21         mean imp: label +56.4%  tau -24.1%  (1/3 positive in tau)
+  variant B_nonmono_sg21     mean imp: label +49.2%  tau -25.2%  (1/3 positive in tau)
+  variant E_alarm3x_trunc    mean imp: label -12.9%  tau -12.4%  (0/3 positive in tau)
+
+  total bearing wall time 1059s

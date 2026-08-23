@@ -1,0 +1,466 @@
+{
+  "config": {
+    "archs": [
+      "cnn",
+      "lstm",
+      "tcn",
+      "attn"
+    ],
+    "seeds": [
+      42,
+      7,
+      13
+    ],
+    "labels": [
+      "linear",
+      "fisher"
+    ],
+    "bearing_epochs": 60,
+    "battery_epochs": 80,
+    "core_bearings": [
+      "Bearing3_1",
+      "Bearing2_2"
+    ],
+    "extra_bearings": [
+      "Bearing1_2",
+      "Bearing2_1",
+      "Bearing3_2",
+      "Bearing1_1"
+    ],
+    "cond_beta": {
+      "1": 6.0,
+      "2": 1.5,
+      "3": 5.3215881898100825
+    },
+    "dispatch_deadline_min": 12.0,
+    "wall_minutes": 12.148949865500132,
+    "n_runs": 127,
+    "n_planned": 296,
+    "bearing_units_run": [
+      "Bearing2_2",
+      "Bearing3_1"
+    ],
+    "dropped_labels": [
+      "pwlinear",
+      "physics"
+    ]
+  },
+  "battery_params": [
+    {
+      "cell": "B0005",
+      "n": 168,
+      "ab_sub": 3.0,
+      "b_sub": 0.7,
+      "r2_sub": 0.5138378758801585,
+      "cvi_sub": 5.694615300889935,
+      "ab_fit": 12.300529835964195,
+      "b_fit": 2.857313833400314,
+      "r2_fit": 0.9853310114540524,
+      "cvi_fit": 1.2962926352466053
+    },
+    {
+      "cell": "B0006",
+      "n": 168,
+      "ab_sub": 2.5,
+      "b_sub": 0.72,
+      "r2_sub": 0.8440130811164905,
+      "cvi_sub": 4.64931531057353,
+      "ab_fit": 12.723852949506753,
+      "b_fit": 1.7025128457906438,
+      "r2_fit": 0.9551582815147638,
+      "cvi_fit": 1.5698945464597442
+    },
+    {
+      "cell": "B0007",
+      "n": 168,
+      "ab_sub": 2.8,
+      "b_sub": 0.68,
+      "r2_sub": 0.4488939551350586,
+      "cvi_sub": 6.146220378868951,
+      "ab_fit": 7.127911491118475,
+      "b_fit": 2.4523618787691395,
+      "r2_fit": 0.9906664876931465,
+      "cvi_fit": 1.0891838303085057
+    },
+    {
+      "cell": "B0018",
+      "n": 132,
+      "ab_sub": 3.5,
+      "b_sub": 0.65,
+      "r2_sub": 0.5827587673748125,
+      "cvi_sub": 7.816537403651624,
+      "ab_fit": 4.769386224774383,
+      "b_fit": 1.447161129745302,
+      "r2_fit": 0.9419226880557615,
+      "cvi_fit": 1.0918032995963032
+    }
+  ],
+  "arch_table": [
+    {
+      "domain": "bearing",
+      "paramset": "oracle_beta",
+      "arch": "lstm",
+      "n_units": 2,
+      "rmse_label_linear": 0.38110245030137957,
+      "rmse_label_fisher": 0.21943086276896623,
+      "imp_rmse_label_pct": 42.42208031046183,
+      "rmse_tau_linear": 0.16553082820706638,
+      "rmse_tau_fisher": 0.2624023556068537,
+      "imp_rmse_tau_pct": -58.52174392435423,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 46.90157419137839,
+      "median_per_unit_imp_label": 46.90157419137839,
+      "mean_per_unit_imp_tau": -58.46167388558543,
+      "median_per_unit_imp_tau": -58.46167388558543
+    },
+    {
+      "domain": "bearing",
+      "paramset": "oracle_beta",
+      "arch": "cnn",
+      "n_units": 2,
+      "rmse_label_linear": 0.3904975513994233,
+      "rmse_label_fisher": 0.1807928148952235,
+      "imp_rmse_label_pct": 53.701933789890724,
+      "rmse_tau_linear": 0.16292524925042323,
+      "rmse_tau_fisher": 0.18852472911579765,
+      "imp_rmse_tau_pct": -15.712407980343043,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 55.37988985332116,
+      "median_per_unit_imp_label": 55.37988985332116,
+      "mean_per_unit_imp_tau": -15.687676861438874,
+      "median_per_unit_imp_tau": -15.687676861438874
+    },
+    {
+      "domain": "bearing",
+      "paramset": "oracle_beta",
+      "arch": "attn",
+      "n_units": 2,
+      "rmse_label_linear": 0.40608254522299575,
+      "rmse_label_fisher": 0.1871249129155219,
+      "imp_rmse_label_pct": 53.91948875485315,
+      "rmse_tau_linear": 0.13490880680648537,
+      "rmse_tau_fisher": 0.08787773547312681,
+      "imp_rmse_tau_pct": 34.861379658091415,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 2,
+      "mean_per_unit_imp_label": 47.678920252537225,
+      "median_per_unit_imp_label": 47.678920252537225,
+      "mean_per_unit_imp_tau": 36.28090532974871,
+      "median_per_unit_imp_tau": 36.28090532974871
+    },
+    {
+      "domain": "bearing",
+      "paramset": "oracle_beta",
+      "arch": "tcn",
+      "n_units": 2,
+      "rmse_label_linear": 0.3777126370349805,
+      "rmse_label_fisher": 0.17998411568420405,
+      "imp_rmse_label_pct": 52.34892930837817,
+      "rmse_tau_linear": 0.17385028131916114,
+      "rmse_tau_fisher": 0.1640324262272764,
+      "imp_rmse_tau_pct": 5.647304690755295,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 1,
+      "mean_per_unit_imp_label": 53.946787114752404,
+      "median_per_unit_imp_label": 53.946787114752404,
+      "mean_per_unit_imp_tau": 5.134396994592186,
+      "median_per_unit_imp_tau": 5.134396994592186
+    },
+    {
+      "domain": "battery",
+      "paramset": "submitted",
+      "arch": "lstm",
+      "n_units": 2,
+      "rmse_label_linear": 0.35398956746716637,
+      "rmse_label_fisher": 0.12837504804614225,
+      "imp_rmse_label_pct": 63.73479338238216,
+      "rmse_tau_linear": 0.24645695111919066,
+      "rmse_tau_fisher": 0.4589050793746044,
+      "imp_rmse_tau_pct": -86.20090741600073,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 63.838875799312454,
+      "median_per_unit_imp_label": 63.838875799312454,
+      "mean_per_unit_imp_tau": -86.17858736743517,
+      "median_per_unit_imp_tau": -86.17858736743517
+    },
+    {
+      "domain": "battery",
+      "paramset": "submitted",
+      "arch": "cnn",
+      "n_units": 2,
+      "rmse_label_linear": 0.3225499455564247,
+      "rmse_label_fisher": 0.06377162457190902,
+      "imp_rmse_label_pct": 80.22891479249824,
+      "rmse_tau_linear": 0.21882540387822835,
+      "rmse_tau_fisher": 0.2748749395592067,
+      "imp_rmse_tau_pct": -25.61381571214309,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 1,
+      "mean_per_unit_imp_label": 80.02012083619138,
+      "median_per_unit_imp_label": 80.02012083619138,
+      "mean_per_unit_imp_tau": -28.488176756554978,
+      "median_per_unit_imp_tau": -28.488176756554978
+    },
+    {
+      "domain": "battery",
+      "paramset": "submitted",
+      "arch": "attn",
+      "n_units": 2,
+      "rmse_label_linear": 0.3038799421875358,
+      "rmse_label_fisher": 0.04939816011604568,
+      "imp_rmse_label_pct": 83.74418536436417,
+      "rmse_tau_linear": 0.20046615905891207,
+      "rmse_tau_fisher": 0.23133296361007544,
+      "imp_rmse_tau_pct": -15.397513822738725,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 83.85241736367803,
+      "median_per_unit_imp_label": 83.85241736367803,
+      "mean_per_unit_imp_tau": -15.534413565085542,
+      "median_per_unit_imp_tau": -15.534413565085542
+    },
+    {
+      "domain": "battery",
+      "paramset": "submitted",
+      "arch": "tcn",
+      "n_units": 2,
+      "rmse_label_linear": 0.37304236782250544,
+      "rmse_label_fisher": 0.08587659142494683,
+      "imp_rmse_label_pct": 76.9793999735234,
+      "rmse_tau_linear": 0.2691063132197989,
+      "rmse_tau_fisher": 0.3515492087787277,
+      "imp_rmse_tau_pct": -30.635808789549017,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 1,
+      "mean_per_unit_imp_label": 76.86600218635404,
+      "median_per_unit_imp_label": 76.86600218635404,
+      "mean_per_unit_imp_tau": -31.661929417447727,
+      "median_per_unit_imp_tau": -31.661929417447727
+    },
+    {
+      "domain": "battery",
+      "paramset": "fitted",
+      "arch": "lstm",
+      "n_units": 1,
+      "rmse_label_linear": 0.3489980586792621,
+      "rmse_label_fisher": 0.21376311508231502,
+      "imp_rmse_label_pct": 38.74948305109166,
+      "rmse_tau_linear": 0.24421120735819715,
+      "rmse_tau_fisher": 0.4382438193345099,
+      "imp_rmse_tau_pct": -79.45278764005315,
+      "units_fisher_wins_label": 1,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 38.74948305109166,
+      "median_per_unit_imp_label": 38.74948305109166,
+      "mean_per_unit_imp_tau": -79.45278764005315,
+      "median_per_unit_imp_tau": -79.45278764005315
+    },
+    {
+      "domain": "battery",
+      "paramset": "fitted",
+      "arch": "cnn",
+      "n_units": 2,
+      "rmse_label_linear": 0.3225499455564247,
+      "rmse_label_fisher": 0.042621863235540486,
+      "imp_rmse_label_pct": 86.78596483317267,
+      "rmse_tau_linear": 0.21882540387822835,
+      "rmse_tau_fisher": 0.2183309634558221,
+      "imp_rmse_tau_pct": 0.2259520209450396,
+      "units_fisher_wins_label": 2,
+      "units_fisher_wins_tau": 1,
+      "mean_per_unit_imp_label": 86.6348793268025,
+      "median_per_unit_imp_label": 86.6348793268025,
+      "mean_per_unit_imp_tau": 0.642400453501065,
+      "median_per_unit_imp_tau": 0.642400453501065
+    },
+    {
+      "domain": "battery",
+      "paramset": "fitted",
+      "arch": "attn",
+      "n_units": 1,
+      "rmse_label_linear": 0.29295827691764914,
+      "rmse_label_fisher": 0.05545588350791323,
+      "imp_rmse_label_pct": 81.07038173073614,
+      "rmse_tau_linear": 0.19174371672460055,
+      "rmse_tau_fisher": 0.21214282180437846,
+      "imp_rmse_tau_pct": -10.638734571402168,
+      "units_fisher_wins_label": 1,
+      "units_fisher_wins_tau": 0,
+      "mean_per_unit_imp_label": 81.07038173073614,
+      "median_per_unit_imp_label": 81.07038173073614,
+      "mean_per_unit_imp_tau": -10.638734571402168,
+      "median_per_unit_imp_tau": -10.638734571402168
+    },
+    {
+      "domain": "battery",
+      "paramset": "fitted",
+      "arch": "tcn",
+      "n_units": 1,
+      "rmse_label_linear": 0.36443104551440636,
+      "rmse_label_fisher": 0.07942320044858577,
+      "imp_rmse_label_pct": 78.20624740209513,
+      "rmse_tau_linear": 0.2615544224380032,
+      "rmse_tau_fisher": 0.2597826834950245,
+      "imp_rmse_tau_pct": 0.677388256890171,
+      "units_fisher_wins_label": 1,
+      "units_fisher_wins_tau": 1,
+      "mean_per_unit_imp_label": 78.20624740209513,
+      "median_per_unit_imp_label": 78.20624740209513,
+      "mean_per_unit_imp_tau": 0.677388256890171,
+      "median_per_unit_imp_tau": 0.677388256890171
+    }
+  ],
+  "verdict": {
+    "bearing/oracle_beta/lstm": {
+      "pooled_imp_label": 42.42208031046183,
+      "pooled_imp_tau": -58.52174392435423,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 46.90157419137839,
+      "median_unit_imp_tau": -58.46167388558543,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "bearing/oracle_beta/cnn": {
+      "pooled_imp_label": 53.701933789890724,
+      "pooled_imp_tau": -15.712407980343043,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 55.37988985332116,
+      "median_unit_imp_tau": -15.687676861438874,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "bearing/oracle_beta/attn": {
+      "pooled_imp_label": 53.91948875485315,
+      "pooled_imp_tau": 34.861379658091415,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 2,
+      "median_unit_imp_label": 47.678920252537225,
+      "median_unit_imp_tau": 36.28090532974871,
+      "flags": []
+    },
+    "bearing/oracle_beta/tcn": {
+      "pooled_imp_label": 52.34892930837817,
+      "pooled_imp_tau": 5.647304690755295,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 1,
+      "median_unit_imp_label": 53.946787114752404,
+      "median_unit_imp_tau": 5.134396994592186,
+      "flags": [
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/submitted/lstm": {
+      "pooled_imp_label": 63.73479338238216,
+      "pooled_imp_tau": -86.20090741600073,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 63.838875799312454,
+      "median_unit_imp_tau": -86.17858736743517,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/submitted/cnn": {
+      "pooled_imp_label": 80.22891479249824,
+      "pooled_imp_tau": -25.61381571214309,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 1,
+      "median_unit_imp_label": 80.02012083619138,
+      "median_unit_imp_tau": -28.488176756554978,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/submitted/attn": {
+      "pooled_imp_label": 83.74418536436417,
+      "pooled_imp_tau": -15.397513822738725,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 83.85241736367803,
+      "median_unit_imp_tau": -15.534413565085542,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/submitted/tcn": {
+      "pooled_imp_label": 76.9793999735234,
+      "pooled_imp_tau": -30.635808789549017,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 1,
+      "median_unit_imp_label": 76.86600218635404,
+      "median_unit_imp_tau": -31.661929417447727,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/fitted/lstm": {
+      "pooled_imp_label": 38.74948305109166,
+      "pooled_imp_tau": -79.45278764005315,
+      "units": 1,
+      "units_win_label": 1,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 38.74948305109166,
+      "median_unit_imp_tau": -79.45278764005315,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/fitted/cnn": {
+      "pooled_imp_label": 86.78596483317267,
+      "pooled_imp_tau": 0.2259520209450396,
+      "units": 2,
+      "units_win_label": 2,
+      "units_win_tau": 1,
+      "median_unit_imp_label": 86.6348793268025,
+      "median_unit_imp_tau": 0.642400453501065,
+      "flags": [
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/fitted/attn": {
+      "pooled_imp_label": 81.07038173073614,
+      "pooled_imp_tau": -10.638734571402168,
+      "units": 1,
+      "units_win_label": 1,
+      "units_win_tau": 0,
+      "median_unit_imp_label": 81.07038173073614,
+      "median_unit_imp_tau": -10.638734571402168,
+      "flags": [
+        "NO GAIN in rmse_tau",
+        "fisher wins <=half the units in tau space"
+      ]
+    },
+    "battery/fitted/tcn": {
+      "pooled_imp_label": 78.20624740209513,
+      "pooled_imp_tau": 0.677388256890171,
+      "units": 1,
+      "units_win_label": 1,
+      "units_win_tau": 1,
+      "median_unit_imp_label": 78.20624740209513,
+      "median_unit_imp_tau": 0.677388256890171,
+      "flags": []
+    }
+  }
+}

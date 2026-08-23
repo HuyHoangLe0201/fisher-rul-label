@@ -1,0 +1,11 @@
+unit,A,B_anchor_lam0.1,B_anchor_lam1,B_anchor_lam10,B_equiv_lam1,C,C_het,D_anchor_lam1,D_het_anchor_lam1
+B0005,3,3,3,3,3,3,3,3,3
+B0006,3,3,3,3,3,3,3,3,3
+B0007,3,3,3,3,3,3,3,3,3
+B0018,3,3,3,3,3,3,3,3,3
+Bearing1_1,3,3,3,3,0,3,0,3,0
+Bearing1_2,3,3,3,3,3,3,3,3,3
+Bearing2_1,3,3,3,3,3,3,3,3,3
+Bearing2_2,3,3,3,3,0,3,0,3,0
+Bearing3_1,3,3,3,3,3,3,3,3,3
+Bearing3_2,3,3,3,3,0,3,0,3,0

@@ -1,0 +1,19 @@
+Full_Test_Set  Bearing1_3   n= 2375  t=   8.5s
+Full_Test_Set  Bearing1_4   n= 1428  t=  18.1s
+Full_Test_Set  Bearing1_5   n= 2463  t=  64.4s
+Full_Test_Set  Bearing1_6   n= 2448  t= 110.0s
+Full_Test_Set Bearing1_7   n= 2259  t=   7.9s
+Full_Test_Set Bearing2_3   n= 1955  t=  47.4s
+FuFull_Test_Set  Bearing2_4   n=  751  t= 209.2FulFull_Test_Set  Bearing2_5   n= 2311  t= 262.FullFull_Test_Set  Bearing2_6   n=  701  t= 279Full_Full_Test_Set  Bearing2_7   n=  230  t= 28Full_TFull_Test_Set  Bearing3_3   n=  434  t= 293.6s
+Test_set       Bearing1_3   n= 1802  t= 300.3s
+Test_set       Bearing1_4   n= 1139  t= 304.8s
+Test_set       Bearing1_5   n= 2302  t= 312.8s
+Test_set       Bearing1_6   n= 2302  t= 350.6s
+Test_set       Bearing1_7   n= 1502  t= 375.5s
+Test_set       Bearing2_3   n= 1202  t= 395.9s
+Test_set       Bearing2_4   n=  612  t= 405.2s
+Test_set       Bearing2_5   n= 2002  t= 436.6s
+Test_set       Bearing2_6   n=  572  t= 445.5s
+Test_set       Bearing2_7   n=  172  t= 448.3s
+Test_set       Bearing3_3   n=  352  t= 454.4s
+CACHE WARM DONE 454.36355543136597

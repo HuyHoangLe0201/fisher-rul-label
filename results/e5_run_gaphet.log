@@ -1,0 +1,25 @@
+==============================================================================
+E5  bearings shard 0: ['Bearing1_2', 'Bearing2_1', 'Bearing3_1']
+==============================================================================
+  Bearing1_2  beta=6.000  n=871
+  Bearing2_1  beta=1.500  n=911
+  Bearing3_1  beta=5.322  n=515
+    Bearing1_2   C_het              seed=42    rmse_label=0.1797  rmse_tau=0.3613  rmse_tau_blend=0.3613  (17s)
+    Bearing1_2   C_het              seed=7     rmse_label=0.1797  rmse_tau=0.3615  rmse_tau_blend=0.3615  (13s)
+    Bearing1_2   C_het              seed=13    rmse_label=0.1794  rmse_tau=0.3598  rmse_tau_blend=0.3598  (14s)
+    Bearing2_1   C_het              seed=42    rmse_label=0.5076  rmse_tau=0.1497  rmse_tau_blend=0.1497  (14s)
+    Bearing2_1   C_het              seed=7     rmse_label=0.5053  rmse_tau=0.1513  rmse_tau_blend=0.1513  (13s)
+    Bearing2_1   C_het              seed=13    rmse_label=0.5133  rmse_tau=0.1423  rmse_tau_blend=0.1423  (12s)
+    Bearing3_1   C_het              seed=42    rmse_label=0.3526  rmse_tau=0.3716  rmse_tau_blend=0.3716  (8s)
+    Bearing3_1   C_het              seed=7     rmse_label=0.3526  rmse_tau=0.3712  rmse_tau_blend=0.3712  (7s)
+    Bearing3_1   C_het              seed=13    rmse_label=0.3526  rmse_tau=0.3711  rmse_tau_blend=0.3711  (5s)
+    Bearing1_2   D_het_anchor_lam1  seed=42    rmse_label=0.1833  rmse_tau=0.3820  rmse_tau_blend=0.3564  (10s)
+    Bearing1_2   D_het_anchor_lam1  seed=7     rmse_label=0.1834  rmse_tau=0.3824  rmse_tau_blend=0.3568  (10s)
+    Bearing1_2   D_het_anchor_lam1  seed=13    rmse_label=0.1833  rmse_tau=0.3817  rmse_tau_blend=0.3560  (10s)
+    Bearing2_1   D_het_anchor_lam1  seed=42    rmse_label=0.4196  rmse_tau=0.2493  rmse_tau_blend=0.1534  (11s)
+    Bearing2_1   D_het_anchor_lam1  seed=7     rmse_label=0.4163  rmse_tau=0.2540  rmse_tau_blend=0.1575  (11s)
+    Bearing2_1   D_het_anchor_lam1  seed=13    rmse_label=0.4281  rmse_tau=0.2387  rmse_tau_blend=0.1446  (12s)
+    Bearing3_1   D_het_anchor_lam1  seed=42    rmse_label=0.3571  rmse_tau=0.3955  rmse_tau_blend=0.3661  (6s)
+    Bearing3_1   D_het_anchor_lam1  seed=7     rmse_label=0.3571  rmse_tau=0.3953  rmse_tau_blend=0.3659  (6s)
+    Bearing3_1   D_het_anchor_lam1  seed=13    rmse_label=0.3571  rmse_tau=0.3952  rmse_tau_blend=0.3658  (6s)
+  wrote D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\e5_runs_bearings_gaphet.csv  (18 runs, 185s)

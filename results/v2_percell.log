@@ -1,0 +1,74 @@
+==============================================================================
+V2 LOBO  archs=['lstm'] labels=['linear', 'fisher'] seeds=[42, 7, 13] epochs=40
+==============================================================================
+units: ['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+
+resuming: 36 runs already on disk
+
+--- test=Bearing1_1 (cond 1, beta_prior=24.46, ratio=5.67) n_test=2783 n_cyc=2803 noskill=0.2867
+    lstm  linear    s42    rmse_label=0.4137 rmse_tau=0.2112 rul_cyc=  591.9 skill=+0.264 BEATS (66.5s)
+    lstm  linear    s7     rmse_label=0.4117 rmse_tau=0.2256 rul_cyc=  632.4 skill=+0.213 BEATS (57.5s)
+    lstm  linear    s13    rmse_label=0.4127 rmse_tau=0.2210 rul_cyc=  619.5 skill=+0.229 BEATS (59.4s)
+    lstm  fisher    s42    rmse_label=0.0668 rmse_tau=0.4279 rul_cyc= 1199.4 skill=-0.492       (58.3s)
+    lstm  fisher    s7     rmse_label=0.0677 rmse_tau=0.4282 rul_cyc= 1200.2 skill=-0.493       (50.5s)
+    lstm  fisher    s13    rmse_label=0.0676 rmse_tau=0.4281 rul_cyc= 1199.9 skill=-0.493       (49.6s)
+--- test=Bearing1_2 (cond 1, beta_prior=31.30, ratio=5.67) n_test=851 n_cyc=871 noskill=0.2824
+    lstm  linear    s42    rmse_label=0.5614 rmse_tau=0.2602 rul_cyc=  226.6 skill=+0.079 BEATS (80.9s)
+    lstm  linear    s7     rmse_label=0.5603 rmse_tau=0.2603 rul_cyc=  226.8 skill=+0.078 BEATS (79.3s)
+    lstm  linear    s13    rmse_label=0.5612 rmse_tau=0.2611 rul_cyc=  227.4 skill=+0.075 BEATS (82.4s)
+    lstm  fisher    s42    rmse_label=0.0715 rmse_tau=0.4506 rul_cyc=  392.4 skill=-0.596       (82.8s)
+    lstm  fisher    s7     rmse_label=0.0736 rmse_tau=0.4505 rul_cyc=  392.4 skill=-0.595       (77.5s)
+    lstm  fisher    s13    rmse_label=0.0717 rmse_tau=0.4520 rul_cyc=  393.7 skill=-0.601       (83.8s)
+--- test=Bearing2_1 (cond 2, beta_prior=31.63, ratio=6.24) n_test=891 n_cyc=911 noskill=0.2826
+    lstm  linear    s42    rmse_label=0.5192 rmse_tau=0.2759 rul_cyc=  251.4 skill=+0.024 BEATS (81.5s)
+    lstm  linear    s7     rmse_label=0.5204 rmse_tau=0.2755 rul_cyc=  251.0 skill=+0.025 BEATS (94.5s)
+    lstm  linear    s13    rmse_label=0.5383 rmse_tau=0.2845 rul_cyc=  259.2 skill=-0.007       (85.1s)
+    lstm  fisher    s42    rmse_label=0.0436 rmse_tau=0.4862 rul_cyc=  442.9 skill=-0.720       (77.5s)
+    lstm  fisher    s7     rmse_label=0.0436 rmse_tau=0.4867 rul_cyc=  443.3 skill=-0.722       (80.5s)
+    lstm  fisher    s13    rmse_label=0.0489 rmse_tau=0.4861 rul_cyc=  442.8 skill=-0.720       (80.1s)
+--- test=Bearing2_2 (cond 2, beta_prior=1.58, ratio=5.67) n_test=777 n_cyc=797 noskill=0.2818
+    lstm  linear    s42    rmse_label=0.3506 rmse_tau=0.2425 rul_cyc=  193.3 skill=+0.139 BEATS (76.5s)
+    lstm  linear    s7     rmse_label=0.4528 rmse_tau=0.3250 rul_cyc=  259.0 skill=-0.153       (78.2s)
+    lstm  linear    s13    rmse_label=0.4467 rmse_tau=0.3199 rul_cyc=  254.9 skill=-0.135       (79.5s)
+    lstm  fisher    s42    rmse_label=0.2281 rmse_tau=0.2133 rul_cyc=  170.0 skill=+0.243 BEATS (76.6s)
+    lstm  fisher    s7     rmse_label=0.2310 rmse_tau=0.2153 rul_cyc=  171.6 skill=+0.236 BEATS (74.8s)
+    lstm  fisher    s13    rmse_label=0.2257 rmse_tau=0.2100 rul_cyc=  167.4 skill=+0.255 BEATS (87.9s)
+--- test=Bearing3_1 (cond 3, beta_prior=44.32, ratio=6.24) n_test=495 n_cyc=515 noskill=0.2780
+    lstm  linear    s42    rmse_label=0.2747 rmse_tau=0.3354 rul_cyc=  172.7 skill=-0.206       (92.2s)
+    lstm  linear    s7     rmse_label=0.2990 rmse_tau=0.3208 rul_cyc=  165.2 skill=-0.154       (89.0s)
+    lstm  linear    s13    rmse_label=0.3021 rmse_tau=0.3195 rul_cyc=  164.5 skill=-0.149       (85.7s)
+    lstm  fisher    s42    rmse_label=0.0496 rmse_tau=0.4630 rul_cyc=  238.5 skill=-0.666       (87.1s)
+    lstm  fisher    s7     rmse_label=0.0540 rmse_tau=0.4632 rul_cyc=  238.5 skill=-0.666       (91.5s)
+    lstm  fisher    s13    rmse_label=0.0526 rmse_tau=0.4631 rul_cyc=  238.5 skill=-0.666       (85.9s)
+--- test=Bearing3_2 (cond 3, beta_prior=109.83, ratio=6.24) n_test=1617 n_cyc=1637 noskill=0.2853
+    lstm  linear    s42    rmse_label=0.2555 rmse_tau=0.3498 rul_cyc=  572.6 skill=-0.226       (72.0s)
+    lstm  linear    s7     rmse_label=0.2588 rmse_tau=0.3489 rul_cyc=  571.2 skill=-0.223       (71.3s)
+    lstm  linear    s13    rmse_label=0.2547 rmse_tau=0.3518 rul_cyc=  576.0 skill=-0.233       (81.4s)
+    lstm  fisher    s42    rmse_label=0.0274 rmse_tau=0.5301 rul_cyc=  867.8 skill=-0.858       (73.1s)
+    lstm  fisher    s7     rmse_label=0.0309 rmse_tau=0.5294 rul_cyc=  866.6 skill=-0.855       (73.8s)
+    lstm  fisher    s13    rmse_label=0.0283 rmse_tau=0.5303 rul_cyc=  868.1 skill=-0.859       (72.7s)
+
+total 2779s, 36 new runs -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v2_runs.csv
+Traceback (most recent call last):
+  File "D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\v2_lobo.py", line 142, in <module>
+    d = pd.read_csv(OUT)
+        ^^^^^^^^^^^^^^^^
+  File "C:\Users\Le Huy Hoang\AppData\Roaming\Python\Python312\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Le Huy Hoang\AppData\Roaming\Python\Python312\site-packages\pandas\io\parsers\readers.py", line 626, in _read
+    return parser.read(nrows)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Le Huy Hoang\AppData\Roaming\Python\Python312\site-packages\pandas\io\parsers\readers.py", line 1923, in read
+    ) = self._engine.read(  # type: ignore[attr-defined]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Le Huy Hoang\AppData\Roaming\Python\Python312\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 234, in read
+    chunks = self._reader.read_low_memory(nrows)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 838, in pandas._libs.parsers.TextReader.read_low_memory
+  File "pandas/_libs/parsers.pyx", line 905, in pandas._libs.parsers.TextReader._read_rows
+  File "pandas/_libs/parsers.pyx", line 874, in pandas._libs.parsers.TextReader._tokenize_rows
+  File "pandas/_libs/parsers.pyx", line 891, in pandas._libs.parsers.TextReader._check_tokenize_status
+  File "pandas/_libs/parsers.pyx", line 2061, in pandas._libs.parsers.raise_parser_error
+pandas.errors.ParserError: Error tokenizing data. C error: Expected 22 fields in line 38, saw 23
+

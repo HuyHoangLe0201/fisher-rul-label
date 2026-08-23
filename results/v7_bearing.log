@@ -1,0 +1,126 @@
+==============================================================================
+V7 blend sweep — bearing  archs=['lstm'] seeds=[42, 7, 13] epochs=40 gammas=[0.0, 0.25, 0.5, 0.75, 1.0]
+==============================================================================
+  Bearing1_1   beta=26.81                 CVI= 5.033  n=2803
+  Bearing1_2   beta=34.11                 CVI= 5.691  n=871
+  Bearing2_1   beta=26.81                 CVI= 5.033  n=911
+  Bearing2_2   beta=1.70                  CVI= 0.721  n=797
+  Bearing3_1   beta=41.14                 CVI= 6.251  n=515
+  Bearing3_2   beta=104.97                CVI= 9.690  n=1637
+
+--- test=Bearing1_1 CVI=5.033 noskill=0.2867
+    g=0.0   lstm  s42    rmse_tau=0.2116 skill=+0.262 BEATS (51.5s)
+    g=0.0   lstm  s7     rmse_tau=0.2235 skill=+0.220 BEATS (49.5s)
+    g=0.0   lstm  s13    rmse_tau=0.2224 skill=+0.224 BEATS (48.6s)
+    g=0.25  lstm  s42    rmse_tau=0.2295 skill=+0.200 BEATS (48.3s)
+    g=0.25  lstm  s7     rmse_tau=0.2198 skill=+0.233 BEATS (51.0s)
+    g=0.25  lstm  s13    rmse_tau=0.2205 skill=+0.231 BEATS (48.5s)
+    g=0.5   lstm  s42    rmse_tau=0.2308 skill=+0.195 BEATS (49.6s)
+    g=0.5   lstm  s7     rmse_tau=0.2233 skill=+0.221 BEATS (51.0s)
+    g=0.5   lstm  s13    rmse_tau=0.2234 skill=+0.221 BEATS (51.2s)
+    g=0.75  lstm  s42    rmse_tau=0.2085 skill=+0.273 BEATS (51.4s)
+    g=0.75  lstm  s7     rmse_tau=0.2127 skill=+0.258 BEATS (56.0s)
+    g=0.75  lstm  s13    rmse_tau=0.2103 skill=+0.267 BEATS (52.8s)
+    g=1.0   lstm  s42    rmse_tau=0.4359 skill=-0.520       (53.0s)
+    g=1.0   lstm  s7     rmse_tau=0.4346 skill=-0.516       (51.0s)
+    g=1.0   lstm  s13    rmse_tau=0.4364 skill=-0.522       (52.4s)
+
+--- test=Bearing1_2 CVI=5.691 noskill=0.2824
+    g=0.0   lstm  s42    rmse_tau=0.2600 skill=+0.079 BEATS (74.0s)
+    g=0.0   lstm  s7     rmse_tau=0.2605 skill=+0.077 BEATS (74.8s)
+    g=0.0   lstm  s13    rmse_tau=0.2610 skill=+0.076 BEATS (74.7s)
+    g=0.25  lstm  s42    rmse_tau=0.2503 skill=+0.113 BEATS (74.2s)
+    g=0.25  lstm  s7     rmse_tau=0.2551 skill=+0.097 BEATS (72.7s)
+    g=0.25  lstm  s13    rmse_tau=0.2552 skill=+0.096 BEATS (72.9s)
+    g=0.5   lstm  s42    rmse_tau=0.2527 skill=+0.105 BEATS (74.5s)
+    g=0.5   lstm  s7     rmse_tau=0.2542 skill=+0.100 BEATS (72.8s)
+    g=0.5   lstm  s13    rmse_tau=0.2531 skill=+0.104 BEATS (63.8s)
+    g=0.75  lstm  s42    rmse_tau=0.2376 skill=+0.159 BEATS (64.5s)
+    g=0.75  lstm  s7     rmse_tau=0.2374 skill=+0.159 BEATS (64.1s)
+    g=0.75  lstm  s13    rmse_tau=0.2374 skill=+0.159 BEATS (64.1s)
+    g=1.0   lstm  s42    rmse_tau=0.4569 skill=-0.618       (63.7s)
+    g=1.0   lstm  s7     rmse_tau=0.4568 skill=-0.618       (63.6s)
+    g=1.0   lstm  s13    rmse_tau=0.4566 skill=-0.617       (64.0s)
+
+--- test=Bearing2_1 CVI=5.033 noskill=0.2826
+    g=0.0   lstm  s42    rmse_tau=0.2759 skill=+0.024 BEATS (64.5s)
+    g=0.0   lstm  s7     rmse_tau=0.2758 skill=+0.024 BEATS (63.9s)
+    g=0.0   lstm  s13    rmse_tau=0.2753 skill=+0.026 BEATS (64.0s)
+    g=0.25  lstm  s42    rmse_tau=0.3247 skill=-0.149       (64.1s)
+    g=0.25  lstm  s7     rmse_tau=0.3237 skill=-0.145       (64.0s)
+    g=0.25  lstm  s13    rmse_tau=0.3306 skill=-0.170       (64.6s)
+    g=0.5   lstm  s42    rmse_tau=0.3594 skill=-0.272       (65.0s)
+    g=0.5   lstm  s7     rmse_tau=0.3561 skill=-0.260       (64.5s)
+    g=0.5   lstm  s13    rmse_tau=0.3525 skill=-0.247       (64.9s)
+    g=0.75  lstm  s42    rmse_tau=0.3790 skill=-0.341       (64.4s)
+    g=0.75  lstm  s7     rmse_tau=0.3780 skill=-0.337       (79.5s)
+    g=0.75  lstm  s13    rmse_tau=0.3777 skill=-0.336       (81.1s)
+    g=1.0   lstm  s42    rmse_tau=0.4762 skill=-0.685       (77.0s)
+    g=1.0   lstm  s7     rmse_tau=0.4773 skill=-0.689       (77.0s)
+    g=1.0   lstm  s13    rmse_tau=0.4767 skill=-0.687       (73.5s)
+
+--- test=Bearing2_2 CVI=0.721 noskill=0.2818
+    g=0.0   lstm  s42    rmse_tau=0.2418 skill=+0.142 BEATS (73.6s)
+    g=0.0   lstm  s7     rmse_tau=0.3222 skill=-0.143       (74.1s)
+    g=0.0   lstm  s13    rmse_tau=0.3173 skill=-0.126       (78.8s)
+    g=0.25  lstm  s42    rmse_tau=0.2902 skill=-0.030       (69.6s)
+    g=0.25  lstm  s7     rmse_tau=0.2889 skill=-0.025       (69.4s)
+    g=0.25  lstm  s13    rmse_tau=0.2863 skill=-0.016       (69.0s)
+    g=0.5   lstm  s42    rmse_tau=0.2334 skill=+0.172 BEATS (76.0s)
+    g=0.5   lstm  s7     rmse_tau=0.2314 skill=+0.179 BEATS (77.6s)
+    g=0.5   lstm  s13    rmse_tau=0.2342 skill=+0.169 BEATS (76.3s)
+    g=0.75  lstm  s42    rmse_tau=0.1963 skill=+0.303 BEATS (76.7s)
+    g=0.75  lstm  s7     rmse_tau=0.1948 skill=+0.309 BEATS (78.5s)
+    g=0.75  lstm  s13    rmse_tau=0.2001 skill=+0.290 BEATS (77.0s)
+    g=1.0   lstm  s42    rmse_tau=0.2106 skill=+0.253 BEATS (74.3s)
+    g=1.0   lstm  s7     rmse_tau=0.2129 skill=+0.244 BEATS (73.8s)
+    g=1.0   lstm  s13    rmse_tau=0.2053 skill=+0.272 BEATS (72.9s)
+
+--- test=Bearing3_1 CVI=6.251 noskill=0.2780
+    g=0.0   lstm  s42    rmse_tau=0.3612 skill=-0.299       (68.3s)
+    g=0.0   lstm  s7     rmse_tau=0.3208 skill=-0.154       (67.9s)
+    g=0.0   lstm  s13    rmse_tau=0.3262 skill=-0.173       (68.1s)
+    g=0.25  lstm  s42    rmse_tau=0.3000 skill=-0.079       (68.5s)
+    g=0.25  lstm  s7     rmse_tau=0.3075 skill=-0.106       (67.6s)
+    g=0.25  lstm  s13    rmse_tau=0.2972 skill=-0.069       (67.7s)
+    g=0.5   lstm  s42    rmse_tau=0.2640 skill=+0.050 BEATS (67.7s)
+    g=0.5   lstm  s7     rmse_tau=0.2640 skill=+0.050 BEATS (67.7s)
+    g=0.5   lstm  s13    rmse_tau=0.2678 skill=+0.037 BEATS (67.9s)
+    g=0.75  lstm  s42    rmse_tau=0.2685 skill=+0.034 BEATS (67.9s)
+    g=0.75  lstm  s7     rmse_tau=0.2685 skill=+0.034 BEATS (67.9s)
+    g=0.75  lstm  s13    rmse_tau=0.2691 skill=+0.032 BEATS (67.6s)
+    g=1.0   lstm  s42    rmse_tau=0.4573 skill=-0.645       (68.0s)
+    g=1.0   lstm  s7     rmse_tau=0.4590 skill=-0.651       (68.9s)
+    g=1.0   lstm  s13    rmse_tau=0.4588 skill=-0.650       (70.5s)
+
+--- test=Bearing3_2 CVI=9.690 noskill=0.2853
+    g=0.0   lstm  s42    rmse_tau=0.3520 skill=-0.234       (64.6s)
+    g=0.0   lstm  s7     rmse_tau=0.3496 skill=-0.225       (72.4s)
+    g=0.0   lstm  s13    rmse_tau=0.3518 skill=-0.233       (68.3s)
+    g=0.25  lstm  s42    rmse_tau=0.3429 skill=-0.202       (76.1s)
+    g=0.25  lstm  s7     rmse_tau=0.3474 skill=-0.218       (78.4s)
+    g=0.25  lstm  s13    rmse_tau=0.3450 skill=-0.209       (80.5s)
+    g=0.5   lstm  s42    rmse_tau=0.3430 skill=-0.202       (81.2s)
+    g=0.5   lstm  s7     rmse_tau=0.3456 skill=-0.211       (81.1s)
+    g=0.5   lstm  s13    rmse_tau=0.3418 skill=-0.198       (75.6s)
+    g=0.75  lstm  s42    rmse_tau=0.3265 skill=-0.144       (79.8s)
+    g=0.75  lstm  s7     rmse_tau=0.3070 skill=-0.076       (79.0s)
+    g=0.75  lstm  s13    rmse_tau=0.3128 skill=-0.096       (82.9s)
+    g=1.0   lstm  s42    rmse_tau=0.5287 skill=-0.853       (71.7s)
+    g=1.0   lstm  s7     rmse_tau=0.5297 skill=-0.856       (64.0s)
+    g=1.0   lstm  s13    rmse_tau=0.5295 skill=-0.856       (66.4s)
+
+total 6103s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v7_bearing_runs.csv
+==============================================================================
+V7 bearing: optimal blend gamma* vs CVI
+==============================================================================
+  unit             CVI  g=0.0    g=0.25   g=0.5    g=0.75   g=1.0      gamma*  gain vs g=0
+  Bearing2_2     0.721  0.2937   0.2885   0.2330   0.1971   0.2096       0.75       +32.9%
+  Bearing1_1     5.033  0.2192   0.2232   0.2258   0.2105   0.4357       0.75        +4.0%
+  Bearing2_1     5.033  0.2757   0.3264   0.3560   0.3782   0.4767       0.00        +0.0%
+  Bearing1_2     5.691  0.2605   0.2535   0.2533   0.2375   0.4568       0.75        +8.9%
+  Bearing3_1     6.251  0.3361   0.3016   0.2653   0.2687   0.4584       0.50       +21.1%
+  Bearing3_2     9.690  0.3511   0.3451   0.3435   0.3154   0.5293       0.75       +10.2%
+
+  Spearman rho(CVI, gamma*) = -0.017  p = 0.9743
+  prediction: rho < 0  (optimal blend moves toward the linear label as CVI grows)

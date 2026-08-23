@@ -1,0 +1,250 @@
+==============================================================================
+E5  aggregation
+==============================================================================
+  inputs: ['e5_runs_batteries.csv', 'e5_runs_batteriesA.csv', 'e5_runs_bearings_gap11.csv', 'e5_runs_bearings_gap23.csv', 'e5_runs_bearings_gaphet.csv', 'e5_runs_bearings_shard0.csv', 'e5_runs_bearings_shard1.csv', 'e5_runs_bearings_sub3.csv', 'e5_runs_bearings_sub3b.csv']
+  243 unique runs (of 257 rows), 149.6 min of training
+------------------------------------------------------------------------------
+E5  coverage (number of seeds per unit x config)
+------------------------------------------------------------------------------
+cfg_id      A  B_anchor_lam0.1  B_anchor_lam1  B_anchor_lam10  B_equiv_lam1  C  C_het  D_anchor_lam1  D_het_anchor_lam1
+unit                                                                                                                   
+B0005       3                3              3               3             3  3      3              3                  3
+B0006       3                3              3               3             3  3      3              3                  3
+B0007       3                3              3               3             3  3      3              3                  3
+B0018       3                3              3               3             3  3      3              3                  3
+Bearing1_1  3                3              3               3             0  3      0              3                  0
+Bearing1_2  3                3              3               3             3  3      3              3                  3
+Bearing2_1  3                3              3               3             3  3      3              3                  3
+Bearing2_2  3                3              3               3             0  3      0              3                  0
+Bearing3_1  3                3              3               3             3  3      3              3                  3
+Bearing3_2  3                3              3               3             0  3      0              3                  0
+------------------------------------------------------------------------------
+E5  GROUP MEANS — battery  (mean over units of seed-mean; +- std across units)
+------------------------------------------------------------------------------
+  config                            rmse_label              rmse_tau        rmse_tau_blend
+  A                         0.3743 +-0.0079       0.2637 +-0.0048       0.2637 +-0.0048   
+  B_anchor_lam0.1           0.3381 +-0.0184       0.2291 +-0.0162       0.2559 +-0.0161   
+  B_anchor_lam1             0.2193 +-0.0186       0.1236 +-0.0145       0.2680 +-0.0168   
+  B_anchor_lam10            0.1640 +-0.0561       0.0947 +-0.0360       0.3874 +-0.1075   
+  B_equiv_lam1              0.4144 +-0.0240       0.3024 +-0.0206       0.3024 +-0.0206   
+  C                         0.1425 +-0.0541       0.3978 +-0.1086       0.3978 +-0.1086   
+  D_anchor_lam1             0.1414 +-0.0543       0.3969 +-0.1093       0.3969 +-0.1093   
+  C_het                     0.1206 +-0.0267       0.4521 +-0.0888       0.4521 +-0.0888   
+  D_het_anchor_lam1         0.1209 +-0.0292       0.4580 +-0.1126       0.4123 +-0.1057   
+
+  A (linear+MSE)          rmse_label=0.3743  rmse_tau=0.2637
+  C (Fisher+MSE)          rmse_label=0.1425  rmse_tau=0.3978
+  C vs A                  label +61.9%   tau -50.8%
+  best PINN on rmse_label : B_anchor_lam10  0.1640  (+56.2% vs A, -15.1% vs C)
+  best PINN on rmse_tau   : B_anchor_lam10  0.0947  (+64.1% vs A, +76.2% vs C)
+  best PINN, generous inv : B_anchor_lam0.1  rmse_tau_blend=0.2559  (+35.7% vs C's rmse_tau)
+  best combination (D)    : D_anchor_lam1 label=0.1414 | D_anchor_lam1 tau=0.3969  (vs C: label +0.8%, tau +0.2%)
+------------------------------------------------------------------------------
+E5  GROUP MEANS — bearing  (mean over units of seed-mean; +- std across units)
+------------------------------------------------------------------------------
+  config                            rmse_label              rmse_tau        rmse_tau_blend
+  A                         0.5075 +-0.1775       0.1598 +-0.0050       0.1598 +-0.0050   
+  B_anchor_lam0.1           0.4703 +-0.1589       0.1966 +-0.0222       0.1620 +-0.0067   
+  B_anchor_lam1             0.3273 +-0.1003       0.3514 +-0.1107       0.1552 +-0.0218   
+  B_anchor_lam10            0.2099 +-0.1037       0.5800 +-0.2585       0.2538 +-0.1211   
+  B_equiv_lam1              0.5535 +-0.0882       0.1460 +-0.0051       0.1460 +-0.0051   
+  C                         0.2063 +-0.1104       0.2419 +-0.1120       0.2419 +-0.1120   
+  D_anchor_lam1             0.2080 +-0.1117       0.2532 +-0.1094       0.2532 +-0.1094   
+  C_het                     0.3470 +-0.1646       0.2933 +-0.1262       0.2933 +-0.1262   
+  D_het_anchor_lam1         0.3206 +-0.1231       0.3416 +-0.0819       0.2914 +-0.1210   
+
+  A (linear+MSE)          rmse_label=0.5075  rmse_tau=0.1598
+  C (Fisher+MSE)          rmse_label=0.2063  rmse_tau=0.2419
+  C vs A                  label +59.3%   tau -51.4%
+  best PINN on rmse_label : B_anchor_lam10  0.2099  (+58.6% vs A, -1.8% vs C)
+  best PINN on rmse_tau   : B_equiv_lam1  0.1460  (+8.6% vs A, +39.7% vs C)
+  best PINN, generous inv : B_equiv_lam1  rmse_tau_blend=0.1460  (+39.7% vs C's rmse_tau)
+  best combination (D)    : D_anchor_lam1 label=0.2080 | D_anchor_lam1 tau=0.2532  (vs C: label -0.8%, tau -4.7%)
+------------------------------------------------------------------------------
+E5  PER-UNIT (mean +- std over 3 seeds) — battery
+------------------------------------------------------------------------------
+  B0005
+     A                     label 0.3816+-0.0308   tau 0.2694+-0.0293   tau_blend 0.2694+-0.0293
+     B_anchor_lam0.1       label 0.3563+-0.0287   tau 0.2453+-0.0272   tau_blend 0.2746+-0.0282
+     B_anchor_lam1         label 0.2220+-0.0115   tau 0.1243+-0.0099   tau_blend 0.2795+-0.0129
+     B_anchor_lam10        label 0.1168+-0.0191   tau 0.0749+-0.0018   tau_blend 0.3155+-0.0178
+     B_equiv_lam1          label 0.4432+-0.0383   tau 0.3289+-0.0373   tau_blend 0.3289+-0.0373
+     C                     label 0.1027+-0.0277   tau 0.3299+-0.0220   tau_blend 0.3299+-0.0220
+     D_anchor_lam1         label 0.1012+-0.0262   tau 0.3288+-0.0211   tau_blend 0.3288+-0.0211
+     C_het                 label 0.1214+-0.0575   tau 0.3901+-0.0411   tau_blend 0.3901+-0.0411
+     D_het_anchor_lam1     label 0.1017+-0.0354   tau 0.3762+-0.0288   tau_blend 0.3493+-0.0284
+  B0006
+     A                     label 0.3786+-0.0252   tau 0.2656+-0.0244   tau_blend 0.2656+-0.0244
+     B_anchor_lam0.1       label 0.3244+-0.0024   tau 0.2137+-0.0023   tau_blend 0.2443+-0.0026
+     B_anchor_lam1         label 0.2003+-0.0439   tau 0.1083+-0.0332   tau_blend 0.2806+-0.0770
+     B_anchor_lam10        label 0.1447+-0.0068   tau 0.0759+-0.0022   tau_blend 0.5123+-0.0064
+     B_equiv_lam1          label 0.4182+-0.0573   tau 0.3041+-0.0559   tau_blend 0.3041+-0.0559
+     C                     label 0.1129+-0.0172   tau 0.5268+-0.0140   tau_blend 0.5268+-0.0140
+     D_anchor_lam1         label 0.1127+-0.0175   tau 0.5266+-0.0142   tau_blend 0.5266+-0.0142
+     C_het                 label 0.0897+-0.0269   tau 0.5678+-0.0242   tau_blend 0.5678+-0.0242
+     D_het_anchor_lam1     label 0.1001+-0.0248   tau 0.5778+-0.0204   tau_blend 0.5426+-0.0217
+  B0007
+     A                     label 0.3735+-0.0410   tau 0.2616+-0.0392   tau_blend 0.2616+-0.0392
+     B_anchor_lam0.1       label 0.3514+-0.0405   tau 0.2406+-0.0384   tau_blend 0.2638+-0.0390
+     B_anchor_lam1         label 0.2438+-0.0089   tau 0.1429+-0.0080   tau_blend 0.2672+-0.0090
+     B_anchor_lam10        label 0.1491+-0.0158   tau 0.0794+-0.0062   tau_blend 0.2817+-0.0150
+     B_equiv_lam1          label 0.4111+-0.0446   tau 0.2978+-0.0433   tau_blend 0.2978+-0.0433
+     C                     label 0.1329+-0.0219   tau 0.2889+-0.0199   tau_blend 0.2889+-0.0199
+     D_anchor_lam1         label 0.1308+-0.0204   tau 0.2871+-0.0188   tau_blend 0.2871+-0.0188
+     C_het                 label 0.1548+-0.0839   tau 0.3752+-0.0653   tau_blend 0.3752+-0.0653
+     D_het_anchor_lam1     label 0.1189+-0.0312   tau 0.3488+-0.0296   tau_blend 0.3069+-0.0294
+  B0018
+     A                     label 0.3635+-0.0267   tau 0.2583+-0.0259   tau_blend 0.2583+-0.0259
+     B_anchor_lam0.1       label 0.3201+-0.0328   tau 0.2167+-0.0314   tau_blend 0.2407+-0.0334
+     B_anchor_lam1         label 0.2110+-0.0434   tau 0.1188+-0.0356   tau_blend 0.2445+-0.0556
+     B_anchor_lam10        label 0.2455+-0.0088   tau 0.1486+-0.0083   tau_blend 0.4399+-0.0082
+     B_equiv_lam1          label 0.3849+-0.0315   tau 0.2789+-0.0306   tau_blend 0.2789+-0.0306
+     C                     label 0.2213+-0.0097   tau 0.4456+-0.0088   tau_blend 0.4456+-0.0088
+     D_anchor_lam1         label 0.2207+-0.0099   tau 0.4450+-0.0090   tau_blend 0.4450+-0.0090
+     C_het                 label 0.1164+-0.0153   tau 0.4753+-0.0198   tau_blend 0.4753+-0.0198
+     D_het_anchor_lam1     label 0.1627+-0.0004   tau 0.5292+-0.0004   tau_blend 0.4504+-0.0004
+------------------------------------------------------------------------------
+E5  PER-UNIT (mean +- std over 3 seeds) — bearing
+------------------------------------------------------------------------------
+  Bearing1_1
+     A                     label 0.6104+-0.0030   tau 0.1606+-0.0027   tau_blend 0.1606+-0.0027
+     B_anchor_lam0.1       label 0.5597+-0.0045   tau 0.2069+-0.0046   tau_blend 0.1585+-0.0044
+     B_anchor_lam1         label 0.3640+-0.0110   tau 0.3998+-0.0142   tau_blend 0.1267+-0.0127
+     B_anchor_lam10        label 0.1468+-0.0054   tau 0.6510+-0.0131   tau_blend 0.1412+-0.0106
+     C                     label 0.1509+-0.0292   tau 0.0888+-0.0165   tau_blend 0.0888+-0.0165
+     D_anchor_lam1         label 0.1377+-0.0246   tau 0.1360+-0.0773   tau_blend 0.1360+-0.0773
+  Bearing1_2
+     A                     label 0.5965+-0.0090   tau 0.1582+-0.0089   tau_blend 0.1582+-0.0089
+     B_anchor_lam0.1       label 0.5405+-0.0056   tau 0.2129+-0.0067   tau_blend 0.1639+-0.0067
+     B_anchor_lam1         label 0.3271+-0.0139   tau 0.4332+-0.0181   tau_blend 0.1546+-0.0171
+     B_anchor_lam10        label 0.1702+-0.0000   tau 0.8083+-0.0000   tau_blend 0.4064+-0.0002
+     B_equiv_lam1          label 0.6086+-0.0111   tau 0.1460+-0.0111   tau_blend 0.1460+-0.0111
+     C                     label 0.1859+-0.0002   tau 0.3423+-0.0011   tau_blend 0.3423+-0.0011
+     D_anchor_lam1         label 0.1865+-0.0001   tau 0.3459+-0.0006   tau_blend 0.3459+-0.0006
+     C_het                 label 0.1796+-0.0002   tau 0.3609+-0.0009   tau_blend 0.3609+-0.0009
+     D_het_anchor_lam1     label 0.1833+-0.0001   tau 0.3820+-0.0004   tau_blend 0.3564+-0.0004
+  Bearing2_1
+     A                     label 0.4378+-0.0062   tau 0.1550+-0.0065   tau_blend 0.1550+-0.0065
+     B_anchor_lam0.1       label 0.4283+-0.0053   tau 0.1639+-0.0059   tau_blend 0.1550+-0.0058
+     B_anchor_lam1         label 0.3840+-0.0044   tau 0.2085+-0.0058   tau_blend 0.1582+-0.0052
+     B_anchor_lam10        label 0.3336+-0.0129   tau 0.2646+-0.0169   tau_blend 0.1698+-0.0138
+     B_equiv_lam1          label 0.4518+-0.0082   tau 0.1409+-0.0086   tau_blend 0.1409+-0.0086
+     C                     label 0.3209+-0.0063   tau 0.1684+-0.0055   tau_blend 0.1684+-0.0055
+     D_anchor_lam1         label 0.3297+-0.0041   tau 0.1612+-0.0036   tau_blend 0.1612+-0.0036
+     C_het                 label 0.5087+-0.0041   tau 0.1478+-0.0048   tau_blend 0.1478+-0.0048
+     D_het_anchor_lam1     label 0.4214+-0.0061   tau 0.2473+-0.0079   tau_blend 0.1518+-0.0066
+  Bearing2_2
+     A                     label 0.1749+-0.0075   tau 0.1653+-0.0087   tau_blend 0.1653+-0.0087
+     B_anchor_lam0.1       label 0.1654+-0.0066   tau 0.1747+-0.0079   tau_blend 0.1654+-0.0077
+     B_anchor_lam1         label 0.1280+-0.0008   tau 0.2142+-0.0008   tau_blend 0.1627+-0.0007
+     B_anchor_lam10        label 0.1031+-0.0066   tau 0.2459+-0.0107   tau_blend 0.1548+-0.0088
+     C                     label 0.0784+-0.0054   tau 0.1739+-0.0087   tau_blend 0.1739+-0.0087
+     D_anchor_lam1         label 0.0851+-0.0052   tau 0.1643+-0.0068   tau_blend 0.1643+-0.0068
+  Bearing3_1
+     A                     label 0.5873+-0.0118   tau 0.1657+-0.0131   tau_blend 0.1657+-0.0131
+     B_anchor_lam0.1       label 0.5401+-0.0063   tau 0.2192+-0.0087   tau_blend 0.1728+-0.0085
+     B_anchor_lam1         label 0.3678+-0.0104   tau 0.4563+-0.0246   tau_blend 0.1902+-0.0235
+     B_anchor_lam10        label 0.3472+-0.0000   tau 0.8019+-0.0000   tau_blend 0.3968+-0.0001
+     B_equiv_lam1          label 0.6000+-0.0108   tau 0.1510+-0.0115   tau_blend 0.1510+-0.0115
+     C                     label 0.3605+-0.0001   tau 0.3509+-0.0006   tau_blend 0.3509+-0.0006
+     D_anchor_lam1         label 0.3611+-0.0000   tau 0.3546+-0.0003   tau_blend 0.3546+-0.0003
+     C_het                 label 0.3526+-0.0000   tau 0.3713+-0.0003   tau_blend 0.3713+-0.0003
+     D_het_anchor_lam1     label 0.3571+-0.0000   tau 0.3953+-0.0001   tau_blend 0.3659+-0.0001
+  Bearing3_2
+     A                     label 0.6384+-0.0055   tau 0.1539+-0.0046   tau_blend 0.1539+-0.0046
+     B_anchor_lam0.1       label 0.5875+-0.0062   tau 0.2021+-0.0067   tau_blend 0.1566+-0.0064
+     B_anchor_lam1         label 0.3932+-0.0142   tau 0.3964+-0.0166   tau_blend 0.1389+-0.0141
+     B_anchor_lam10        label 0.1588+-0.0224   tau 0.7085+-0.0845   tau_blend 0.2535+-0.1339
+     C                     label 0.1414+-0.0097   tau 0.3271+-0.0441   tau_blend 0.3271+-0.0441
+     D_anchor_lam1         label 0.1480+-0.0006   tau 0.3575+-0.0037   tau_blend 0.3575+-0.0037
+------------------------------------------------------------------------------
+E5  paired per-unit comparison: does the tuned PINN beat Fisher?
+------------------------------------------------------------------------------
+  battery  rmse_label       tuned PINN beats Fisher on 1/4 units
+  battery  rmse_tau         tuned PINN beats Fisher on 4/4 units
+  battery  rmse_tau_blend   tuned PINN beats Fisher on 4/4 units
+  bearing  rmse_label       tuned PINN beats Fisher on 3/6 units
+  bearing  rmse_tau         tuned PINN beats Fisher on 4/6 units
+  bearing  rmse_tau_blend   tuned PINN beats Fisher on 5/6 units
+------------------------------------------------------------------------------
+E5  MATCHED comparison on the common unit subset
+------------------------------------------------------------------------------
+
+  battery::T1_threeway: 4 matched units ['B0005', 'B0006', 'B0007', 'B0018']
+     configs: ['A', 'C', 'B_anchor_lam1']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.3743 +-0.0079     0.2637 +-0.0048     0.2637 +-0.0048  
+     C                        0.1425 +-0.0541     0.3978 +-0.1086     0.3978 +-0.1086  
+     B_anchor_lam1            0.2193 +-0.0186     0.1236 +-0.0145     0.2680 +-0.0168  
+     [rmse_label] A=0.3743  C=0.1425  bestPINN=B_anchor_lam1 0.2193   gap closed by PINN = 66.9%  (of the A->C gap)
+     [rmse_tau] A=0.2637  C=0.3978  bestPINN=B_anchor_lam1 0.1236   gap closed by PINN = -104.5%  (of the A->C gap)
+     [rmse_tau_blend] A=0.2637  C=0.3978  bestPINN=B_anchor_lam1 0.2680   gap closed by PINN = 3.2%  (of the A->C gap)
+
+  battery::T2_tuned: 4 matched units ['B0005', 'B0006', 'B0007', 'B0018']
+     configs: ['A', 'C', 'B_anchor_lam0.1', 'B_anchor_lam1', 'B_anchor_lam10']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.3743 +-0.0079     0.2637 +-0.0048     0.2637 +-0.0048  
+     C                        0.1425 +-0.0541     0.3978 +-0.1086     0.3978 +-0.1086  
+     B_anchor_lam0.1          0.3381 +-0.0184     0.2291 +-0.0162     0.2559 +-0.0161  
+     B_anchor_lam1            0.2193 +-0.0186     0.1236 +-0.0145     0.2680 +-0.0168  
+     B_anchor_lam10           0.1640 +-0.0561     0.0947 +-0.0360     0.3874 +-0.1075  
+     [rmse_label] A=0.3743  C=0.1425  bestPINN=B_anchor_lam10 0.1640   gap closed by PINN = 90.7%  (of the A->C gap)
+     [rmse_tau] A=0.2637  C=0.3978  bestPINN=B_anchor_lam10 0.0947   gap closed by PINN = -126.1%  (of the A->C gap)
+     [rmse_tau_blend] A=0.2637  C=0.3978  bestPINN=B_anchor_lam0.1 0.2559   gap closed by PINN = -5.8%  (of the A->C gap)
+
+  battery::T3_full: 4 matched units ['B0005', 'B0006', 'B0007', 'B0018']
+     configs: ['A', 'C', 'B_anchor_lam0.1', 'B_anchor_lam1', 'B_anchor_lam10', 'D_anchor_lam1', 'B_equiv_lam1', 'C_het', 'D_het_anchor_lam1']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.3743 +-0.0079     0.2637 +-0.0048     0.2637 +-0.0048  
+     C                        0.1425 +-0.0541     0.3978 +-0.1086     0.3978 +-0.1086  
+     B_anchor_lam0.1          0.3381 +-0.0184     0.2291 +-0.0162     0.2559 +-0.0161  
+     B_anchor_lam1            0.2193 +-0.0186     0.1236 +-0.0145     0.2680 +-0.0168  
+     B_anchor_lam10           0.1640 +-0.0561     0.0947 +-0.0360     0.3874 +-0.1075  
+     D_anchor_lam1            0.1414 +-0.0543     0.3969 +-0.1093     0.3969 +-0.1093  
+     B_equiv_lam1             0.4144 +-0.0240     0.3024 +-0.0206     0.3024 +-0.0206  
+     C_het                    0.1206 +-0.0267     0.4521 +-0.0888     0.4521 +-0.0888  
+     D_het_anchor_lam1        0.1209 +-0.0292     0.4580 +-0.1126     0.4123 +-0.1057  
+     [rmse_label] A=0.3743  C=0.1425  bestPINN=B_anchor_lam10 0.1640   gap closed by PINN = 90.7%  (of the A->C gap)
+     [rmse_tau] A=0.2637  C=0.3978  bestPINN=B_anchor_lam10 0.0947   gap closed by PINN = -126.1%  (of the A->C gap)
+     [rmse_tau_blend] A=0.2637  C=0.3978  bestPINN=B_anchor_lam0.1 0.2559   gap closed by PINN = -5.8%  (of the A->C gap)
+
+  bearing::T1_threeway: 6 matched units ['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+     configs: ['A', 'C', 'B_anchor_lam1']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.5075 +-0.1775     0.1598 +-0.0050     0.1598 +-0.0050  
+     C                        0.2063 +-0.1104     0.2419 +-0.1120     0.2419 +-0.1120  
+     B_anchor_lam1            0.3273 +-0.1003     0.3514 +-0.1107     0.1552 +-0.0218  
+     [rmse_label] A=0.5075  C=0.2063  bestPINN=B_anchor_lam1 0.3273   gap closed by PINN = 59.8%  (of the A->C gap)
+     [rmse_tau] A=0.1598  C=0.2419  bestPINN=B_anchor_lam1 0.3514   gap closed by PINN = 233.3%  (of the A->C gap)
+     [rmse_tau_blend] A=0.1598  C=0.2419  bestPINN=B_anchor_lam1 0.1552   gap closed by PINN = -5.6%  (of the A->C gap)
+
+  bearing::T2_tuned: 6 matched units ['Bearing1_1', 'Bearing1_2', 'Bearing2_1', 'Bearing2_2', 'Bearing3_1', 'Bearing3_2']
+     configs: ['A', 'C', 'B_anchor_lam0.1', 'B_anchor_lam1', 'B_anchor_lam10']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.5075 +-0.1775     0.1598 +-0.0050     0.1598 +-0.0050  
+     C                        0.2063 +-0.1104     0.2419 +-0.1120     0.2419 +-0.1120  
+     B_anchor_lam0.1          0.4703 +-0.1589     0.1966 +-0.0222     0.1620 +-0.0067  
+     B_anchor_lam1            0.3273 +-0.1003     0.3514 +-0.1107     0.1552 +-0.0218  
+     B_anchor_lam10           0.2099 +-0.1037     0.5800 +-0.2585     0.2538 +-0.1211  
+     [rmse_label] A=0.5075  C=0.2063  bestPINN=B_anchor_lam10 0.2099   gap closed by PINN = 98.8%  (of the A->C gap)
+     [rmse_tau] A=0.1598  C=0.2419  bestPINN=B_anchor_lam0.1 0.1966   gap closed by PINN = 44.8%  (of the A->C gap)
+     [rmse_tau_blend] A=0.1598  C=0.2419  bestPINN=B_anchor_lam1 0.1552   gap closed by PINN = -5.6%  (of the A->C gap)
+
+  bearing::T3_full: 3 matched units ['Bearing1_2', 'Bearing2_1', 'Bearing3_1']
+     configs: ['A', 'C', 'B_anchor_lam0.1', 'B_anchor_lam1', 'B_anchor_lam10', 'D_anchor_lam1', 'B_equiv_lam1', 'C_het', 'D_het_anchor_lam1']
+     config                          rmse_label            rmse_tau      rmse_tau_blend
+     A                        0.5405 +-0.0891     0.1596 +-0.0055     0.1596 +-0.0055  
+     C                        0.2891 +-0.0915     0.2872 +-0.1030     0.2872 +-0.1030  
+     B_anchor_lam0.1          0.5030 +-0.0647     0.1987 +-0.0302     0.1639 +-0.0089  
+     B_anchor_lam1            0.3596 +-0.0293     0.3660 +-0.1369     0.1676 +-0.0196  
+     B_anchor_lam10           0.2837 +-0.0985     0.6249 +-0.3121     0.3244 +-0.1339  
+     D_anchor_lam1            0.2924 +-0.0931     0.2872 +-0.1093     0.2872 +-0.1093  
+     B_equiv_lam1             0.5535 +-0.0882     0.1460 +-0.0051     0.1460 +-0.0051  
+     C_het                    0.3470 +-0.1646     0.2933 +-0.1262     0.2933 +-0.1262  
+     D_het_anchor_lam1        0.3206 +-0.1231     0.3416 +-0.0819     0.2914 +-0.1210  
+     [rmse_label] A=0.5405  C=0.2891  bestPINN=B_anchor_lam10 0.2837   gap closed by PINN = 102.2%  (of the A->C gap)
+     [rmse_tau] A=0.1596  C=0.2872  bestPINN=B_equiv_lam1 0.1460   gap closed by PINN = -10.7%  (of the A->C gap)
+     [rmse_tau_blend] A=0.1596  C=0.2872  bestPINN=B_equiv_lam1 0.1460   gap closed by PINN = -10.7%  (of the A->C gap)
+  figure -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\figures\e5_pinn.pdf
+
+Done.

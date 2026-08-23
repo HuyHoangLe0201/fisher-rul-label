@@ -1,0 +1,13 @@
+beta=2.716  CVI=1.225
+train life: median=199 mean=206
+
+FRAMEWORK PREDICTION of the informative horizon:
+  tau_q = point where a fraction q of total sqrt(I) mass has accumulated
+       q   tau_q   informative cycles = (1-tau_q)*life
+    0.01   0.181                       163 (median life)       169 (mean)
+    0.02   0.235                       152 (median life)       158 (mean)
+    0.05   0.330                       133 (median life)       138 (mean)
+    0.10   0.427                       114 (median life)       118 (mean)
+    0.20   0.552                        89 (median life)        92 (mean)
+
+  the field uses R_max = 125-130, chosen empirically since 2008

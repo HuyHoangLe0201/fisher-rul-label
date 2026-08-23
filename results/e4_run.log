@@ -1,0 +1,35 @@
+archs=['cnn', 'lstm', 'tcn', 'attn']  labels=['linear', 'fisher']  seeds=[42, 7, 13]  workers=3  threads/train=2  dispatch deadline=12 min
+
+PRONOSTIA oracle per-condition beta (median of raw fits, CLAMPED to [1.5, 6.0]):
+   condition 1: beta=6.0000  CVI=2.1829  Delta=0.1603
+   condition 2: beta=1.5000  CVI=0.5785  Delta=0.0119
+   condition 3: beta=5.3216  CVI=2.0221  Delta=0.1461
+   Bearing1_1   cond=1  n_cycles= 2803  beta_raw=9.8766  beta_used=6.0000
+   Bearing1_2   cond=1  n_cycles=  871  beta_raw=25.5242  beta_used=6.0000
+   Bearing2_1   cond=2  n_cycles=  911  beta_raw=0.2825  beta_used=1.5000
+   Bearing2_2   cond=2  n_cycles=  797  beta_raw=0.6685  beta_used=1.5000
+   Bearing3_1   cond=3  n_cycles=  515  beta_raw=0.0036  beta_used=5.3216
+   Bearing3_2   cond=3  n_cycles= 1637  beta_raw=10.6396  beta_used=5.3216
+
+NASA cells — submitted (hard-coded) vs least-squares fitted params:
+   B0005: n= 168  submitted ab=3.00 b=0.70 R2=+0.5138 CVI=5.695   |   fitted ab=12.301 b=2.857 R2=+0.9853 CVI=1.296
+   B0006: n= 168  submitted ab=2.50 b=0.72 R2=+0.8440 CVI=4.649   |   fitted ab=12.724 b=1.703 R2=+0.9552 CVI=1.570
+   B0007: n= 168  submitted ab=2.80 b=0.68 R2=+0.4489 CVI=6.146   |   fitted ab=7.128 b=2.452 R2=+0.9907 CVI=1.089
+   B0018: n= 132  submitted ab=3.50 b=0.65 R2=+0.5828 CVI=7.817   |   fitted ab=4.769 b=1.447 R2=+0.9419 CVI=1.092
+
+queue: 336 tasks  (tier1 bearings ['Bearing3_1', 'Bearing2_2'], tier2 all cells x2 paramsets, tier3 bearings ['Bearing1_2', 'Bearing2_1', 'Bearing3_2', 'Bearing1_1'])
+RESUME: loaded 40 completed runs from e4_runs_prior.csv; queue reduced 336 -> 296 tasks
+    48 runs done  queued 11/296  t=5.1 min
+    56 runs done  queued 19/296  t=5.7 min
+    64 runs done  queued 27/296  t=6.4 min
+    72 runs done  queued 35/296  t=7.4 min
+    80 runs done  queued 43/296  t=7.9 min
+    88 runs done  queued 51/296  t=8.6 min
+    96 runs done  queued 59/296  t=9.6 min
+    104 runs done  queued 67/296  t=10.2 min
+    112 runs done  queued 75/296  t=10.8 min
+    120 runs done  queued 83/296  t=11.9 min
+  !! dispatch deadline hit at t=12.0 min after queuing 87/296 tasks; draining in-flight work
+  queue finished: 127 runs, 87/296 queued, t=12.1 min
+
+total runs = 127 of 296 planned (87 queued)   wall = 12.1 min   training cpu-time = 61.5 min

@@ -1,0 +1,22 @@
+PRE-REGISTRATION -- written before v20 is run, 2026-08-02
+=========================================================
+Rule (fixed on FD001 earlier, not tuned since): the optimal label horizon R_max should
+track the detectability horizon, i.e. the remaining life at which the projected health
+indicator has shifted by one standard deviation of the healthy population.
+
+Detectability horizons, computed from training data only:
+    FD002 = 105   FD001 = 110   FD004 = 120   FD003 = 135
+
+Already measured (independent of this prediction):
+    FD001 optimum = 125 cycles
+    FD004 optimum = 145 cycles
+
+PREDICTION under test: the four empirical optima will order as
+    FD002  <  FD001  <  FD004  <  FD003
+A perfect 4-way rank match has one-sided p = 1/24 = 0.042.
+
+Secondary prediction: FD002's optimum lies below 125, FD003's above 145.
+
+NOTE the CVI diagnostic is NOT under test here. Across the four subsets CVI spans only
+1.097-1.265 (1.15x), too narrow to discriminate with four points. That salvage attempt
+was abandoned at the design stage rather than run underpowered.
