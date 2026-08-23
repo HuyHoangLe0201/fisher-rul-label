@@ -10,6 +10,10 @@ Every table and figure in the paper is produced by a script in this repository, 
 result files those tables are read from are included, so each number can be checked without
 re-running the training.
 
+## Licence
+
+MIT, see . The two datasets are not covered by it and are not redistributed here.
+
 ## Contents
 
 | | |
