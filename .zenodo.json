@@ -1,0 +1,36 @@
+{
+  "title": "Experiment harness for: Fisher Information-Guided Label Design for Remaining Useful Life Prediction",
+  "description": "<p>Code, result files and figure scripts for the paper <em>Fisher Information-Guided Label Design for Remaining Useful Life Prediction: Closing the Gap Between Degradation Physics and Learning Targets</em> (Mechanical Systems and Signal Processing, MSSP26-2154).</p><p>Every table and figure in the paper is produced by a script in this deposit, and the result files those tables are read from are included, so each number can be checked without re-running the training. <code>README.md</code> maps each table and figure to the script that produces it.</p><p>The C-MAPSS, NASA AMES battery and PRONOSTIA datasets are <strong>not</strong> redistributed here; <code>README.md</code> gives their sources and the expected layout. <code>pod_data.npz</code> is a 0.19 MB derived export (bearing RMS health indicators, cell discharge capacities) that lets the experiments run without the raw archives.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Le, Huy Hoang",
+      "affiliation": "R&D Department, PowerMore Ltd., Da Nang, Vietnam"
+    },
+    {
+      "name": "Nguyen, Kim-Anh",
+      "affiliation": "Faculty of Electrical Engineering, The University of Danang - University of Science and Technology, Da Nang, Vietnam"
+    }
+  ],
+  "keywords": [
+    "remaining useful life",
+    "prognostics",
+    "label design",
+    "Fisher information",
+    "degradation modelling",
+    "C-MAPSS",
+    "PRONOSTIA",
+    "lithium-ion battery"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/",
+      "scheme": "url",
+      "resource_type": "dataset"
+    }
+  ]
+}
