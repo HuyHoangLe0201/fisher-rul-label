@@ -1,0 +1,18 @@
+[{"stream_name":"stdout","time":1.182408899,"data":"data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 cpus 4\n"}
+,{"stream_name":"stdout","time":13.913671806,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":13.913717192,"data":"V33 eps on held-out training engines, C-MAPSS FD002  R_max=[90.0, 110.0, 125.0, 145.0, 175.0] seeds=[7] epochs=30 threads=4\n"}
+,{"stream_name":"stdout","time":13.91380831,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":17.617740088,"data":"seed 7: 52 engines held out, 36712 training windows, 9507 held-out windows\n"}
+,{"stream_name":"stdout","time":516.427277005,"data":"  seed 7   R_max=   90  held-out RMSE  58.21 (every window)  test RMSE  37.86  (499s)\n"}
+,{"stream_name":"stdout","time":972.21463469,"data":"  seed 7   R_max=  110  held-out RMSE  50.36 (every window)  test RMSE  31.20  (456s)\n"}
+,{"stream_name":"stdout","time":1451.250108698,"data":"  seed 7   R_max=  125  held-out RMSE  46.29 (every window)  test RMSE  28.26  (479s)\n"}
+,{"stream_name":"stdout","time":1879.974459152,"data":"  seed 7   R_max=  145  held-out RMSE  42.96 (every window)  test RMSE  26.58  (429s)\n"}
+,{"stream_name":"stdout","time":2328.122494181,"data":"  seed 7   R_max=  175  held-out RMSE  40.30 (every window)  test RMSE  26.21  (448s)\n"}
+,{"stream_name":"stdout","time":2328.122558325,"data":"done\n"}
+,{"stream_name":"stderr","time":2333.139696039,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2333.13976069,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2333.623112547,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2333.623159426,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2334.814843993,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2336.387394215,"data":"[NbConvertApp] Writing 335383 bytes to __results__.html\n"}
+]

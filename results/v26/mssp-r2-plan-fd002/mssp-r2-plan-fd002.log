@@ -1,0 +1,16 @@
+[{"stream_name":"stdout","time":8.51556098,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stderr","time":18.16053397,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /pytorch/aten/src/ATen/native/Convolution.cpp:1024.)\n"}
+,{"stream_name":"stderr","time":18.160578563,"data":"  return F.conv2d(\n"}
+,{"stream_name":"stdout","time":196.51947759,"data":"FD002 dcnn Rmax=  134 seed=42  RMSE= 31.63 (cap125  22.15)  185.0s\n"}
+,{"stream_name":"stdout","time":374.489506336,"data":"FD002 dcnn Rmax=  134 seed=7   RMSE= 31.54 (cap125  22.50)  178.0s\n"}
+,{"stream_name":"stdout","time":552.952936708,"data":"FD002 dcnn Rmax=  134 seed=13  RMSE= 31.92 (cap125  22.02)  178.5s\n"}
+,{"stream_name":"stdout","time":925.749129662,"data":"FD002 dast Rmax=  140 seed=42  RMSE= 30.49 (cap125  22.33)  371.8s\n"}
+,{"stream_name":"stdout","time":1296.794755562,"data":"FD002 dast Rmax=  140 seed=7   RMSE= 23.85 (cap125  16.94)  371.0s\n"}
+,{"stream_name":"stdout","time":1668.075600254,"data":"FD002 dast Rmax=  140 seed=13  RMSE= 30.26 (cap125  20.92)  371.3s\n"}
+,{"stream_name":"stderr","time":1673.792038878,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1673.792070898,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1674.055955849,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1674.055987317,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1674.902501795,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1676.007642929,"data":"[NbConvertApp] Writing 356237 bytes to __results__.html\n"}
+]

@@ -1,0 +1,20 @@
+FD001  mean excess over 125: held-out 1.07, label-free 10.86 | mean RUL 76 vs 86
+   LSTM held-out 120-121 | label-free 183-187, error there 21.26 (+48% on the best swept 14.38)
+   DCNN held-out 119-127 | label-free 181-203, error there 22.46 (+66% on the best swept 13.56)
+   DAST held-out 119-124 | label-free 180-195, error there 20.81 (+37% on the best swept 15.15)
+   Dual-Mixer held-out 117-122 | label-free 175-187, error there 23.96 (+58% on the best swept 15.13)
+FD003  mean excess over 125: held-out 1.56, label-free 32.40 | mean RUL 75 vs 118
+   LSTM held-out 123-125 | label-free 283-294, error there beyond the sweep
+   DCNN held-out 123-131 | label-free 280-327, error there beyond the sweep
+   DAST held-out 124-131 | label-free 288-328, error there beyond the sweep
+   Dual-Mixer held-out 122-129 | label-free 276-316, error there beyond the sweep
+FD002  mean excess over 125: held-out 7.49, label-free 11.96 | mean RUL 81 vs 89
+   LSTM held-out 142-147 | label-free 162-171, error there 26.48 (+0% on the best swept 26.43)
+   DCNN held-out 132-136 | label-free 149-155, error there 31.69 (+2% on the best swept 30.98)
+   DAST held-out 139-143 | label-free 158-165, error there 28.37 (+7% on the best swept 26.60)
+   Dual-Mixer held-out 139-147 | label-free 158-171, error there 28.46 (+2% on the best swept 27.77)
+FD004  mean excess over 125: held-out 8.69, label-free 28.27 | mean RUL 87 vs 113
+   LSTM held-out 140-146 | label-free 210-224, error there 31.83 (+12% on the best swept 28.46)
+   DCNN held-out 127-134 | label-free 183-197, error there 45.88 (+36% on the best swept 33.83)
+   DAST held-out 139-143 | label-free 208-217, error there 33.89 (+17% on the best swept 29.06)
+   Dual-Mixer held-out 142-145 | label-free 214-220, error there 35.39 (+24% on the best swept 28.55)

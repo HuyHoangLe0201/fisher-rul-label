@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":17.501334334,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":151.59770029,"data":"FD003 dastc Rmax=  128 seed=42  RMSE= 14.65 (cap125  13.93, train   3.47, pred  77.7+-41.4)  131.5s\n"}
+,{"stream_name":"stdout","time":275.475404506,"data":"FD003 dastc Rmax=  128 seed=7   RMSE= 13.63 (cap125  12.64, train   3.44, pred  78.5+-40.3)  123.9s\n"}
+,{"stream_name":"stdout","time":399.577542666,"data":"FD003 dastc Rmax=  128 seed=13  RMSE= 12.29 (cap125  11.05, train   3.21, pred  76.2+-40.1)  124.1s\n"}
+,{"stream_name":"stdout","time":681.820120398,"data":"FD002 dastc Rmax=  141 seed=42  RMSE= 29.12 (cap125  18.86, train  11.16, pred  69.2+-42.3)  279.5s\n"}
+,{"stream_name":"stdout","time":961.552527191,"data":"FD002 dastc Rmax=  141 seed=7   RMSE= 32.05 (cap125  21.19, train  13.94, pred  63.9+-41.5)  279.7s\n"}
+,{"stream_name":"stdout","time":1241.105510709,"data":"FD002 dastc Rmax=  141 seed=13  RMSE= 29.16 (cap125  20.85, train  10.32, pred  77.6+-46.0)  279.6s\n"}
+,{"stream_name":"stderr","time":1249.559992424,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1249.560018398,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1250.007078502,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1250.007144619,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1250.990701513,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1252.428197012,"data":"[NbConvertApp] Writing 379333 bytes to __results__.html\n"}
+]

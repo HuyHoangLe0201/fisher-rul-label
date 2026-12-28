@@ -1,0 +1,30 @@
+[{"stream_name":"stdout","time":0.828567761,"data":"data /kaggle/input/cmapss-mssp-r2 cpus 4\n"}
+,{"stream_name":"stdout","time":9.265113663,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":9.265152003,"data":"V33 eps on held-out training engines, C-MAPSS FD003  R_max=[90.0, 110.0, 125.0, 145.0, 175.0] seeds=[42, 7, 13] epochs=30 threads=4\n"}
+,{"stream_name":"stdout","time":9.265158052,"data":"==============================================================================\n"}
+,{"stream_name":"stdout","time":10.823226668,"data":"seed 42: 20 engines held out, 17507 training windows, 4313 held-out windows\n"}
+,{"stream_name":"stdout","time":192.28972324,"data":"  seed 42  R_max=   90  held-out RMSE 107.53 (every window)  test RMSE  23.02  (182s)\n"}
+,{"stream_name":"stdout","time":368.32117703,"data":"  seed 42  R_max=  110  held-out RMSE  97.48 (every window)  test RMSE  16.41  (176s)\n"}
+,{"stream_name":"stdout","time":547.490996426,"data":"  seed 42  R_max=  125  held-out RMSE  90.78 (every window)  test RMSE  14.74  (179s)\n"}
+,{"stream_name":"stdout","time":725.271718746,"data":"  seed 42  R_max=  145  held-out RMSE  82.79 (every window)  test RMSE  16.42  (178s)\n"}
+,{"stream_name":"stdout","time":898.805546075,"data":"  seed 42  R_max=  175  held-out RMSE  73.44 (every window)  test RMSE  22.11  (174s)\n"}
+,{"stream_name":"stdout","time":899.098397548,"data":"seed 7: 20 engines held out, 17779 training windows, 4041 held-out windows\n"}
+,{"stream_name":"stdout","time":1071.705557098,"data":"  seed 7   R_max=   90  held-out RMSE  65.69 (every window)  test RMSE  23.30  (173s)\n"}
+,{"stream_name":"stdout","time":1258.266484415,"data":"  seed 7   R_max=  110  held-out RMSE  55.59 (every window)  test RMSE  16.42  (187s)\n"}
+,{"stream_name":"stdout","time":1443.197109169,"data":"  seed 7   R_max=  125  held-out RMSE  49.45 (every window)  test RMSE  15.17  (185s)\n"}
+,{"stream_name":"stdout","time":1619.664685576,"data":"  seed 7   R_max=  145  held-out RMSE  43.21 (every window)  test RMSE  17.19  (176s)\n"}
+,{"stream_name":"stdout","time":1794.345956884,"data":"  seed 7   R_max=  175  held-out RMSE  37.57 (every window)  test RMSE  21.54  (175s)\n"}
+,{"stream_name":"stdout","time":1794.633110581,"data":"seed 13: 20 engines held out, 17180 training windows, 4640 held-out windows\n"}
+,{"stream_name":"stdout","time":1966.512430239,"data":"  seed 13  R_max=   90  held-out RMSE 103.49 (every window)  test RMSE  22.92  (172s)\n"}
+,{"stream_name":"stdout","time":2139.981150094,"data":"  seed 13  R_max=  110  held-out RMSE  92.51 (every window)  test RMSE  16.14  (174s)\n"}
+,{"stream_name":"stdout","time":2313.232834624,"data":"  seed 13  R_max=  125  held-out RMSE  85.13 (every window)  test RMSE  14.78  (173s)\n"}
+,{"stream_name":"stdout","time":2486.810729456,"data":"  seed 13  R_max=  145  held-out RMSE  76.43 (every window)  test RMSE  16.63  (174s)\n"}
+,{"stream_name":"stdout","time":2656.271223037,"data":"  seed 13  R_max=  175  held-out RMSE  65.71 (every window)  test RMSE  21.61  (170s)\n"}
+,{"stream_name":"stdout","time":2656.271280079,"data":"done\n"}
+,{"stream_name":"stderr","time":2660.091268456,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2660.091321947,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2660.417688491,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2660.417721317,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2661.414711403,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2662.635965309,"data":"[NbConvertApp] Writing 335392 bytes to __results__.html\n"}
+]

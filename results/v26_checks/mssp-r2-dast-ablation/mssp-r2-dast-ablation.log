@@ -1,0 +1,23 @@
+[{"stream_name":"stdout","time":10.269434258,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":151.125286918,"data":"FD001 dast Rmax=  125 seed=42  RMSE= 15.34 (cap125  14.68)  139.6s\n"}
+,{"stream_name":"stdout","time":290.148608006,"data":"FD001 dast Rmax=  125 seed=7   RMSE= 15.51 (cap125  14.39)  139.0s\n"}
+,{"stream_name":"stdout","time":429.540882877,"data":"FD001 dast Rmax=  125 seed=13  RMSE= 15.59 (cap125  14.95)  139.4s\n"}
+,{"stream_name":"stdout","time":532.459312207,"data":"FD001 dastc Rmax=  125 seed=42  RMSE= 16.63 (cap125  15.76)  101.8s\n"}
+,{"stream_name":"stdout","time":633.815500636,"data":"FD001 dastc Rmax=  125 seed=7   RMSE= 15.46 (cap125  14.34)  101.4s\n"}
+,{"stream_name":"stdout","time":735.17408798,"data":"FD001 dastc Rmax=  125 seed=13  RMSE= 15.40 (cap125  14.70)  101.4s\n"}
+,{"stream_name":"stdout","time":874.768423493,"data":"FD001 dast_norm Rmax=  125 seed=42  RMSE= 15.23 (cap125  14.67)  139.3s\n"}
+,{"stream_name":"stdout","time":1014.260291204,"data":"FD001 dast_norm Rmax=  125 seed=7   RMSE= 15.49 (cap125  14.63)  139.5s\n"}
+,{"stream_name":"stdout","time":1154.093446643,"data":"FD001 dast_norm Rmax=  125 seed=13  RMSE= 15.48 (cap125  14.96)  139.8s\n"}
+,{"stream_name":"stdout","time":1287.398579083,"data":"FD001 dast_nodrop Rmax=  125 seed=42  RMSE= 14.78 (cap125  13.89)  133.0s\n"}
+,{"stream_name":"stdout","time":1420.3677373,"data":"FD001 dast_nodrop Rmax=  125 seed=7   RMSE= 14.50 (cap125  13.45)  133.0s\n"}
+,{"stream_name":"stdout","time":1553.360836139,"data":"FD001 dast_nodrop Rmax=  125 seed=13  RMSE= 16.31 (cap125  15.41)  133.0s\n"}
+,{"stream_name":"stdout","time":1664.372643485,"data":"FD001 dast_rows Rmax=  125 seed=42  RMSE= 14.86 (cap125  14.05)  110.7s\n"}
+,{"stream_name":"stdout","time":1775.071558451,"data":"FD001 dast_rows Rmax=  125 seed=7   RMSE= 15.34 (cap125  14.93)  110.7s\n"}
+,{"stream_name":"stdout","time":1885.496504418,"data":"FD001 dast_rows Rmax=  125 seed=13  RMSE= 16.10 (cap125  15.67)  110.4s\n"}
+,{"stream_name":"stderr","time":1891.378200113,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1891.378228412,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1891.68126682,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1891.681288208,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1892.519629242,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1893.631588379,"data":"[NbConvertApp] Writing 375540 bytes to __results__.html\n"}
+]

@@ -1,0 +1,17 @@
+[{"stream_name":"stdout","time":11.439710959,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":50.739857591,"data":"FD001 dmix Rmax=  119 seed=42  RMSE= 15.50 (cap125  14.15, train  10.79, pred  74.1+-38.5)   37.9s, 38 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":93.624707824,"data":"FD001 dmix Rmax=  119 seed=7   RMSE= 14.76 (cap125  13.16, train   9.61, pred  74.8+-37.9)   42.9s, 51 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":141.429961383,"data":"FD001 dmix Rmax=  119 seed=13  RMSE= 14.75 (cap125  13.27, train  10.10, pred  75.3+-39.5)   47.8s, 56 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":191.507701161,"data":"FD003 dmix Rmax=  126 seed=42  RMSE= 15.52 (cap125  13.98, train  11.51, pred  75.6+-40.9)   48.6s, 46 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":227.475726813,"data":"FD003 dmix Rmax=  126 seed=7   RMSE= 15.63 (cap125  14.03, train  11.22, pred  76.6+-39.2)   36.0s, 34 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":263.389583243,"data":"FD003 dmix Rmax=  126 seed=13  RMSE= 15.46 (cap125  14.47, train  11.37, pred  77.2+-40.5)   35.9s, 34 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":304.997739424,"data":"FD002 dmix Rmax=  143 seed=42  RMSE= 28.49 (cap125  19.21, train  23.51, pred  77.5+-42.2)   38.0s, 17 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":351.600036727,"data":"FD002 dmix Rmax=  143 seed=7   RMSE= 27.69 (cap125  19.28, train  22.70, pred  80.3+-42.8)   46.6s, 21 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":433.674956839,"data":"FD002 dmix Rmax=  143 seed=13  RMSE= 27.29 (cap125  19.84, train  21.08, pred  82.5+-43.1)   82.1s, 37 epochs, paper score nan\n"}
+,{"stream_name":"stderr","time":439.71609217,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":439.71611642,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":440.031784553,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":440.031809613,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":440.906143771,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":442.085958677,"data":"[NbConvertApp] Writing 422911 bytes to __results__.html\n"}
+]

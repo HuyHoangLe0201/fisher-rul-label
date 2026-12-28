@@ -1,0 +1,67 @@
+==============================================================================
+V31 heteroscedastic simulation with the full Fisher information  beta=3.0 sigma0=0.03 c=[0.0, 4.0, 16.0, 64.0] seeds=[42, 7, 13] epochs=40 arms=['linear', 'physics', 'fisher', 'fisher_full']
+==============================================================================
+--- c=0.0    ||g*-y*|| = 0.0000  ||g*_full-y*|| = 0.0000  ||g*_full-g*|| = 0.0000   spread term exceeds level term for tau < 0.000
+    linear       s42   rmse_tau=0.0333 rmse_label=0.0333 beats=100% (268.9s)
+    physics      s42   rmse_tau=0.0537 rmse_label=0.0160 beats=100% (287.5s)
+    fisher       s42   rmse_tau=0.0538 rmse_label=0.0160 beats=100% (222.4s)
+    fisher_full  s42   rmse_tau=0.0538 rmse_label=0.0160 beats=100% (263.5s)
+    linear       s7    rmse_tau=0.0368 rmse_label=0.0368 beats=100% (270.1s)
+    physics      s7    rmse_tau=0.0537 rmse_label=0.0155 beats=100% (331.6s)
+    fisher       s7    rmse_tau=0.0537 rmse_label=0.0155 beats=100% (297.5s)
+    fisher_full  s7    rmse_tau=0.0537 rmse_label=0.0155 beats=100% (329.1s)
+    linear       s13   rmse_tau=0.0348 rmse_label=0.0348 beats=100% (282.0s)
+    physics      s13   rmse_tau=0.0510 rmse_label=0.0158 beats=100% (219.9s)
+    fisher       s13   rmse_tau=0.0510 rmse_label=0.0158 beats=100% (421.4s)
+    fisher_full  s13   rmse_tau=0.0510 rmse_label=0.0158 beats=100% (159.3s)
+--- c=4.0    ||g*-y*|| = 0.0469  ||g*_full-y*|| = 0.0482  ||g*_full-g*|| = 0.0015   spread term exceeds level term for tau < 0.057
+    linear       s42   rmse_tau=0.0348 rmse_label=0.0348 beats=100% (156.8s)
+    physics      s42   rmse_tau=0.0548 rmse_label=0.0181 beats=100% (191.7s)
+    fisher       s42   rmse_tau=0.0479 rmse_label=0.0196 beats=100% (209.0s)
+    fisher_full  s42   rmse_tau=0.0474 rmse_label=0.0196 beats=100% (191.4s)
+    linear       s7    rmse_tau=0.0385 rmse_label=0.0385 beats=100% (120.1s)
+    physics      s7    rmse_tau=0.0549 rmse_label=0.0179 beats=100% (103.3s)
+    fisher       s7    rmse_tau=0.0485 rmse_label=0.0195 beats=100% (115.1s)
+    fisher_full  s7    rmse_tau=0.0479 rmse_label=0.0195 beats=100% (98.8s)
+    linear       s13   rmse_tau=0.0361 rmse_label=0.0361 beats=100% (103.3s)
+    physics      s13   rmse_tau=0.0521 rmse_label=0.0177 beats=100% (117.1s)
+    fisher       s13   rmse_tau=0.0454 rmse_label=0.0192 beats=100% (122.3s)
+    fisher_full  s13   rmse_tau=0.0448 rmse_label=0.0192 beats=100% (133.0s)
+--- c=16.0   ||g*-y*|| = 0.0714  ||g*_full-y*|| = 0.0863  ||g*_full-g*|| = 0.0170   spread term exceeds level term for tau < 0.183
+    linear       s42   rmse_tau=0.0388 rmse_label=0.0388 beats=100% (117.4s)
+    physics      s42   rmse_tau=0.0578 rmse_label=0.0237 beats=100% (115.8s)
+    fisher       s42   rmse_tau=0.0479 rmse_label=0.0264 beats=100% (117.4s)
+    fisher_full  s42   rmse_tau=0.0447 rmse_label=0.0269 beats=100% (118.6s)
+    linear       s7    rmse_tau=0.0429 rmse_label=0.0429 beats=100% (129.1s)
+    physics      s7    rmse_tau=0.0588 rmse_label=0.0237 beats=100% (130.3s)
+    fisher       s7    rmse_tau=0.0490 rmse_label=0.0265 beats=100% (133.4s)
+    fisher_full  s7    rmse_tau=0.0463 rmse_label=0.0274 beats=100% (139.2s)
+    linear       s13   rmse_tau=0.0395 rmse_label=0.0395 beats=100% (144.0s)
+    physics      s13   rmse_tau=0.0550 rmse_label=0.0223 beats=100% (139.6s)
+    fisher       s13   rmse_tau=0.0457 rmse_label=0.0250 beats=100% (156.9s)
+    fisher_full  s13   rmse_tau=0.0428 rmse_label=0.0258 beats=100% (152.1s)
+--- c=64.0   ||g*-y*|| = 0.0865  ||g*_full-y*|| = 0.1711  ||g*_full-g*|| = 0.0910   spread term exceeds level term for tau < 0.325
+    linear       s42   rmse_tau=0.0444 rmse_label=0.0444 beats=100% (131.4s)
+    physics      s42   rmse_tau=0.0666 rmse_label=0.0378 beats=100% (139.3s)
+    fisher       s42   rmse_tau=0.0546 rmse_label=0.0399 beats=100% (147.7s)
+    fisher_full  s42   rmse_tau=0.0484 rmse_label=0.0425 beats=100% (1210.3s)
+    linear       s7    rmse_tau=0.0471 rmse_label=0.0471 beats=100% (159.7s)
+    physics      s7    rmse_tau=0.0687 rmse_label=0.0376 beats=100% (159.0s)
+    fisher       s7    rmse_tau=0.0578 rmse_label=0.0406 beats=100% (160.0s)
+    fisher_full  s7    rmse_tau=0.0496 rmse_label=0.0430 beats=100% (158.7s)
+    linear       s13   rmse_tau=0.0419 rmse_label=0.0419 beats=100% (168.2s)
+    physics      s13   rmse_tau=0.0646 rmse_label=0.0342 beats=100% (168.4s)
+    fisher       s13   rmse_tau=0.0533 rmse_label=0.0370 beats=100% (168.5s)
+    fisher_full  s13   rmse_tau=0.0459 rmse_label=0.0395 beats=100% (167.9s)
+
+total 9548s -> D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\IEEE_Trans.Label\MSSP_1st_round\experiments\results\v31_runs.csv
+==============================================================================
+V31: label-invariant error by arm, mean over three seeds
+==============================================================================
+      c       linear      physics       fisher  fisher_full
+      0       0.0350       0.0528       0.0528       0.0528
+      4       0.0365       0.0539       0.0472       0.0467
+     16       0.0404       0.0572       0.0475       0.0446
+     64       0.0445       0.0666       0.0552       0.0479
+
+  reproduction of v17 on 36 common runs: largest difference 0.00e+00

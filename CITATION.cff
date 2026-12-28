@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use fisher-rul-label or the MSSP26-2154 reproducibility package, please cite both the software archive and the manuscript."
+title: "fisher-rul-label: Fisher Information-Guided Label Design for Remaining Useful Life Prediction"
+type: software
+version: 2.0.0
+date-released: 2026-12-28
+license: MIT
+doi: 10.5281/zenodo.22069298
+repository-code: "https://github.com/HuyHoangLe0201/fisher-rul-label"
+url: "https://doi.org/10.5281/zenodo.22069298"
+authors:
+  - family-names: Le
+    given-names: Huy Hoang
+    affiliation: "R&D Department, PowerMore Ltd., Da Nang, Vietnam"
+    orcid: "https://orcid.org/0009-0009-2138-5468"
+  - family-names: Nguyen
+    given-names: Kim-Anh
+    affiliation: "Faculty of Electrical Engineering, The University of Danang - University of Science and Technology, Da Nang, Vietnam"
+    orcid: "https://orcid.org/0000-0003-3408-847X"
+keywords:
+  - remaining useful life
+  - prognostics
+  - label design
+  - Fisher information
+  - degradation modelling
+  - C-MAPSS
+  - PRONOSTIA
+  - lithium-ion battery
+preferred-citation:
+  type: article
+  title: "Fisher Information-Guided Label Design for Remaining Useful Life Prediction: Closing the Gap Between Degradation Physics and Learning Targets"
+  authors:
+    - family-names: Le
+      given-names: Huy Hoang
+      orcid: "https://orcid.org/0009-0009-2138-5468"
+    - family-names: Nguyen
+      given-names: Kim-Anh
+      orcid: "https://orcid.org/0000-0003-3408-847X"
+  journal: "Mechanical Systems and Signal Processing"
+  notes: "Manuscript MSSP26-2154 (Revision 2)"
+  year: 2026

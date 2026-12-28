@@ -1,0 +1,29 @@
+[{"stream_name":"stdout","time":17.388668991,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":330.149295439,"data":"FD002 dastc Rmax=   90 seed=42  RMSE= 38.13 (cap125  23.61, train   3.75, pred  60.7+-32.0)  308.4s\n"}
+,{"stream_name":"stdout","time":633.790640843,"data":"FD002 dastc Rmax=   90 seed=7   RMSE= 35.41 (cap125  20.31, train   4.80, pred  64.6+-30.8)  303.6s\n"}
+,{"stream_name":"stdout","time":937.290448247,"data":"FD002 dastc Rmax=   90 seed=13  RMSE= 39.78 (cap125  24.95, train   4.63, pred  61.5+-29.1)  303.5s\n"}
+,{"stream_name":"stdout","time":1240.914133477,"data":"FD002 dastc Rmax=  103 seed=42  RMSE= 32.01 (cap125  17.65, train   5.18, pred  67.4+-35.0)  303.6s\n"}
+,{"stream_name":"stdout","time":1544.42727181,"data":"FD002 dastc Rmax=  103 seed=7   RMSE= 34.95 (cap125  21.11, train   8.45, pred  60.8+-34.3)  303.5s\n"}
+,{"stream_name":"stdout","time":1848.034172039,"data":"FD002 dastc Rmax=  103 seed=13  RMSE= 36.00 (cap125  21.68, train   5.11, pred  64.3+-33.1)  303.6s\n"}
+,{"stream_name":"stdout","time":2151.660925221,"data":"FD002 dastc Rmax=  110 seed=42  RMSE= 28.74 (cap125  15.31, train   7.03, pred  72.1+-38.1)  303.6s\n"}
+,{"stream_name":"stdout","time":2455.287686635,"data":"FD002 dastc Rmax=  110 seed=7   RMSE= 33.28 (cap125  20.37, train   8.82, pred  63.2+-37.2)  303.6s\n"}
+,{"stream_name":"stdout","time":2758.952502114,"data":"FD002 dastc Rmax=  110 seed=13  RMSE= 34.23 (cap125  20.99, train   8.52, pred  63.1+-35.5)  303.7s\n"}
+,{"stream_name":"stdout","time":3062.459265158,"data":"FD002 dastc Rmax=  145 seed=42  RMSE= 25.52 (cap125  20.02, train  12.14, pred  83.4+-46.0)  303.5s\n"}
+,{"stream_name":"stdout","time":3366.057436217,"data":"FD002 dastc Rmax=  145 seed=7   RMSE= 25.98 (cap125  19.38, train   7.89, pred  77.9+-47.0)  303.6s\n"}
+,{"stream_name":"stdout","time":3669.687467356,"data":"FD002 dastc Rmax=  145 seed=13  RMSE= 28.29 (cap125  19.68, train   7.46, pred  73.1+-44.6)  303.6s\n"}
+,{"stream_name":"stdout","time":3973.257015643,"data":"FD002 dastc Rmax=  175 seed=42  RMSE= 30.02 (cap125  25.25, train   9.78, pred  78.6+-51.3)  303.6s\n"}
+,{"stream_name":"stdout","time":4276.773441728,"data":"FD002 dastc Rmax=  175 seed=7   RMSE= 29.57 (cap125  24.61, train   9.51, pred  74.9+-51.0)  303.5s\n"}
+,{"stream_name":"stdout","time":4580.272550115,"data":"FD002 dastc Rmax=  175 seed=13  RMSE= 29.85 (cap125  24.39, train   9.09, pred  78.3+-47.6)  303.5s\n"}
+,{"stream_name":"stdout","time":4883.781050303,"data":"FD002 dastc Rmax=  200 seed=42  RMSE= 30.71 (cap125  28.04, train  10.42, pred  81.3+-53.7)  303.5s\n"}
+,{"stream_name":"stdout","time":5187.292198149,"data":"FD002 dastc Rmax=  200 seed=7   RMSE= 28.54 (cap125  23.51, train  10.25, pred  74.5+-49.2)  303.5s\n"}
+,{"stream_name":"stdout","time":5490.777935992,"data":"FD002 dastc Rmax=  200 seed=13  RMSE= 33.82 (cap125  29.83, train  10.13, pred  76.1+-53.5)  303.5s\n"}
+,{"stream_name":"stdout","time":5794.407313303,"data":"FD002 dastc Rmax=  250 seed=42  RMSE= 28.05 (cap125  22.57, train  12.02, pred  78.3+-47.3)  303.6s\n"}
+,{"stream_name":"stdout","time":6098.010909382,"data":"FD002 dastc Rmax=  250 seed=7   RMSE= 28.95 (cap125  26.80, train  10.65, pred  78.8+-53.4)  303.6s\n"}
+,{"stream_name":"stdout","time":6401.492419955,"data":"FD002 dastc Rmax=  250 seed=13  RMSE= 35.38 (cap125  27.16, train  14.45, pred  66.2+-46.3)  303.5s\n"}
+,{"stream_name":"stderr","time":6410.118095188,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6410.118121291,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6410.575780489,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6410.575817253,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6411.581794082,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6413.005877932,"data":"[NbConvertApp] Writing 379300 bytes to __results__.html\n"}
+]

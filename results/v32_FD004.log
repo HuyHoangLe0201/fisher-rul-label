@@ -1,0 +1,19 @@
+==============================================================================
+V32 C-MAPSS FD004 LSTM with per-engine predictions  R_max=[125.0, 143.0, 145.0] seeds=[42, 7, 13] epochs=30
+==============================================================================
+  54028 training windows, 248 test engines
+
+  R_max= 125.0 s42   RMSE= 30.5658  the run it repeats  30.5658  difference +0.00e+00  (886.5s)
+  R_max= 125.0 s7    RMSE= 30.5091  the run it repeats  30.5091  difference -3.55e-15  (687.5s)
+  R_max= 125.0 s13   RMSE= 30.3186  the run it repeats  30.3186  difference +0.00e+00  (687.9s)
+  R_max= 143.0 s42   RMSE= 28.5190  the run it repeats  28.5190  difference +0.00e+00  (634.4s)
+  R_max= 143.0 s7    RMSE= 28.5752  the run it repeats  28.5752  difference +3.55e-15  (617.1s)
+  R_max= 143.0 s13   RMSE= 28.2777  the run it repeats  28.2777  difference +0.00e+00  (615.8s)
+  R_max= 145.0 s42   RMSE= 28.5496  the run it repeats  28.5496  difference -3.55e-15  (617.8s)
+  R_max= 145.0 s7    RMSE= 28.5247  the run it repeats  28.5247  difference +0.00e+00  (614.6s)
+  R_max= 145.0 s13   RMSE= 28.2931  the run it repeats  28.2931  difference +0.00e+00  (629.4s)
+          rmse      ref  n
+rmax                      
+125.0  30.4645  30.4645  3
+143.0  28.4573  28.4573  3
+145.0  28.4558  28.4558  3

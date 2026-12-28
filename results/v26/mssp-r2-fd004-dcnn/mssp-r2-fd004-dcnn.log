@@ -1,0 +1,37 @@
+[{"stream_name":"stdout","time":9.608359717999999,"data":"device cuda | data /kaggle/input/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stderr","time":18.898061548,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /pytorch/aten/src/ATen/native/Convolution.cpp:1024.)\n"}
+,{"stream_name":"stderr","time":18.898095788,"data":"  return F.conv2d(\n"}
+,{"stream_name":"stdout","time":196.440508674,"data":"FD004 dcnn Rmax=   87 seed=42  RMSE= 44.26 (cap125  29.17)  183.9s\n"}
+,{"stream_name":"stdout","time":372.770181357,"data":"FD004 dcnn Rmax=   87 seed=7   RMSE= 43.11 (cap125  27.55)  176.3s\n"}
+,{"stream_name":"stdout","time":549.374071332,"data":"FD004 dcnn Rmax=   87 seed=13  RMSE= 43.78 (cap125  28.61)  176.6s\n"}
+,{"stream_name":"stdout","time":727.128068066,"data":"FD004 dcnn Rmax=   90 seed=42  RMSE= 43.01 (cap125  28.00)  177.8s\n"}
+,{"stream_name":"stdout","time":905.307850633,"data":"FD004 dcnn Rmax=   90 seed=7   RMSE= 42.66 (cap125  27.64)  178.2s\n"}
+,{"stream_name":"stdout","time":1083.154846712,"data":"FD004 dcnn Rmax=   90 seed=13  RMSE= 43.70 (cap125  28.94)  177.8s\n"}
+,{"stream_name":"stdout","time":1259.520132267,"data":"FD004 dcnn Rmax=  110 seed=42  RMSE= 38.99 (cap125  26.81)  176.4s\n"}
+,{"stream_name":"stdout","time":1436.148822361,"data":"FD004 dcnn Rmax=  110 seed=7   RMSE= 38.34 (cap125  25.70)  176.6s\n"}
+,{"stream_name":"stdout","time":1612.985658405,"data":"FD004 dcnn Rmax=  110 seed=13  RMSE= 38.66 (cap125  26.11)  176.8s\n"}
+,{"stream_name":"stdout","time":1790.185370227,"data":"FD004 dcnn Rmax=  125 seed=42  RMSE= 37.67 (cap125  27.67)  177.2s\n"}
+,{"stream_name":"stdout","time":1967.862929244,"data":"FD004 dcnn Rmax=  125 seed=7   RMSE= 35.69 (cap125  25.64)  177.7s\n"}
+,{"stream_name":"stdout","time":2145.025304386,"data":"FD004 dcnn Rmax=  125 seed=13  RMSE= 34.16 (cap125  23.38)  177.2s\n"}
+,{"stream_name":"stdout","time":2322.365309274,"data":"FD004 dcnn Rmax=  143 seed=42  RMSE= 34.67 (cap125  27.81)  177.3s\n"}
+,{"stream_name":"stdout","time":2499.409396753,"data":"FD004 dcnn Rmax=  143 seed=7   RMSE= 32.90 (cap125  25.42)  177.0s\n"}
+,{"stream_name":"stdout","time":2675.564877426,"data":"FD004 dcnn Rmax=  143 seed=13  RMSE= 35.43 (cap125  28.59)  176.2s\n"}
+,{"stream_name":"stdout","time":2853.070620467,"data":"FD004 dcnn Rmax=  145 seed=42  RMSE= 33.93 (cap125  26.91)  177.5s\n"}
+,{"stream_name":"stdout","time":3030.597730543,"data":"FD004 dcnn Rmax=  145 seed=7   RMSE= 33.69 (cap125  26.97)  177.5s\n"}
+,{"stream_name":"stdout","time":3209.250407493,"data":"FD004 dcnn Rmax=  145 seed=13  RMSE= 33.86 (cap125  27.31)  178.7s\n"}
+,{"stream_name":"stdout","time":3388.035940459,"data":"FD004 dcnn Rmax=  175 seed=42  RMSE= 36.04 (cap125  33.72)  178.8s\n"}
+,{"stream_name":"stdout","time":3566.366329659,"data":"FD004 dcnn Rmax=  175 seed=7   RMSE= 58.96 (cap125  53.08)  178.3s\n"}
+,{"stream_name":"stdout","time":3744.090618152,"data":"FD004 dcnn Rmax=  175 seed=13  RMSE= 37.56 (cap125  35.11)  177.7s\n"}
+,{"stream_name":"stdout","time":3921.116709085,"data":"FD004 dcnn Rmax=  200 seed=42  RMSE= 38.55 (cap125  38.82)  177.0s\n"}
+,{"stream_name":"stdout","time":4097.975422061,"data":"FD004 dcnn Rmax=  200 seed=7   RMSE= 61.39 (cap125  56.66)  176.9s\n"}
+,{"stream_name":"stdout","time":4274.636879945,"data":"FD004 dcnn Rmax=  200 seed=13  RMSE= 40.99 (cap125  40.61)  176.7s\n"}
+,{"stream_name":"stdout","time":4451.388088033,"data":"FD004 dcnn Rmax=  250 seed=42  RMSE= 43.32 (cap125  44.72)  176.7s\n"}
+,{"stream_name":"stdout","time":4627.820921396,"data":"FD004 dcnn Rmax=  250 seed=7   RMSE= 64.95 (cap125  61.50)  176.4s\n"}
+,{"stream_name":"stdout","time":4804.803831284,"data":"FD004 dcnn Rmax=  250 seed=13  RMSE= 41.75 (cap125  43.51)  177.0s\n"}
+,{"stream_name":"stderr","time":4811.157750429,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4811.157772835,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4811.474016379,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4811.474043616,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4812.305585148,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4813.399036448,"data":"[NbConvertApp] Writing 356212 bytes to __results__.html\n"}
+]

@@ -1,0 +1,49 @@
+V33/V34 PRE-REGISTRATION -- eps of equation (20) from held-out training engines
+written before any v33 run had finished, 2026-10-14
+
+QUESTION
+--------
+Section 7.3 solves eps^2 Rmax = E[(R - Rmax)_+] with eps read from errors measured on the
+test engines and R distributed as the remaining life of the test engines. Can eps be measured
+without the test engines, and does the horizon the condition then returns still lie near the
+measured optimum?
+
+DESIGN (v33)
+------------
+For each subset FD001-FD004 and each seed 42, 7, 13, a fifth of the training engines is drawn
+at random (numpy default_rng(seed), 20/52/20/50 engines) and held out. The LSTM of Table 6
+(window 30, 30 epochs, the same network, schedule and seed) is trained on the other four
+fifths at each calibration horizon 90, 110, 125, 145 and 175 cycles; scaling statistics and
+channels come from the four fifths. Every window of every held-out engine is predicted. The
+test engines are predicted by the same models, for comparison only.
+
+ANALYSIS (v34), fixed now
+-------------------------
+eps(h) = sqrt(MSE - floor^2) / h on a set of scoring points of the held-out engines, where
+floor^2 is the mean of ((R - min(R, h))^2) over the same points; computed per seed, averaged
+over the three seeds.
+
+PRIMARY scoring set ("matched"): for every test engine j with remaining life r_j, the window
+of each held-out engine that ends r_j cycles before its failure, where it has one. The scoring
+points then follow the distribution of remaining life that (20) takes; no error measured on a
+test engine enters.
+
+(20) is solved, as in Section 7.3, with R distributed as the test engines' remaining life, at
+each calibration horizon; the range over the five is reported, rounded outward, and its
+midpoint rounded to a whole cycle is THE horizon of this procedure. If it is not a horizon
+already trained on the full training set (Table 6, v27), the LSTM is trained there on the full
+training set with seeds 42, 7, 13 and scored on the test engines, as every cell of Table 6 is.
+
+SECONDARY, reported whatever they show: scoring at every window of the held-out engines;
+scoring at the windows with R <= h; and the procedure with no test label at all, in which both
+the scoring points and the distribution in (20) are v30's distribution estimated from the
+training lifetimes, conditioned on the cycles each test engine has been observed for.
+
+WHAT WOULD COUNT AS A RESULT EITHER WAY
+---------------------------------------
+The horizon from held-out eps is compared with (i) the horizon from test eps (Section 7.3:
+120-122, 123-126, 141-147, 140-147 on FD001/FD003/FD002/FD004), (ii) the measured optimum
+(125, 125, 175, 145) and (iii) the convention (125). Its test error is compared with the error
+at the convention and at the best swept horizon, with an interval from resampling the test
+engines (v35). The result is reported as it comes out, including if the held-out eps moves the
+horizon away from the optimum.

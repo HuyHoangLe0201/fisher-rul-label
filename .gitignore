@@ -2,3 +2,12 @@ __pycache__/
 *.pyc
 _cache/
 .DS_Store
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.whl
+data/

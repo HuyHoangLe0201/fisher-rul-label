@@ -1,0 +1,47 @@
+[{"stream_name":"stdout","time":11.40245218,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":75.112938399,"data":"FD001 dmix Rmax=   78 seed=42  RMSE= 27.17 (cap125  24.95, train   4.45, pred  58.0+-25.4)   61.9s, 64 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":119.425842484,"data":"FD001 dmix Rmax=   78 seed=7   RMSE= 27.40 (cap125  25.19, train   4.39, pred  57.7+-25.7)   44.3s, 49 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":181.319625614,"data":"FD001 dmix Rmax=   78 seed=13  RMSE= 27.23 (cap125  25.05, train   4.34, pred  58.1+-25.4)   61.9s, 70 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":239.063918844,"data":"FD001 dmix Rmax=   90 seed=42  RMSE= 20.96 (cap125  18.68, train   5.88, pred  64.4+-30.5)   57.7s, 65 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":279.093010862,"data":"FD001 dmix Rmax=   90 seed=7   RMSE= 21.71 (cap125  19.43, train   5.88, pred  63.3+-29.6)   40.0s, 45 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":341.468402065,"data":"FD001 dmix Rmax=   90 seed=13  RMSE= 21.20 (cap125  18.95, train   5.68, pred  63.7+-30.1)   62.4s, 70 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":391.093468861,"data":"FD001 dmix Rmax=  110 seed=42  RMSE= 15.98 (cap125  14.00, train   8.95, pred  71.3+-36.7)   49.6s, 56 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":432.702387376,"data":"FD001 dmix Rmax=  110 seed=7   RMSE= 15.65 (cap125  13.63, train   8.59, pred  71.4+-35.5)   41.6s, 47 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":482.362397695,"data":"FD001 dmix Rmax=  110 seed=13  RMSE= 15.09 (cap125  13.18, train   8.80, pred  72.5+-36.9)   49.7s, 56 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":521.415285087,"data":"FD001 dmix Rmax=  121 seed=42  RMSE= 15.67 (cap125  14.31, train  11.19, pred  75.9+-39.6)   39.1s, 44 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":561.311028441,"data":"FD001 dmix Rmax=  121 seed=7   RMSE= 14.89 (cap125  13.42, train  10.23, pred  75.1+-39.2)   39.9s, 45 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":611.061496626,"data":"FD001 dmix Rmax=  121 seed=13  RMSE= 14.83 (cap125  13.44, train  10.39, pred  75.9+-40.0)   49.7s, 56 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":642.207353732,"data":"FD001 dmix Rmax=  145 seed=42  RMSE= 19.23 (cap125  18.95, train  15.74, pred  81.8+-45.9)   31.1s, 35 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":663.646997731,"data":"FD001 dmix Rmax=  145 seed=7   RMSE= 17.56 (cap125  17.26, train  15.80, pred  79.9+-44.9)   21.4s, 24 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":703.651917995,"data":"FD001 dmix Rmax=  145 seed=13  RMSE= 18.44 (cap125  18.21, train  14.86, pred  82.2+-46.2)   40.0s, 45 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":733.944669323,"data":"FD001 dmix Rmax=  175 seed=42  RMSE= 23.88 (cap125  24.08, train  20.05, pred  87.0+-49.4)   30.3s, 34 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":759.803650788,"data":"FD001 dmix Rmax=  175 seed=7   RMSE= 24.05 (cap125  24.60, train  20.40, pred  89.0+-50.1)   25.9s, 29 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":787.455613513,"data":"FD001 dmix Rmax=  175 seed=13  RMSE= 23.00 (cap125  23.25, train  19.78, pred  86.8+-49.8)   27.7s, 31 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":809.674261218,"data":"FD001 dmix Rmax=  250 seed=42  RMSE= 29.86 (cap125  30.42, train  26.58, pred  91.9+-54.4)   22.2s, 25 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":830.130430596,"data":"FD001 dmix Rmax=  250 seed=7   RMSE= 25.29 (cap125  25.80, train  25.38, pred  87.2+-52.0)   20.5s, 23 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":857.674294582,"data":"FD001 dmix Rmax=  250 seed=13  RMSE= 28.03 (cap125  28.57, train  24.76, pred  90.8+-53.8)   27.5s, 31 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":931.010165588,"data":"FD003 dmix Rmax=   79 seed=42  RMSE= 26.93 (cap125  23.74, train   4.54, pred  59.6+-25.7)   71.8s, 65 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":980.728397876,"data":"FD003 dmix Rmax=   79 seed=7   RMSE= 27.88 (cap125  24.72, train   4.43, pred  59.3+-24.6)   49.7s, 45 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1033.686936155,"data":"FD003 dmix Rmax=   79 seed=13  RMSE= 27.45 (cap125  24.33, train   4.50, pred  59.9+-24.7)   53.0s, 48 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1116.212418446,"data":"FD003 dmix Rmax=   90 seed=42  RMSE= 22.15 (cap125  18.92, train   5.46, pred  64.2+-29.2)   82.5s, 75 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1152.609950373,"data":"FD003 dmix Rmax=   90 seed=7   RMSE= 22.28 (cap125  19.12, train   6.20, pred  65.5+-28.5)   36.4s, 33 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1206.804124146,"data":"FD003 dmix Rmax=   90 seed=13  RMSE= 21.70 (cap125  18.61, train   5.70, pred  65.8+-28.6)   54.2s, 49 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1257.839425033,"data":"FD003 dmix Rmax=  110 seed=42  RMSE= 16.42 (cap125  13.80, train   8.98, pred  71.8+-36.3)   51.0s, 46 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1292.207228037,"data":"FD003 dmix Rmax=  110 seed=7   RMSE= 16.83 (cap125  14.21, train   8.97, pred  72.2+-34.8)   34.4s, 31 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1329.884741716,"data":"FD003 dmix Rmax=  110 seed=13  RMSE= 16.31 (cap125  14.05, train   8.99, pred  73.1+-35.5)   37.7s, 34 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1378.618012384,"data":"FD003 dmix Rmax=  145 seed=42  RMSE= 17.15 (cap125  16.76, train  14.65, pred  78.6+-45.5)   48.7s, 44 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1416.172000416,"data":"FD003 dmix Rmax=  145 seed=7   RMSE= 18.47 (cap125  18.41, train  14.30, pred  83.1+-44.6)   37.6s, 34 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1451.536370701,"data":"FD003 dmix Rmax=  145 seed=13  RMSE= 17.22 (cap125  17.44, train  14.41, pred  80.1+-45.7)   35.4s, 32 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1496.816796479,"data":"FD003 dmix Rmax=  175 seed=42  RMSE= 23.76 (cap125  24.52, train  19.42, pred  85.9+-51.6)   45.3s, 41 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1523.390564565,"data":"FD003 dmix Rmax=  175 seed=7   RMSE= 21.81 (cap125  22.43, train  19.73, pred  84.4+-49.5)   26.6s, 24 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1558.68493575,"data":"FD003 dmix Rmax=  175 seed=13  RMSE= 22.31 (cap125  23.40, train  18.92, pred  84.2+-51.5)   35.3s, 32 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1592.981859986,"data":"FD003 dmix Rmax=  250 seed=42  RMSE= 33.14 (cap125  34.22, train  31.03, pred  86.6+-60.7)   34.3s, 31 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1616.352185908,"data":"FD003 dmix Rmax=  250 seed=7   RMSE= 29.97 (cap125  31.50, train  31.02, pred  90.2+-56.6)   23.4s, 21 epochs, paper score nan\n"}
+,{"stream_name":"stdout","time":1651.825202911,"data":"FD003 dmix Rmax=  250 seed=13  RMSE= 30.66 (cap125  32.23, train  29.10, pred  89.0+-58.2)   35.5s, 32 epochs, paper score nan\n"}
+,{"stream_name":"stderr","time":1657.970736426,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1657.970778288,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1658.284995609,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1658.285054674,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1659.127043252,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1660.266178898,"data":"[NbConvertApp] Writing 423057 bytes to __results__.html\n"}
+]

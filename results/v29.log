@@ -1,0 +1,142 @@
+v26 sweep runs (DCNN, DAST, Dual-Mixer, and the variants checked): 396 in 132 cells, seeds per cell [np.int64(3)]; plan runs: 45
+
+1. RMSE against the held-out official RUL, mean (sd) over seeds
+  LSTM FD001  50:46.19(0.01)  70:32.61(0.03)  90:21.49(0.03)  110:15.19(0.11)  125:14.38(0.07)  145:16.70(0.38)  175:20.60(0.13)  250:25.59(0.25)
+  LSTM FD003  90:22.87(0.14)  110:16.00(0.04)  125:14.43(0.12)  145:16.22(0.12)  175:21.33(0.17)
+  LSTM FD002  90:37.87(0.04)  110:31.24(0.08)  125:28.28(0.10)  145:26.62(0.07)  175:26.43(0.09)  200:26.86(0.15)  250:27.61(0.15)
+  LSTM FD004  50:64.00(0.03)  70:51.42(0.04)  90:41.14(0.13)  110:33.81(0.16)  125:30.46(0.13)  145:28.46(0.14)  175:28.83(0.22)  250:34.21(0.18)
+  DCNN FD001  78:26.82(0.05)  90:20.29(0.10)  110:14.01(0.22)  121:13.58(0.40)  125:13.56(0.28)  145:16.57(0.03)  175:21.26(0.78)  250:26.49(0.35)
+  DCNN FD003  79:27.40(0.03)  90:21.74(0.05)  110:14.92(0.11)  125:13.77(0.11)  145:16.30(0.03)  175:21.81(0.38)  250:28.85(0.22)
+  DCNN FD002  90:39.75(0.37)  103:36.45(0.51)  110:33.87(0.95)  125:32.33(0.52)  145:30.98(0.71)  175:34.20(0.40)  200:35.26(0.42)  250:36.55(3.10)
+  DCNN FD004  87:43.72(0.58)  90:43.12(0.53)  110:38.67(0.33)  125:35.84(1.76)  143:34.33(1.30)  145:33.83(0.12)  175:44.19(12.82)  200:46.98(12.55)  250:50.01(12.96)
+  DAST FD001  78:27.37(0.69)  90:20.74(0.59)  110:15.83(0.47)  121:15.15(0.43)  125:15.83(0.69)  145:17.60(1.20)  175:19.72(1.95)  250:26.07(1.67)
+  DAST FD003  79:27.48(0.29)  90:21.69(0.49)  110:15.71(0.62)  125:13.65(0.65)  145:16.50(0.46)  175:20.29(1.96)  250:33.31(2.35)
+  DAST FD002  90:37.77(2.20)  103:34.32(2.07)  110:32.08(2.93)  125:28.76(1.11)  145:26.60(1.48)  175:29.81(0.23)  200:31.02(2.65)  250:30.79(4.00)
+  DAST FD004  87:41.61(0.81)  90:40.64(1.06)  110:33.23(1.11)  125:31.27(2.39)  143:29.06(2.40)  145:29.40(2.42)  175:31.01(2.00)  200:32.97(0.56)  250:36.67(1.62)
+  Dual-Mixer FD001  78:27.27(0.12)  90:21.29(0.38)  110:15.58(0.45)  121:15.13(0.47)  125:15.32(0.34)  145:18.41(0.83)  175:23.64(0.56)  250:27.73(2.30)
+  Dual-Mixer FD003  79:27.42(0.48)  90:22.04(0.30)  110:16.52(0.27)  125:15.51(0.09)  145:17.61(0.74)  175:22.63(1.01)  250:31.26(1.66)
+  Dual-Mixer FD002  90:37.25(0.41)  103:33.35(1.58)  110:31.59(1.28)  125:29.51(0.28)  145:27.77(0.58)  175:28.83(0.81)  200:30.60(2.28)  250:31.64(3.63)
+  Dual-Mixer FD004  87:41.85(0.45)  90:40.40(0.13)  110:33.36(0.63)  125:30.08(0.90)  143:28.56(1.38)  145:28.55(1.40)  175:29.88(0.99)  200:33.47(0.98)  250:39.07(2.06)
+
+2. At R_max = 125, against min(RUL, 125), as both papers score
+  DCNN FD001  12.44 (sd 0.32, n=3)  published 12.61  difference -0.17
+  DCNN FD003  12.42 (sd 0.10, n=3)  published 12.64  difference -0.22
+  DCNN FD002  21.47 (sd 0.28, n=3)  published 22.36  difference -0.89
+  DCNN FD004  25.56 (sd 2.15, n=3)  published 23.31  difference +2.25
+  DAST FD001  15.15 (sd 0.88, n=3)  published 11.43  difference +3.72
+  DAST FD003  14.13 (sd 0.78, n=3)  published 11.32  difference +2.81
+  DAST FD002  20.85 (sd 0.94, n=3)  published 15.25  difference +5.60
+  DAST FD004  20.86 (sd 1.24, n=3)  published 18.36  difference +2.50
+  DASTC FD001  14.93 (sd 0.74, n=3)  published 11.43  difference +3.50
+  DASTC FD003  12.53 (sd 0.51, n=3)  published 11.32  difference +1.21
+  DASTC FD002  17.50 (sd 1.22, n=3)  published 15.25  difference +2.25
+  DASTC FD004  20.43 (sd 1.35, n=3)  published 18.36  difference +2.07
+
+2c. Dual-Mixer at R_max = 125, as its paper scores: normalised RMSE over all windows of the test engines
+  dmix      FD001  0.1170 (sd 0.0017, n=3)  published 0.1041  difference +0.012931 (+1.63 cycles at 126 per unit) | against min(RUL, 125) 14.11
+  dmix      FD003  0.0979 (sd 0.0002, n=3)  published 0.0887  difference +0.009207 (+1.16 cycles at 126 per unit) | against min(RUL, 125) 14.05
+  dmix      FD002  0.1585 (sd 0.0044, n=3)  published 0.1390  difference +0.019499 (+2.46 cycles at 126 per unit) | against min(RUL, 125) 18.04
+  dmix      FD004  0.1379 (sd 0.0073, n=3)  published 0.1215  difference +0.016420 (+2.07 cycles at 126 per unit) | against min(RUL, 125) 19.15
+  dmix_text FD001  0.1249 (sd 0.0026, n=3)  published 0.1041  difference +0.020776 (+2.62 cycles at 126 per unit) | against min(RUL, 125) 14.85
+  dmix_text FD003  0.0974 (sd 0.0050, n=3)  published 0.0887  difference +0.008686 (+1.09 cycles at 126 per unit) | against min(RUL, 125) 14.00
+  dmix_text FD002  0.1468 (sd 0.0034, n=3)  published 0.1390  difference +0.007806 (+0.98 cycles at 126 per unit) | against min(RUL, 125) 16.72
+  dmix_text FD004  0.1264 (sd 0.0022, n=3)  published 0.1215  difference +0.004940 (+0.62 cycles at 126 per unit) | against min(RUL, 125) 18.34
+
+2b. DAST variants at R_max = 125, against min(RUL, 125) (results/v26_checks/)
+                    mean   std  count
+fd    model                          
+FD001 dast         14.91  0.64      6
+      dast_nodrop  14.25  1.03      3
+      dast_norm    14.75  0.18      3
+      dast_rows    14.88  0.81      3
+      dastc        14.93  0.66      6
+FD002 dast         20.85  0.94      3
+      dastc        17.50  1.22      3
+FD003 dast         14.13  0.78      3
+      dastc        12.53  0.51      3
+FD004 dast         20.86  1.24      3
+      dastc        20.43  1.35      3
+
+3-4. Horizons each approach sets, and the error at each
+  LSTM FD001  125:  14.38 | detected  78:  27.78 (floor 26.18) | (20) 120-122 -> 121:  14.34 (from 90 alone: 120.6) | best swept 125:  14.38
+  LSTM FD003  125:  14.43 | detected  79:  28.31 (floor 26.87) | (20) 123-126 -> 125:  14.43 (from 90 alone: 125.2) | best swept 125:  14.43
+  LSTM FD002  125:  28.28 | detected 103:  33.19 (floor 28.12) | (20) 141-147 -> 145:  26.62 (from 90 alone: 142.7) | best swept 175:  26.43
+  LSTM FD004  125:  30.46 | detected  87:  42.54 (floor 39.13) | (20) 140-147 -> 143:  28.46 (from 90 alone: 140.3) | best swept 145:  28.46
+  DCNN FD001  125:  13.56 | detected  78:  26.82 (floor 26.18) | (20) 119-127 -> 123:  13.53 (from 90 alone: 126.7) | best swept 125:  13.56
+  DCNN FD003  125:  13.77 | detected  79:  27.40 (floor 26.87) | (20) 122-131 -> 127:  13.87 (from 90 alone: 131.0) | best swept 125:  13.77
+  DCNN FD002  125:  32.33 | detected 103:  36.45 (floor 28.12) | (20) 131-137 -> 134:  31.70 (from 90 alone: 131.7) | best swept 145:  30.98
+  DCNN FD004  125:  35.84 | detected  87:  43.72 (floor 39.13) | (20) 126-135 -> 131:  34.06 (from 90 alone: 130.0) | best swept 145:  33.83
+  DAST FD001  125:  15.83 | detected  78:  27.37 (floor 26.18) | (20) 118-125 -> 122:  14.75 (from 90 alone: 124.2) | best swept 121:  15.15
+  DAST FD003  125:  13.65 | detected  79:  27.48 (floor 26.87) | (20) 124-132 -> 128:  13.52 (from 90 alone: 131.3) | best swept 125:  13.65
+  DAST FD002  125:  28.76 | detected 103:  34.32 (floor 28.12) | (20) 138-144 -> 141:  30.11 (from 90 alone: 143.3) | best swept 145:  26.60
+  DAST FD004  125:  31.27 | detected  87:  41.61 (floor 39.13) | (20) 139-144 -> 142:  28.85 (from 90 alone: 143.3) | best swept 143:  29.06
+  Dual-Mixer FD001  125:  15.32 | detected  78:  27.27 (floor 26.18) | (20) 116-122 -> 119:  15.00 (from 90 alone: 121.5) | best swept 121:  15.13
+  Dual-Mixer FD003  125:  15.51 | detected  79:  27.42 (floor 26.87) | (20) 121-130 -> 126:  15.54 (from 90 alone: 129.2) | best swept 125:  15.51
+  Dual-Mixer FD002  125:  29.51 | detected 103:  33.35 (floor 28.12) | (20) 138-148 -> 143:  27.82 (from 90 alone: 147.2) | best swept 145:  27.77
+  Dual-Mixer FD004  125:  30.08 | detected  87:  41.85 (floor 39.13) | (20) 141-145 -> 143:  28.56 (from 90 alone: 144.8) | best swept 145:  28.55
+
+   plan for the v26 runs at the horizon of (20):
+   
+
+5. Spread over horizons within an architecture, and over architectures
+  FD001  RMSE(250)/best: LSTM 1.78, DCNN 1.95, DAST 1.72, Dual-Mixer 1.83 | at 125 across architectures 13.56-15.83 (x1.17) | best across architectures 13.56-15.15
+  FD003  RMSE(250)/best: LSTM nan, DCNN 2.10, DAST 2.44, Dual-Mixer 2.01 | at 125 across architectures 13.65-15.51 (x1.14) | best across architectures 13.65-15.51
+  FD002  RMSE(250)/best: LSTM 1.04, DCNN 1.18, DAST 1.16, Dual-Mixer 1.14 | at 125 across architectures 28.28-32.33 (x1.14) | best across architectures 26.43-30.98
+  FD004  RMSE(250)/best: LSTM 1.20, DCNN 1.48, DAST 1.26, Dual-Mixer 1.37 | at 125 across architectures 30.08-35.84 (x1.19) | best across architectures 28.46-33.83
+
+5b. Seed spread, and the horizons the sweep cannot separate from the best
+  LSTM FD001  pooled seed sd 0.17, max 0.38 | within 2 pooled sd of the best: [125] | shortest swept 50 is +221%, 250 is +78% from the best
+  LSTM FD003  pooled seed sd 0.13, max 0.17 | within 2 pooled sd of the best: [125] | shortest swept 90 is +59%, 250 is +nan% from the best
+  LSTM FD002  pooled seed sd 0.10, max 0.15 | within 2 pooled sd of the best: [145, 175] | shortest swept 90 is +43%, 250 is +4% from the best
+  LSTM FD004  pooled seed sd 0.14, max 0.22 | within 2 pooled sd of the best: [145] | shortest swept 50 is +125%, 250 is +20% from the best
+  DCNN FD001  pooled seed sd 0.36, max 0.78 | within 2 pooled sd of the best: [110, 121, 125] | shortest swept 78 is +98%, 250 is +95% from the best
+  DCNN FD003  pooled seed sd 0.18, max 0.38 | within 2 pooled sd of the best: [125] | shortest swept 79 is +99%, 250 is +110% from the best
+  DCNN FD002  pooled seed sd 1.23, max 3.10 | within 2 pooled sd of the best: [125, 145] | shortest swept 90 is +28%, 250 is +18% from the best
+  DCNN FD004  pooled seed sd 7.42, max 12.96 | within 2 pooled sd of the best: [87, 90, 110, 125, 143, 145, 175, 200] | shortest swept 87 is +29%, 250 is +48% from the best
+  DAST FD001  pooled seed sd 1.11, max 1.95 | within 2 pooled sd of the best: [110, 121, 125] | shortest swept 78 is +81%, 250 is +72% from the best
+  DAST FD003  pooled seed sd 1.24, max 2.35 | within 2 pooled sd of the best: [110, 125] | shortest swept 79 is +101%, 250 is +144% from the best
+  DAST FD002  pooled seed sd 2.35, max 4.00 | within 2 pooled sd of the best: [125, 145, 175, 200, 250] | shortest swept 90 is +42%, 250 is +16% from the best
+  DAST FD004  pooled seed sd 1.74, max 2.42 | within 2 pooled sd of the best: [125, 143, 145, 175] | shortest swept 87 is +43%, 250 is +26% from the best
+  Dual-Mixer FD001  pooled seed sd 0.94, max 2.30 | within 2 pooled sd of the best: [110, 121, 125] | shortest swept 78 is +80%, 250 is +83% from the best
+  Dual-Mixer FD003  pooled seed sd 0.82, max 1.66 | within 2 pooled sd of the best: [110, 125] | shortest swept 79 is +77%, 250 is +101% from the best
+  Dual-Mixer FD002  pooled seed sd 1.72, max 3.63 | within 2 pooled sd of the best: [125, 145, 175, 200] | shortest swept 90 is +34%, 250 is +14% from the best
+  Dual-Mixer FD004  pooled seed sd 1.13, max 2.06 | within 2 pooled sd of the best: [125, 143, 145, 175] | shortest swept 87 is +47%, 250 is +37% from the best
+
+5c. The horizon of (20) against the convention and the best swept horizon (errors as Table 8 prints them)
+  LSTM FD001  (20) 121: 14.34 | vs 125: -0.3% | vs best swept: -0.3%
+  LSTM FD003  (20) 125: 14.43 | vs 125: +0.0% | vs best swept: +0.0%
+  LSTM FD002  (20) 145: 26.62 | vs 125: -5.9% | vs best swept: +0.7%
+  LSTM FD004  (20) 143: 28.46 | vs 125: -6.6% | vs best swept: +0.0%
+  DCNN FD001  (20) 123: 13.53 | vs 125: -0.2% | vs best swept: -0.2%
+  DCNN FD003  (20) 127: 13.87 | vs 125: +0.7% | vs best swept: +0.7%
+  DCNN FD002  (20) 134: 31.70 | vs 125: -1.9% | vs best swept: +2.3%
+  DCNN FD004  (20) 131: 34.06 | vs 125: -5.0% | vs best swept: +0.7%
+  DAST FD001  (20) 122: 14.75 | vs 125: -6.8% | vs best swept: -2.6%
+  DAST FD003  (20) 128: 13.52 | vs 125: -1.0% | vs best swept: -1.0%
+  DAST FD002  (20) 141: 30.11 | vs 125: +4.7% | vs best swept: +13.2%
+  DAST FD004  (20) 142: 28.85 | vs 125: -7.7% | vs best swept: -0.7%
+  Dual-Mixer FD001  (20) 119: 15.00 | vs 125: -2.1% | vs best swept: -0.9%
+  Dual-Mixer FD003  (20) 126: 15.54 | vs 125: +0.2% | vs best swept: +0.2%
+  Dual-Mixer FD002  (20) 143: 27.82 | vs 125: -5.7% | vs best swept: +0.2%
+  Dual-Mixer FD004  (20) 143: 28.56 | vs 125: -5.1% | vs best swept: +0.0%
+
+6. LaTeX rows of Table 8 (tab:thresholds)
+\rev{LSTM} & \rev{FD001} & \rev{$14.38$} & \rev{$27.78$ ($78$)} & \rev{$\mathbf{14.34}$ ($121$)} & \rev{$14.38$ ($125$)} & \rev{$0.07$} \\
+ & \rev{FD003} & \rev{$\mathbf{14.43}$} & \rev{$28.31$ ($79$)} & \rev{$\mathbf{14.43}$ ($125$)} & \rev{$\mathbf{14.43}$ ($125$)} & \rev{$0.10$} \\
+ & \rev{FD002} & \rev{$28.28$} & \rev{$33.19$ ($103$)} & \rev{$26.62$ ($145$)} & \rev{$\mathbf{26.43}$ ($175$)} & \rev{$0.09$} \\
+ & \rev{FD004} & \rev{$30.46$} & \rev{$42.54$ ($87$)} & \rev{$\mathbf{28.46}$ ($143$)} & \rev{$\mathbf{28.46}$ ($145$)} & \rev{$0.15$} \\
+\midrule
+\rev{DCNN} & \rev{FD001} & \rev{$13.56$} & \rev{$26.82$ ($78$)} & \rev{$\mathbf{13.53}$ ($123$)} & \rev{$13.56$ ($125$)} & \rev{$0.31$} \\
+ & \rev{FD003} & \rev{$\mathbf{13.77}$} & \rev{$27.40$ ($79$)} & \rev{$13.87$ ($127$)} & \rev{$\mathbf{13.77}$ ($125$)} & \rev{$0.08$} \\
+ & \rev{FD002} & \rev{$32.33$} & \rev{$36.45$ ($103$)} & \rev{$31.70$ ($134$)} & \rev{$\mathbf{30.98}$ ($145$)} & \rev{$0.52$} \\
+ & \rev{FD004} & \rev{$35.84$} & \rev{$43.72$ ($87$)} & \rev{$34.06$ ($131$)} & \rev{$\mathbf{33.83}$ ($145$)} & \rev{$0.97$} \\
+\midrule
+\rev{DAST} & \rev{FD001} & \rev{$15.83$} & \rev{$27.37$ ($78$)} & \rev{$\mathbf{14.75}$ ($122$)} & \rev{$15.15$ ($121$)} & \rev{$0.55$} \\
+ & \rev{FD003} & \rev{$13.65$} & \rev{$27.48$ ($79$)} & \rev{$\mathbf{13.52}$ ($128$)} & \rev{$13.65$ ($125$)} & \rev{$0.76$} \\
+ & \rev{FD002} & \rev{$28.76$} & \rev{$34.32$ ($103$)} & \rev{$30.11$ ($141$)} & \rev{$\mathbf{26.60}$ ($145$)} & \rev{$1.62$} \\
+ & \rev{FD004} & \rev{$31.27$} & \rev{$41.61$ ($87$)} & \rev{$\mathbf{28.85}$ ($142$)} & \rev{$29.06$ ($143$)} & \rev{$1.95$} \\
+\midrule
+\rev{Dual-Mixer} & \rev{FD001} & \rev{$15.32$} & \rev{$27.27$ ($78$)} & \rev{$\mathbf{15.00}$ ($119$)} & \rev{$15.13$ ($121$)} & \rev{$0.37$} \\
+ & \rev{FD003} & \rev{$\mathbf{15.51}$} & \rev{$27.42$ ($79$)} & \rev{$15.54$ ($126$)} & \rev{$\mathbf{15.51}$ ($125$)} & \rev{$0.25$} \\
+ & \rev{FD002} & \rev{$29.51$} & \rev{$33.35$ ($103$)} & \rev{$27.82$ ($143$)} & \rev{$\mathbf{27.77}$ ($145$)} & \rev{$0.90$} \\
+ & \rev{FD004} & \rev{$30.08$} & \rev{$41.85$ ($87$)} & \rev{$28.56$ ($143$)} & \rev{$\mathbf{28.55}$ ($145$)} & \rev{$1.10$} \\

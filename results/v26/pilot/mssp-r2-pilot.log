@@ -1,0 +1,18 @@
+[{"stream_name":"stdout","time":10.58109863,"data":"device cuda | data /kaggle/input/datasets/hoangle0201/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stderr","time":18.658673517,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /pytorch/aten/src/ATen/native/Convolution.cpp:1024.)\n"}
+,{"stream_name":"stderr","time":18.658710008,"data":"  return F.conv2d(\n"}
+,{"stream_name":"stdout","time":102.111789137,"data":"FD001 dcnn Rmax=  125 seed=42  RMSE= 13.43 (cap125  12.38)   90.3s\n"}
+,{"stream_name":"stdout","time":239.881164143,"data":"FD001 dast Rmax=  125 seed=42  RMSE= 15.07 (cap125  14.47)  137.4s\n"}
+,{"stream_name":"stdout","time":404.033598064,"data":"FD002 dcnn Rmax=  125 seed=42  RMSE= 32.89 (cap125  22.47)  161.4s\n"}
+,{"stream_name":"stdout","time":774.667384984,"data":"FD002 dast Rmax=  125 seed=42  RMSE= 31.40 (cap125  20.00)  369.7s\n"}
+,{"stream_name":"stdout","time":885.031640763,"data":"FD003 dcnn Rmax=  125 seed=42  RMSE= 14.10 (cap125  12.82)  109.3s\n"}
+,{"stream_name":"stdout","time":1054.848042791,"data":"FD003 dast Rmax=  125 seed=42  RMSE= 15.89 (cap125  15.24)  169.5s\n"}
+,{"stream_name":"stdout","time":1240.237376182,"data":"FD004 dcnn Rmax=  125 seed=42  RMSE= 35.74 (cap125  25.05)  182.7s\n"}
+,{"stream_name":"stdout","time":1687.56637035,"data":"FD004 dast Rmax=  125 seed=42  RMSE= 33.01 (cap125  22.61)  446.3s\n"}
+,{"stream_name":"stderr","time":1693.601738229,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1693.601779606,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1693.896735313,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1693.896779436,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1694.728953514,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1695.780003829,"data":"[NbConvertApp] Writing 353384 bytes to __results__.html\n"}
+]

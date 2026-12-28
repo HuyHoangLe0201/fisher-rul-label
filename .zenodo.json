@@ -1,6 +1,7 @@
 {
-  "title": "Experiment harness for: Fisher Information-Guided Label Design for Remaining Useful Life Prediction",
-  "description": "<p>Code, result files and figure scripts for the paper <em>Fisher Information-Guided Label Design for Remaining Useful Life Prediction: Closing the Gap Between Degradation Physics and Learning Targets</em> (Mechanical Systems and Signal Processing, MSSP26-2154).</p><p>Every table and figure in the paper is produced by a script in this deposit, and the result files those tables are read from are included, so each number can be checked without re-running the training. <code>README.md</code> maps each table and figure to the script that produces it.</p><p>The C-MAPSS, NASA AMES battery and PRONOSTIA datasets are <strong>not</strong> redistributed here; <code>README.md</code> gives their sources and the expected layout. <code>pod_data.npz</code> is a 0.19 MB derived export (bearing RMS health indicators, cell discharge capacities) that lets the experiments run without the raw archives.</p>",
+  "title": "fisher-rul-label & Experiment Harness for: Fisher Information-Guided Label Design for Remaining Useful Life Prediction (Revision 2)",
+  "version": "2.0.0",
+  "description": "<p>Reusable Python library (<code>fisher-rul-label</code>, pure NumPy/SciPy) and complete Revision 2 reproducibility package (code, result files, and figure scripts) for the paper <em>Fisher Information-Guided Label Design for Remaining Useful Life Prediction: Closing the Gap Between Degradation Physics and Learning Targets</em> (Mechanical Systems and Signal Processing, MSSP26-2154, Revision 2).</p><p>Version 2.0.0 adds all Revision 2 experiment scripts (<code>v16b_uncapped.py</code>, <code>v26_sota_cmapss.py</code> through <code>v35_unit_bootstrap.py</code>), their stored result files under <code>results/</code> (including DCNN, DAST, and Dual-Mixer sweeps, full-Fisher heteroscedastic simulation, label-free remaining-life horizon estimation, held-out engine horizon validation, and paired unit bootstrap intervals), the Revision 2 figures under <code>figures_r2/</code>, a one-command audit script (<code>reproduce.py</code>), and the installable <code>fisher_rul_label</code> Python library with unit tests and CLI.</p><p>The C-MAPSS, NASA Ames battery, and PRONOSTIA datasets are <strong>not</strong> redistributed here; <code>README.md</code> gives their sources and expected directory layout. <code>pod_data.npz</code> is a 0.19 MB derived export (bearing RMS health indicators and cell discharge capacities) that lets the derived experiments and tests run without the raw archives.</p>",
   "upload_type": "software",
   "license": "MIT",
   "access_right": "open",
@@ -29,8 +30,14 @@
   ],
   "related_identifiers": [
     {
+      "relation": "isIdenticalTo",
+      "identifier": "https://github.com/HuyHoangLe0201/fisher-rul-label",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
       "relation": "isSupplementTo",
-      "identifier": "https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/",
+      "identifier": "https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/",
       "scheme": "url",
       "resource_type": "dataset"
     }

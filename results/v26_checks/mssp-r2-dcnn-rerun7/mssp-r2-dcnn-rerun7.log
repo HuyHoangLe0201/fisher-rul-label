@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":9.857860341,"data":"device cuda | data /kaggle/input/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stderr","time":19.890566228,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /pytorch/aten/src/ATen/native/Convolution.cpp:1024.)\n"}
+,{"stream_name":"stderr","time":19.89060932,"data":"  return F.conv2d(\n"}
+,{"stream_name":"stdout","time":207.555670702,"data":"FD004 dcnn Rmax=  175 seed=7   RMSE= 37.01 (cap125  34.99, train  33.01, pred 100.2+-45.9)  194.5s\n"}
+,{"stream_name":"stdout","time":392.38074219,"data":"FD004 dcnn Rmax=  200 seed=7   RMSE= 39.03 (cap125  38.12, train  39.94, pred 102.4+-48.2)  184.8s\n"}
+,{"stream_name":"stdout","time":574.303131419,"data":"FD004 dcnn Rmax=  250 seed=7   RMSE= 43.28 (cap125  45.28, train  47.79, pred 108.8+-53.4)  181.9s\n"}
+,{"stream_name":"stderr","time":580.406033785,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":580.406074109,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":580.719863271,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":580.719887757,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":581.584978668,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":582.73834637,"data":"[NbConvertApp] Writing 379340 bytes to __results__.html\n"}
+]

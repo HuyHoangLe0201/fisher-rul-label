@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":11.376456624,"data":"device cuda | data /kaggle/input/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stdout","time":478.797175312,"data":"FD004 dast Rmax=  147 seed=42  RMSE= 27.34 (cap125  23.55)  463.7s\n"}
+,{"stream_name":"stdout","time":936.932683801,"data":"FD004 dast Rmax=  147 seed=7   RMSE= 30.76 (cap125  24.64)  458.1s\n"}
+,{"stream_name":"stdout","time":1394.365622998,"data":"FD004 dast Rmax=  147 seed=13  RMSE= 29.79 (cap125  23.15)  457.4s\n"}
+,{"stream_name":"stderr","time":1400.79179606,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1400.791828801,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1401.103924561,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1401.103945632,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1402.007724894,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1403.220597729,"data":"[NbConvertApp] Writing 356222 bytes to __results__.html\n"}
+]

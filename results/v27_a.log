@@ -1,0 +1,22 @@
+==============================================================================
+V27 C-MAPSS FD001 label methods ['asif', 'derived'] seeds=[42, 7, 13] epochs=30
+==============================================================================
+  asif     R_max=  78.0 seed=42  RMSE=  27.77  (458s)
+  asif     R_max=  78.0 seed=7   RMSE=  27.76  (386s)
+  asif     R_max=  78.0 seed=13  RMSE=  27.80  (324s)
+  derived  R_max= 121.0 seed=42  RMSE=  14.42  (319s)
+  derived  R_max= 121.0 seed=7   RMSE=  14.37  (331s)
+  derived  R_max= 121.0 seed=13  RMSE=  14.22  (567s)
+                mean   std  count
+method  rmax                     
+asif    78.0   27.78  0.02      3
+derived 121.0  14.34  0.11      3
+==============================================================================
+V27 C-MAPSS FD003 label methods ['asif', 'derived'] seeds=[42, 7, 13] epochs=30
+==============================================================================
+  asif     R_max=  79.0 seed=42  RMSE=  28.34  (761s)
+  asif     R_max=  79.0 seed=7   RMSE=  28.32  (1110s)
+  asif     R_max=  79.0 seed=13  RMSE=  28.27  (566s)
+              mean   std  count
+method rmax                    
+asif   79.0  28.31  0.04      3

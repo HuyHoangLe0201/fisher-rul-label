@@ -37,7 +37,8 @@ warnings.filterwarnings("ignore")
 # runs recorded in results/ can be traced to the machine that produced them.
 DATA_ROOT = os.environ.get(
     "MSSP_DATA_ROOT",
-    r"D:\bách khoa Đà Nẵng\nghiencuukhoahoc\baotri\data")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"),
+)
 PRONOSTIA = os.path.join(DATA_ROOT, "phm-ieee-2012-data-challenge-dataset-master")
 PRONOSTIA_LEARN = os.path.join(PRONOSTIA, "Learning_set")
 PRONOSTIA_TEST = os.path.join(PRONOSTIA, "Test_set")

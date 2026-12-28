@@ -1,0 +1,10 @@
+==============================================================================
+V16b C-MAPSS FD001 without a horizon, target scaled to [0, 1]  seeds=[42, 7, 13]
+==============================================================================
+  17731 training windows, longest RUL 332 cycles, no-skill 41.56 cycles
+
+  seed 42: RMSE 26.31  MAE 18.96  median |err| 12.32  max |err| 85.6  (407.0s)
+  seed 7: RMSE 26.51  MAE 19.23  median |err| 12.68  max |err| 85.7  (476.8s)
+  seed 13: RMSE 26.00  MAE 18.55  median |err| 11.86  max |err| 85.8  (458.0s)
+
+  FD001 without a horizon: RMSE 26.27 +- 0.26 cycles over 3 seed(s); MAE 18.91

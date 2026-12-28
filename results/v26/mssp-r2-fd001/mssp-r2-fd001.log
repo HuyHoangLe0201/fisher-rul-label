@@ -1,0 +1,58 @@
+[{"stream_name":"stdout","time":9.966648929,"data":"device cuda | data /kaggle/input/cmapss-mssp-r2 | resuming 0 rows\n"}
+,{"stream_name":"stderr","time":17.198725627,"data":"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /pytorch/aten/src/ATen/native/Convolution.cpp:1024.)\n"}
+,{"stream_name":"stderr","time":17.198775448,"data":"  return F.conv2d(\n"}
+,{"stream_name":"stdout","time":104.030713535,"data":"FD001 dcnn Rmax=   78 seed=42  RMSE= 26.79 (cap125  24.57)   93.0s\n"}
+,{"stream_name":"stdout","time":193.220911785,"data":"FD001 dcnn Rmax=   78 seed=7   RMSE= 26.88 (cap125  24.66)   89.2s\n"}
+,{"stream_name":"stdout","time":282.104257689,"data":"FD001 dcnn Rmax=   78 seed=13  RMSE= 26.79 (cap125  24.57)   88.9s\n"}
+,{"stream_name":"stdout","time":371.256516645,"data":"FD001 dcnn Rmax=   90 seed=42  RMSE= 20.32 (cap125  17.97)   89.2s\n"}
+,{"stream_name":"stdout","time":460.418663964,"data":"FD001 dcnn Rmax=   90 seed=7   RMSE= 20.38 (cap125  18.05)   89.2s\n"}
+,{"stream_name":"stdout","time":549.311093924,"data":"FD001 dcnn Rmax=   90 seed=13  RMSE= 20.18 (cap125  17.85)   88.9s\n"}
+,{"stream_name":"stdout","time":638.372177129,"data":"FD001 dcnn Rmax=  110 seed=42  RMSE= 13.92 (cap125  11.88)   89.1s\n"}
+,{"stream_name":"stdout","time":727.188533068,"data":"FD001 dcnn Rmax=  110 seed=7   RMSE= 14.26 (cap125  12.27)   88.8s\n"}
+,{"stream_name":"stdout","time":816.262760404,"data":"FD001 dcnn Rmax=  110 seed=13  RMSE= 13.84 (cap125  11.77)   89.1s\n"}
+,{"stream_name":"stdout","time":905.340482126,"data":"FD001 dcnn Rmax=  121 seed=42  RMSE= 13.82 (cap125  12.57)   89.1s\n"}
+,{"stream_name":"stdout","time":994.164820867,"data":"FD001 dcnn Rmax=  121 seed=7   RMSE= 13.80 (cap125  12.56)   88.8s\n"}
+,{"stream_name":"stdout","time":1083.303141289,"data":"FD001 dcnn Rmax=  121 seed=13  RMSE= 13.12 (cap125  11.73)   89.1s\n"}
+,{"stream_name":"stdout","time":1172.358345277,"data":"FD001 dcnn Rmax=  125 seed=42  RMSE= 13.45 (cap125  12.34)   89.1s\n"}
+,{"stream_name":"stdout","time":1261.460277557,"data":"FD001 dcnn Rmax=  125 seed=7   RMSE= 13.88 (cap125  12.80)   89.1s\n"}
+,{"stream_name":"stdout","time":1350.609364452,"data":"FD001 dcnn Rmax=  125 seed=13  RMSE= 13.36 (cap125  12.18)   89.1s\n"}
+,{"stream_name":"stdout","time":1439.567688708,"data":"FD001 dcnn Rmax=  145 seed=42  RMSE= 16.55 (cap125  16.43)   89.0s\n"}
+,{"stream_name":"stdout","time":1528.540364072,"data":"FD001 dcnn Rmax=  145 seed=7   RMSE= 16.61 (cap125  16.44)   89.0s\n"}
+,{"stream_name":"stdout","time":1617.728008713,"data":"FD001 dcnn Rmax=  145 seed=13  RMSE= 16.55 (cap125  16.50)   89.2s\n"}
+,{"stream_name":"stdout","time":1706.769834846,"data":"FD001 dcnn Rmax=  175 seed=42  RMSE= 20.81 (cap125  21.16)   89.0s\n"}
+,{"stream_name":"stdout","time":1795.709127733,"data":"FD001 dcnn Rmax=  175 seed=7   RMSE= 20.82 (cap125  21.30)   88.9s\n"}
+,{"stream_name":"stdout","time":1884.516211625,"data":"FD001 dcnn Rmax=  175 seed=13  RMSE= 22.16 (cap125  22.56)   88.8s\n"}
+,{"stream_name":"stdout","time":1973.341299064,"data":"FD001 dcnn Rmax=  250 seed=42  RMSE= 26.57 (cap125  27.20)   88.8s\n"}
+,{"stream_name":"stdout","time":2062.180025945,"data":"FD001 dcnn Rmax=  250 seed=7   RMSE= 26.10 (cap125  26.82)   88.8s\n"}
+,{"stream_name":"stdout","time":2151.330781139,"data":"FD001 dcnn Rmax=  250 seed=13  RMSE= 26.79 (cap125  27.39)   89.1s\n"}
+,{"stream_name":"stdout","time":2289.396464276,"data":"FD001 dast Rmax=   78 seed=42  RMSE= 25.87 (cap125  23.65)  137.8s\n"}
+,{"stream_name":"stdout","time":2426.499512019,"data":"FD001 dast Rmax=   78 seed=7   RMSE= 26.66 (cap125  24.49)  137.1s\n"}
+,{"stream_name":"stdout","time":2563.771714341,"data":"FD001 dast Rmax=   78 seed=13  RMSE= 26.00 (cap125  23.76)  137.3s\n"}
+,{"stream_name":"stdout","time":2701.051597553,"data":"FD001 dast Rmax=   90 seed=42  RMSE= 19.21 (cap125  16.92)  137.3s\n"}
+,{"stream_name":"stdout","time":2838.143780206,"data":"FD001 dast Rmax=   90 seed=7   RMSE= 20.43 (cap125  18.20)  137.1s\n"}
+,{"stream_name":"stdout","time":2975.188890612,"data":"FD001 dast Rmax=   90 seed=13  RMSE= 19.89 (cap125  17.61)  137.0s\n"}
+,{"stream_name":"stdout","time":3112.29949896,"data":"FD001 dast Rmax=  110 seed=42  RMSE= 14.56 (cap125  13.16)  137.1s\n"}
+,{"stream_name":"stdout","time":3249.521153811,"data":"FD001 dast Rmax=  110 seed=7   RMSE= 15.12 (cap125  13.45)  137.2s\n"}
+,{"stream_name":"stdout","time":3387.674922078,"data":"FD001 dast Rmax=  110 seed=13  RMSE= 14.91 (cap125  13.36)  138.2s\n"}
+,{"stream_name":"stdout","time":3525.353993332,"data":"FD001 dast Rmax=  121 seed=42  RMSE= 15.65 (cap125  14.73)  137.7s\n"}
+,{"stream_name":"stdout","time":3662.805606001,"data":"FD001 dast Rmax=  121 seed=7   RMSE= 15.43 (cap125  14.26)  137.4s\n"}
+,{"stream_name":"stdout","time":3800.223615614,"data":"FD001 dast Rmax=  121 seed=13  RMSE= 14.61 (cap125  13.73)  137.4s\n"}
+,{"stream_name":"stdout","time":3937.588055542,"data":"FD001 dast Rmax=  125 seed=42  RMSE= 16.85 (cap125  16.10)  137.4s\n"}
+,{"stream_name":"stdout","time":4074.778186391,"data":"FD001 dast Rmax=  125 seed=7   RMSE= 15.51 (cap125  14.39)  137.2s\n"}
+,{"stream_name":"stdout","time":4212.016113931,"data":"FD001 dast Rmax=  125 seed=13  RMSE= 15.59 (cap125  14.95)  137.2s\n"}
+,{"stream_name":"stdout","time":4349.159233464,"data":"FD001 dast Rmax=  145 seed=42  RMSE= 16.84 (cap125  16.84)  137.1s\n"}
+,{"stream_name":"stdout","time":4486.315865881,"data":"FD001 dast Rmax=  145 seed=7   RMSE= 17.83 (cap125  17.68)  137.2s\n"}
+,{"stream_name":"stdout","time":4623.491676429,"data":"FD001 dast Rmax=  145 seed=13  RMSE= 19.09 (cap125  19.16)  137.2s\n"}
+,{"stream_name":"stdout","time":4760.65804458,"data":"FD001 dast Rmax=  175 seed=42  RMSE= 21.92 (cap125  22.07)  137.2s\n"}
+,{"stream_name":"stdout","time":4897.933436071,"data":"FD001 dast Rmax=  175 seed=7   RMSE= 23.36 (cap125  23.39)  137.3s\n"}
+,{"stream_name":"stdout","time":5035.213020867,"data":"FD001 dast Rmax=  175 seed=13  RMSE= 23.30 (cap125  23.85)  137.3s\n"}
+,{"stream_name":"stdout","time":5172.431410051,"data":"FD001 dast Rmax=  250 seed=42  RMSE= 33.11 (cap125  33.91)  137.2s\n"}
+,{"stream_name":"stdout","time":5309.8501173,"data":"FD001 dast Rmax=  250 seed=7   RMSE= 23.51 (cap125  24.73)  137.4s\n"}
+,{"stream_name":"stdout","time":5447.338693951,"data":"FD001 dast Rmax=  250 seed=13  RMSE= 31.12 (cap125  31.63)  137.5s\n"}
+,{"stream_name":"stderr","time":5453.665759649,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5453.665795923,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5453.955270742,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5453.955295361,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5454.779525147,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5455.827334194,"data":"[NbConvertApp] Writing 356213 bytes to __results__.html\n"}
+]
